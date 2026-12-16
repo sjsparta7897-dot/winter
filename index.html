@@ -274,7 +274,7 @@ $("list").addEventListener("change",e=>{
 const phone=el=>el.addEventListener("input",()=>{let v=el.value.replace(/\D/g,"").slice(0,11);el.value=v.length>7?`${v.slice(0,3)}-${v.slice(3,v.length-4)}-${v.slice(-4)}`:v.length>3?`${v.slice(0,3)}-${v.slice(3)}`:v;});
 phone($("sphone"));phone($("pphone"));
 // 신청 저장 주소: 구글 시트에 붙은 Apps Script 웹 앱(/exec). 한 번 배포하면 바뀌지 않습니다.
-const ENDPOINT="";
+const ENDPOINT="https://script.google.com/macros/s/AKfycbybYtZzX9Y8Z6lGWNNvjpSMeszfM8BKFoClPjF0DXqll0XzQB_OdaYdH6MYgyFrLWFp2Q/exec";
 const live=!!ENDPOINT&&location.hostname.endsWith("github.io");
 function showDone(rows,ok,msg){
   $("d-title").textContent=ok?"신청이 접수되었어요":"접수하지 못했어요";
