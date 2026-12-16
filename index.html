@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>스파르타 2027 겨울방학 특강 신청</title>
+<meta name="description" content="스파르타영어수학해밀학원 예비중2~예비고3 겨울방학 특강 신청서입니다.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="스파르타영어수학해밀학원">
+<meta property="og:title" content="스파르타 2027 겨울방학 특강 신청">
+<meta property="og:description" content="예비중2 ~ 예비고3 특강을 한 번에 신청하세요.">
+<meta property="og:url" content="https://sjsparta7897-dot.github.io/winter/">
+<meta property="og:image" content="https://sjsparta7897-dot.github.io/winter/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<link rel="icon" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+html,body{margin:0;height:100%;background:#fff}
+iframe{display:block;border:0;width:100%;height:100%}
+.wait{font:17px/1.6 "Apple SD Gothic Neo","Malgun Gothic",sans-serif;color:#14294c;text-align:center;padding:30vh 24px}
+</style>
+</head>
+<body>
+<!-- 아래 FORM_URL에 Apps Script 웹 앱 주소(…/exec)를 넣으면 신청서가 열립니다 -->
+<div class="wait" id="wait">신청서를 준비하고 있습니다.<br>문의 010-2191-9674</div>
+<script>
+const FORM_URL = "";
+if (FORM_URL) {
+  const f = document.createElement("iframe");
+  f.src = FORM_URL; f.title = "스파르타 겨울방학 특강 신청서";
+  document.getElementById("wait").replaceWith(f);
+}
+</script>
+</body>
+</html>
