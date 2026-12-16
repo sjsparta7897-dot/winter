@@ -57,9 +57,9 @@ input:focus,textarea:focus,select:focus,button:focus-visible,.pill:focus-within{
 .gradeRow{display:flex;flex-wrap:wrap;align-items:center;gap:8px}.gradeRow .pills{margin-top:0}.gradeRow{margin-top:8px}
 .divider{width:1.5px;height:28px;background:var(--line);margin:0 6px}
 .pill.room{border:0;padding:0;background:none;font:inherit;color:inherit}
-.pill.room.closed span{cursor:not-allowed;background:var(--card);color:var(--mute);border-style:dashed}
-.pill.room.closed em{background:var(--mute)}
-.roommsg{display:none;margin:10px 0 0;font-size:14px;font-weight:600;color:var(--redink)}.roommsg.on{display:block}
+.pill.room[aria-pressed=true] span{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.course.closed{background:var(--card);opacity:.7;cursor:not-allowed;user-select:none}.course.closed .ch{cursor:not-allowed}
+.course.closed h3 em{font-style:normal;font-size:13px;margin-left:6px;background:var(--mute);color:#fff;border-radius:999px;padding:1px 8px;vertical-align:2px}
 .tabs{display:flex;gap:8px;margin:0 0 14px;flex-wrap:wrap}
 .tabs button{font:inherit;font-weight:600;min-height:40px;padding:0 14px;border-radius:8px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
 .tabs button[aria-pressed=true]{border-color:var(--red);color:var(--redink);background:var(--soft)}
@@ -151,8 +151,7 @@ footer{border-top:1px solid var(--line);padding-block:24px;color:var(--mute);fon
   <section>
     <h2><span>2</span>학년 선택</h2>
     <p class="sub">2027년 3월 기준 새 학년으로 골라 주세요.</p>
-    <div class="gradeRow"><div class="pills" id="grades"></div><span class="divider" aria-hidden="true"></span><button type="button" class="pill room" id="room" aria-describedby="room-msg"><span>독서실</span></button></div>
-    <p class="roommsg" id="room-msg" role="status"></p>
+    <div class="gradeRow"><div class="pills" id="grades"></div><span class="divider" aria-hidden="true"></span><button type="button" class="pill room" id="room" aria-pressed="false"><span>독서실</span></button></div>
     <div class="err" id="g-err" style="display:none">학년을 골라 주세요.</div>
   </section>
 
@@ -226,7 +225,7 @@ const $=id=>document.getElementById(id);
 const short=l=>(l.match(/^[^·(]+(\([^)]*\))?/)||[l])[0].trim();
 const esc=v=>String(v).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const won=n=>n.toLocaleString("ko-KR")+"원";
-let grade=null;const pick=new Map(); // id -> opt index (or -1 for none, null = not chosen yet)
+let grade=null,room=false;const pick=new Map(); // id -> opt index (or -1 for none, null = not chosen yet)
 const slots=c=>c.opts?(pick.get(c.id)>=0?c.opts[pick.get(c.id)].s:[]):(c.s||[]);
 const MON=["12월","1월","2월"];
 const monOf=c=>c.opts&&pick.get(c.id)>=0&&"m" in c.opts[pick.get(c.id)]?c.opts[pick.get(c.id)].m:c.m;
@@ -244,7 +243,12 @@ function problems(){
 }
 $("grades").innerHTML=G.map((g,i)=>`<label class="pill"><input type="radio" name="grade" value="${i}" id="g${i}"><span>${g}</span></label>`).join("");
 function draw(){
-  if(grade===null){$("list").innerHTML=`<div class="empty">위에서 학년을 고르면 해당 학년 특강이 여기에 나옵니다.</div>`;}
+  if(room){$("list").innerHTML=`<div class="course closed" aria-disabled="true"><div class="ch"><input type="checkbox" disabled tabindex="-1">
+        <div><h3><span class="tag t-en">독서실</span>독서실 이용<em>마감</em></h3>
+        <div class="meta">12/21(월) ~ 2/28(일) · 평일 9~22시 · 토 10~22시 · 일 자율</div>
+        <div class="meta">독서실 신청은 마감되었습니다. 문의 010-2191-9674</div></div>
+        <div class="price">마감</div></div></div>`;}
+  else if(grade===null){$("list").innerHTML=`<div class="empty">위에서 학년을 고르면 해당 학년 특강이 여기에 나옵니다.</div>`;}
   else{
     const rows=C.filter(c=>c.g===grade);
     $("list").innerHTML=rows.map(c=>{
@@ -262,14 +266,14 @@ function draw(){
       </div>`}).join("")+(grade===1?`<p class="sample">${GRP.m3}</p>`:grade===4?`<p class="sample">${GRP.h3}</p>`:"");
   }
   const sel=C.filter(c=>pick.has(c.id));
-  $("who").textContent=grade===null?"학년을 먼저 골라 주세요.":`${G[grade]} · ${sel.length}개 선택`;
+  $("who").textContent=room?"독서실은 마감되었어요. 학년을 골라 주세요.":grade===null?"학년을 먼저 골라 주세요.":`${G[grade]} · ${sel.length}개 선택`;
   $("cart").innerHTML=sel.map(c=>{const f=feeOf(c),o=c.opts&&pick.get(c.id)>=0?short(c.opts[pick.get(c.id)].l):"";return `<li><span>${esc(c.t)}${o?" · "+esc(o):""}</span><b>${f===null?"별도":won(f)}</b></li>`}).join("");
   $("sum").textContent=won(sel.reduce((a,c)=>a+(feeOf(c)||0),0));
   $("months").innerHTML=MON.map((n,i)=>{const v=sel.reduce((a,c)=>a+((monOf(c)||[])[i]||0),0);return v?`<div><span>${n}</span><b>${won(v)}</b></div>`:""}).join("");
   $("sumnote").textContent=(sel.some(c=>feeOf(c)===null)?"‘별도’ 항목은 합계에 들어가지 않았어요. ":"")+"교재비 별도. 수납 안내는 신청 확인 후 문자로 드립니다.";
 }
-$("room").addEventListener("click",()=>{const b=$("room");if(!b.classList.contains("closed")){b.classList.add("closed");b.innerHTML="<span>독서실<em>마감</em></span>";}$("room-msg").textContent="독서실 신청은 마감되었습니다. 문의는 010-2191-9674로 연락 주세요.";$("room-msg").classList.add("on");});
-$("grades").addEventListener("change",e=>{grade=+e.target.value;pick.clear();$("g-err").style.display="none";draw();});
+$("room").addEventListener("click",()=>{room=true;grade=null;pick.clear();document.querySelectorAll("input[name=grade]").forEach(r=>r.checked=false);$("room").setAttribute("aria-pressed","true");$("g-err").style.display="none";draw();});
+$("grades").addEventListener("change",e=>{room=false;$("room").setAttribute("aria-pressed","false");grade=+e.target.value;pick.clear();$("g-err").style.display="none";draw();});
 $("list").addEventListener("change",e=>{
   const t=e.target;
   if(t.dataset.id){const c=C.find(x=>x.id===t.dataset.id);
