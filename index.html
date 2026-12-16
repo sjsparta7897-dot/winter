@@ -56,8 +56,10 @@ input:focus,textarea:focus,select:focus,button:focus-visible,.pill:focus-within{
 .pill em{font-style:normal;font-size:12px;margin-left:6px;background:var(--redink);color:#fff;border-radius:999px;padding:1px 7px}
 .gradeRow{display:flex;flex-wrap:wrap;align-items:center;gap:8px}.gradeRow .pills{margin-top:0}.gradeRow{margin-top:8px}
 .divider{width:1.5px;height:28px;background:var(--line);margin:0 6px}
-.pill.closed span{cursor:not-allowed;background:var(--card);color:var(--mute);border-style:dashed;opacity:.75}
-.pill.closed em{background:var(--mute)}
+.pill.room{border:0;padding:0;background:none;font:inherit;color:inherit}
+.pill.room.closed span{cursor:not-allowed;background:var(--card);color:var(--mute);border-style:dashed}
+.pill.room.closed em{background:var(--mute)}
+.roommsg{display:none;margin:10px 0 0;font-size:14px;font-weight:600;color:var(--redink)}.roommsg.on{display:block}
 .tabs{display:flex;gap:8px;margin:0 0 14px;flex-wrap:wrap}
 .tabs button{font:inherit;font-weight:600;min-height:40px;padding:0 14px;border-radius:8px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
 .tabs button[aria-pressed=true]{border-color:var(--red);color:var(--redink);background:var(--soft)}
@@ -149,7 +151,8 @@ footer{border-top:1px solid var(--line);padding-block:24px;color:var(--mute);fon
   <section>
     <h2><span>2</span>학년 선택</h2>
     <p class="sub">2027년 3월 기준 새 학년으로 골라 주세요.</p>
-    <div class="gradeRow"><div class="pills" id="grades"></div><span class="divider" aria-hidden="true"></span><span class="pill closed" role="button" aria-disabled="true" title="독서실 신청이 마감되었습니다"><span>독서실<em>마감</em></span></span></div>
+    <div class="gradeRow"><div class="pills" id="grades"></div><span class="divider" aria-hidden="true"></span><button type="button" class="pill room" id="room" aria-describedby="room-msg"><span>독서실</span></button></div>
+    <p class="roommsg" id="room-msg" role="status"></p>
     <div class="err" id="g-err" style="display:none">학년을 골라 주세요.</div>
   </section>
 
@@ -265,6 +268,7 @@ function draw(){
   $("months").innerHTML=MON.map((n,i)=>{const v=sel.reduce((a,c)=>a+((monOf(c)||[])[i]||0),0);return v?`<div><span>${n}</span><b>${won(v)}</b></div>`:""}).join("");
   $("sumnote").textContent=(sel.some(c=>feeOf(c)===null)?"‘별도’ 항목은 합계에 들어가지 않았어요. ":"")+"교재비 별도. 수납 안내는 신청 확인 후 문자로 드립니다.";
 }
+$("room").addEventListener("click",()=>{const b=$("room");if(!b.classList.contains("closed")){b.classList.add("closed");b.innerHTML="<span>독서실<em>마감</em></span>";}$("room-msg").textContent="독서실 신청은 마감되었습니다. 문의는 010-2191-9674로 연락 주세요.";$("room-msg").classList.add("on");});
 $("grades").addEventListener("change",e=>{grade=+e.target.value;pick.clear();$("g-err").style.display="none";draw();});
 $("list").addEventListener("change",e=>{
   const t=e.target;
