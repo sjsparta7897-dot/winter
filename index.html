@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>스파르타 2027 겨울방학 특강 신청</title>
+<meta name="claude:search" content="학원 겨울방학 특강 온라인 신청서. 학생 정보를 적고 예비중2부터 예비고3까지 학년을 고르면 그 학년 특강과 방학 수업이 반·레벨과 함께 나오고, 여러 강좌를 골라 시간 겹침과 수강료 합계를 확인한 뒤 신청합니다. 남색 머리 띠와 흰 바탕의 모바일 우선 양식입니다.">
 <meta name="description" content="스파르타영어수학해밀학원 예비중2~예비고3 겨울방학 특강 신청서입니다.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="스파르타영어수학해밀학원">
@@ -13,24 +14,303 @@
 <meta property="og:image" content="https://sjsparta7897-dot.github.io/winter/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<link rel="icon" href="icon.png">
-<link rel="apple-touch-icon" href="icon.png">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
 <style>
-html,body{margin:0;height:100%;background:#fff}
-iframe{display:block;border:0;width:100%;height:100%}
-.wait{font:17px/1.6 "Apple SD Gothic Neo","Malgun Gothic",sans-serif;color:#14294c;text-align:center;padding:30vh 24px}
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1522);--card:light-dark(#f3f5f9,#18202e);--ink:light-dark(#151b26,#eef1f6);--mute:light-dark(#5e6675,#aab3c2);--line:light-dark(#dde2ea,#2e3747);--red:#14294c;--redink:light-dark(#14294c,#8fb0e3);--soft:light-dark(#eef2f8,#1a2436);--ok:light-dark(#0b7a43,#4fd18b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;overflow-x:clip}
+.band{padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.in{max-width:1180px;margin:0 auto}
+header{background:var(--red);color:#fff;padding-block:clamp(28px,5vw,56px) clamp(24px,4vw,44px)}
+header .brand{font-weight:800;font-size:17px;opacity:.92;margin:0 0 14px}
+header h1{font-size:clamp(32px,5.5vw,52px);line-height:1.1;margin:0 0 16px;font-weight:900;letter-spacing:-.02em}
+header p{margin:0;max-width:640px;font-size:17px;opacity:.95}
+.facts{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:22px;font-size:15px}
+.facts b{display:block;font-size:20px}
+main{padding-block:28px 64px}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:32px;align-items:start}
+@media(max-width:900px){.grid{grid-template-columns:minmax(0,1fr)}}
+section{margin-bottom:36px}
+h2{font-size:24px;margin:0 0 4px;letter-spacing:-.01em}
+h2 span{color:var(--redink);margin-right:8px}
+.sub{color:var(--mute);margin:0 0 18px;font-size:15px}
+.f{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 16px}
+@media(max-width:560px){.f{grid-template-columns:minmax(0,1fr)}}
+label{display:block;font-weight:600;font-size:15px}
+label i{color:var(--redink);font-style:normal}
+input[type=text],input[type=tel],textarea,select{display:block;width:100%;margin-top:6px;font:inherit;font-size:16px;color:var(--ink);background:var(--bg);border:1.5px solid var(--line);border-radius:10px;padding:11px 13px;min-height:46px}
+textarea{min-height:96px;resize:vertical}
+input:focus,textarea:focus,select:focus,button:focus-visible,.pill:focus-within{outline:3px solid color-mix(in srgb,var(--red) 45%,transparent);outline-offset:1px;border-color:var(--red)}
+.err{color:var(--redink);font-size:13px;min-height:0;margin-top:4px;display:none}
+.bad .err{display:block}.bad input{border-color:var(--red)}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.pill{position:relative}
+.pill input{position:absolute;opacity:0;inset:0}
+.pill span{display:flex;align-items:center;min-height:44px;padding:0 16px;border:1.5px solid var(--line);border-radius:999px;font-weight:600;cursor:pointer;background:var(--bg)}
+.pill input:checked+span{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.pill em{font-style:normal;font-size:12px;margin-left:6px;background:var(--redink);color:#fff;border-radius:999px;padding:1px 7px}
+.tabs{display:flex;gap:8px;margin:0 0 14px;flex-wrap:wrap}
+.tabs button{font:inherit;font-weight:600;min-height:40px;padding:0 14px;border-radius:8px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.tabs button[aria-pressed=true]{border-color:var(--red);color:var(--redink);background:var(--soft)}
+.ch>input{width:22px;height:22px;margin:2px 0 0;accent-color:var(--red)}
+.course h3{margin:0;font-size:17px;line-height:1.35}
+.tag{display:inline-block;font-size:13px;font-weight:700;padding:1px 8px;border-radius:6px;margin-right:6px;vertical-align:1px}
+.t-en{background:#1f6feb22;color:light-dark(#1a5fd0,#7fb0ff)}.t-ma{background:#14294c1a;color:var(--redink)}
+.meta{color:var(--mute);font-size:14px;margin-top:3px}
+.price{font-weight:800;text-align:right;white-space:nowrap}
+.seat{display:block;font-size:13px;font-weight:600;color:var(--mute)}
+.seat.low{color:var(--redink)}
+.course{border:1.5px solid var(--line);border-radius:14px;margin-bottom:10px;background:var(--bg)}
+.course.on{border-color:var(--red);background:var(--soft)}
+.ch{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:6px 14px;align-items:start;padding:16px;cursor:pointer;font-weight:400}
+.t-sc{background:#0b7a4322;color:var(--ok)}
+.opts{display:grid;gap:6px;padding:0 16px 14px 52px}
+.opt{display:flex;gap:10px;align-items:flex-start;font-weight:500;font-size:15px;padding:10px 12px;border-radius:10px;background:var(--bg);border:1.5px solid var(--line);cursor:pointer}
+.opt:has(input:checked){border-color:var(--red)}
+.opt input{width:20px;height:20px;flex:none;accent-color:var(--red);margin:1px 0 0}
+@media(max-width:560px){.opts{padding-left:16px}.ch{grid-template-columns:auto minmax(0,1fr)}.price{grid-column:2;text-align:left}}
+.warn{padding:0 16px 14px 52px;font-size:13px;color:var(--redink);font-weight:600}
+.go:disabled{opacity:.6}
+.mon{display:flex;flex-wrap:wrap;gap:6px 8px;align-items:center;padding:0 16px 14px 52px;margin-top:-6px}
+.mon span{background:var(--bg);border:1.5px solid var(--line);border-radius:8px;padding:4px 10px;font-weight:700;font-size:15px}
+.mon small{font-weight:600;color:var(--mute);margin-right:6px;font-size:13px}
+.mon em{font-style:normal;font-size:13px;color:var(--mute);flex-basis:100%}
+.months div{display:flex;justify-content:space-between;padding:6px 0;font-size:15px}
+.months span{color:var(--mute)}
+@media(max-width:560px){.mon{padding-left:16px}}
+.empty{padding:28px;border:1.5px dashed var(--line);border-radius:14px;color:var(--mute);text-align:center}
+aside{position:sticky;top:20px;background:var(--card);border-radius:16px;padding:22px}
+@media(max-width:900px){aside{position:static}}
+aside h2{font-size:19px;margin-bottom:12px}
+aside ul{list-style:none;margin:0 0 12px;padding:0}
+aside li{display:flex;justify-content:space-between;gap:10px;padding:9px 0;border-bottom:1px solid var(--line);font-size:15px}
+aside li b{white-space:nowrap}
+.total{display:flex;justify-content:space-between;align-items:baseline;margin:14px 0 4px}
+.total b{font-size:28px;color:var(--redink)}
+.note{font-size:13px;color:var(--mute);margin:0}
+.agree{display:flex;gap:10px;align-items:flex-start;font-weight:500;padding:14px;border-radius:12px;background:var(--card);cursor:pointer}
+.agree input{width:22px;height:22px;flex:none;accent-color:var(--red);margin-top:1px}
+details{margin-top:8px;font-size:14px;color:var(--mute)}
+summary{cursor:pointer;font-weight:600}
+.go{display:block;width:100%;min-height:54px;border:0;border-radius:12px;background:var(--red);color:#fff;font:inherit;font-size:18px;font-weight:800;cursor:pointer;margin-top:16px}
+.go:hover{filter:brightness(1.07)}
+dialog{border:0;border-radius:18px;padding:28px;max-width:min(520px,92vw);background:var(--bg);color:var(--ink)}
+dialog::backdrop{background:#0008}
+dialog h2{margin-bottom:10px}
+dialog table{width:100%;border-collapse:collapse;font-size:15px;margin:12px 0}
+dialog td{padding:6px 0;border-bottom:1px solid var(--line);vertical-align:top}
+dialog td:first-child{color:var(--mute);width:6.5em}
+dialog button{min-height:46px;padding:0 20px;border-radius:10px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);font:inherit;font-weight:700;cursor:pointer}
+footer{border-top:1px solid var(--line);padding-block:24px;color:var(--mute);font-size:14px}
+.sample{font-size:14px;color:var(--mute);margin:4px 0 0}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
 <body>
-<!-- 아래 FORM_URL에 Apps Script 웹 앱 주소(…/exec)를 넣으면 신청서가 열립니다 -->
-<div class="wait" id="wait">신청서를 준비하고 있습니다.<br>문의 010-2191-9674</div>
+<header class="band"><div class="in">
+  <p class="brand">스파르타영어수학해밀학원</p>
+  <h1>2027 겨울방학 특강 신청</h1>
+  <p>예비중2부터 예비고3까지 한 장으로 신청합니다. 학년을 고르면 그 학년의 특강과 방학 수업이 나오고, 반이나 레벨도 여기서 함께 고를 수 있어요.</p>
+  <div class="facts">
+    <div>대상<b>예비중2 ~ 예비고3</b></div>
+    <div>수업 기간<b>1월 ~ 2월 말</b></div>
+    <div>신청 문의<b>010-2191-9674</b></div>
+  </div>
+</div></header>
+
+<main class="band"><form id="form" class="in grid" novalidate>
+<div>
+  <section>
+    <h2><span>1</span>학생 정보</h2>
+    <p class="sub"><i style="color:var(--redink);font-style:normal">*</i> 표시는 꼭 적어 주세요.</p>
+    <div class="f">
+      <div id="w-name"><label for="name">학생 이름 <i>*</i></label><input type="text" id="name" autocomplete="name" maxlength="30"><div class="err">학생 이름을 적어 주세요.</div></div>
+      <div id="w-school"><label for="school">학교 <i>*</i></label><input type="text" id="school" placeholder="예: 해밀중학교" maxlength="40"><div class="err">학교를 적어 주세요.</div></div>
+      <div id="w-sphone"><label for="sphone">학생 연락처</label><input type="tel" id="sphone" inputmode="numeric" placeholder="010-0000-0000"></div>
+      <div id="w-pphone"><label for="pphone">학부모 연락처 <i>*</i></label><input type="tel" id="pphone" inputmode="numeric" placeholder="010-0000-0000"><div class="err">연락 가능한 번호를 적어 주세요.</div></div>
+    </div>
+    <div style="margin-top:18px" id="w-status"><label>재원 여부 <i>*</i></label>
+      <div class="pills">
+        <label class="pill"><input type="radio" name="status" value="재원생"><span>스파르타 재원생</span></label>
+        <label class="pill"><input type="radio" name="status" value="신규"><span>처음 다녀요</span></label>
+      </div><div class="err">재원 여부를 골라 주세요.</div>
+    </div>
+  </section>
+
+  <section>
+    <h2><span>2</span>학년 선택</h2>
+    <p class="sub">2027년 3월 기준 새 학년으로 골라 주세요.</p>
+    <div class="pills" id="grades"></div>
+    <div class="err" id="g-err" style="display:none">학년을 골라 주세요.</div>
+  </section>
+
+  <section id="s-course">
+    <h2><span>3</span>특강 선택</h2>
+    <p class="sub">여러 개를 고를 수 있어요. 반이나 레벨이 있는 강좌는 체크한 뒤 골라 주세요.</p>
+    <div id="list"></div>
+    <div class="err" id="c-err" style="display:none"></div>
+  </section>
+
+  <section>
+    <h2><span>4</span>남기실 말씀</h2>
+    <label for="memo" style="font-weight:500;color:var(--mute)">레벨 상담 희망, 형제 동시 수강, 독서실·도시락 문의 등</label>
+    <textarea id="memo" maxlength="500"></textarea>
+  </section>
+</div>
+
+<aside aria-label="신청 내역">
+  <h2>신청 내역</h2>
+  <p class="note" id="who">학년을 먼저 골라 주세요.</p>
+  <ul id="cart"></ul>
+  <div id="months" class="months"></div>
+  <div class="total"><span>수강료 합계</span><b id="sum">0원</b></div>
+  <p class="note" id="sumnote">교재비 별도. 수납 안내는 신청 확인 후 문자로 드립니다.</p>
+  <div style="margin-top:18px" id="w-agree">
+    <label class="agree"><input type="checkbox" id="agree"><span>개인정보 수집·이용에 동의합니다. <i style="color:var(--redink);font-style:normal">*</i></span></label>
+    <details><summary>자세히 보기</summary>수집 항목: 학생 이름, 학교, 학년, 연락처. 목적: 특강 반 배정과 수납 안내. 보유 기간: 특강 종료 후 1년. 동의하지 않으면 신청이 어렵습니다.</details>
+    <div class="err">동의가 필요해요.</div>
+  </div>
+  <button class="go" type="submit" id="go">특강 신청하기</button>
+</aside>
+</form></main>
+
+<footer class="band"><div class="in">스파르타영어수학해밀학원 · 신청 문의 010-2191-9674</div></footer>
+
+<dialog id="done">
+  <h2 id="d-title">신청이 접수되었어요</h2>
+  <p class="note" id="d-msg">아래 내용으로 접수되었습니다. 확인 후 문자로 안내드릴게요.</p>
+  <table id="recap"></table>
+  <p class="note" id="d-preview" style="margin-bottom:16px"></p>
+  <button type="button" id="close">닫기</button>
+</dialog>
+
 <script>
-const FORM_URL = "";
-if (FORM_URL) {
-  const f = document.createElement("iframe");
-  f.src = FORM_URL; f.title = "스파르타 겨울방학 특강 신청서";
-  document.getElementById("wait").replaceWith(f);
+{
+const G=["예비중2","예비중3","예비고1","예비고2","예비고3"];
+// s: [요일, 시작시, 끝시]  m: [12월, 1월, 2월] 금액(원), null이면 별도 안내
+const C=[
+ {id:"m2",m:[null,180000,60000],calc:1,g:0,sub:"수학",t:"유형잡이 특강",per:"1/11(월) ~ 2/3(수) · 8회",ft:"8회 240,000원",info:"유리수와 순환소수 · 식의 계산 · 일차부등식 대표 유형",
+  opts:[{l:"A반 · 김은정 선생님 (1M-BB · 1M-BC)",s:[["월수",10,12]]},{l:"B반 · 배영남 선생님 (1M-BA · 1M-BD)",s:[["월수",10,12]]}]},
+ {id:"m3a",m:[null,180000,60000],calc:1,g:1,sub:"수학",t:"공통수학1 특강",who:"배영남 선생님",per:"1/12(화) ~ 2/4(목) · 8회",s:[["화목",10,12]],ft:"8회 240,000원",info:"순열과 조합 6회 · 행렬 2회 · 교재 수학의 바이블 공통수학1",grp:"m3"},
+ {id:"m3b",m:[null,180000,60000],calc:1,g:1,sub:"수학",t:"이차방정식 ~ 이차함수 특강",who:"담당 추후 안내",per:"1/12(화) ~ 2/4(목) · 8회",s:[["화목",10,12]],ft:"8회 240,000원",info:"이차방정식 4회 · 이차함수 4회 (중3-1 후반부 선행)",grp:"m3"},
+ {id:"h1w",m:[null,650000,650000],g:2,sub:"수학",t:"윈터스쿨 공통수학1",per:"1/11(월) ~ 2/26(금) · 7주",ft:"월 650,000원 × 2개월",info:"수업료 월 35만원 + 의무 특강비 월 30만원 · 월별 분할 결제 가능 · 2/8·2/9 휴강",
+  opts:[{l:"레벨1반 (심화 · 고쟁이) · 임채호 원장 · 월수금 수업, 화목 클리닉",s:[["월화수목금",9,13]]},{l:"레벨2반 (개념·유형) · 김호인 선생님 · 월~금 9~11시 수업",s:[["월화수목금",9,13]]},{l:"레벨3반 (기초 · 중등 병행) · 김호인 선생님 · 월~금 11~13시 수업",s:[["월화수목금",9,13]]}]},
+ {id:"h1c2",m:[null,350000,350000],g:2,sub:"수학",t:"공통수학2 선택 특강",who:"임채호 원장",per:"1/13(수) ~ 2/26(금) · 14회",s:[["수금",14,16]],ft:"월 350,000원 × 2개월",info:"윈터스쿨 레벨1·2반만 신청 가능 · 단독 신청 불가 · 인원이 적으면 개설되지 않을 수 있음",need:{id:"h1w",o:[0,1]}},
+ {id:"h1sc",m:[null,160000,120000],calc:1,g:2,sub:"과학",t:"통합과학Ⅰ 방학특강",who:"김은성 선생님",per:"1/9(토) ~ 2/27(토) · 7회",s:[["토",10,12]],ft:"2개월 280,000원",info:"교재 오투 통합과학1 · 2/6 설 연휴 휴강"},
+ {id:"h1rd",m:[null,200000,200000],g:2,sub:"독서실",t:"독서실 이용",per:"12/21(월) ~ 2/28(일)",ft:"월 200,000원 × 2개월",info:"평일 9~22시 · 토 10~22시 · 일 자율 · 전체 기간 등록"},
+ {id:"h2al",m:[null,120000,120000],g:3,sub:"수학",t:"대수 정규수업 + 진도 특강",per:"1월 ~ 2월 · 주 1회 특강",ft:"특강비 240,000원 (1·2월 합산)",info:"정규 본 수업료 월 35만원 별도 · 진도 진행을 위해 특강 수강이 필요합니다",
+  opts:[{l:"레벨1반 · 임채호 원장 · 정규 화목 20~22시 · 특강 월 16~18시",s:[["화목",20,22],["월",16,18],["토",15,18]]},{l:"레벨2반 · 임채호 원장 · 정규 화목 18~20시 · 특강 월 14~16시",s:[["화목",18,20],["월",14,16],["토",14,18]]},{l:"레벨3반 · 김호인 선생님 · 정규 화목 18:30~20시 · 특강 금 18:30~20시",s:[["화목",18.5,20],["금",18.5,20],["토",14,18]]},{l:"레벨4반 (기초) · 임채호 원장 · 정규 월금 18:30~20시 · 특강 수 20~22시",s:[["월금",18.5,20],["수",20,22],["토",14,18]],m:null}]},
+ {id:"h2ca",m:[null,240000,240000],calc:1,g:3,sub:"수학",t:"미적분1 겨울 12회 특강",per:"1월 중순 ~ 2월 말 · 12회",ft:"12회 480,000원",info:"월별 분할 결제 가능 · 설 연휴 휴강",
+  opts:[{l:"레벨1반 · 임채호 원장 · 화목 16~18시 (1/12 개강)",s:[["화목",16,18]]},{l:"레벨2반 · 임채호 원장 · 화목 14~16시 (1/12 개강)",s:[["화목",14,16]]},{l:"레벨3반 · 김호인 선생님 · 금 20~22시 · 토 12~14시 (1/15 개강)",s:[["금",20,22],["토",12,14]]}]},
+ {id:"h3a",m:[350000,537500,650000],g:4,sub:"수학",t:"1안 미적분2 + 확률과 통계",per:"미적분2 12/18 ~ 2/27 · 확통 1/12 ~ 2/25",ft:"미적분2 월 35만원 + 확통 1월 187,500원 · 2월 30만원",info:"미적분2 임채호 원장 (금 20~22시 · 토 16~20시) · 확통 김호인 선생님",grp:"h3",
+  opts:[{l:"확통 레벨1 · 화목 17~18:30 (마플교과서)",s:[["금",20,22],["토",16,20],["화목",17,18.5]]},{l:"확통 레벨2 · 화목 18:30~20시 (수학의 바이블)",s:[["금",20,22],["토",16,20],["화목",18.5,20]]}]},
+ {id:"h3b",m:[350000,300000,300000],g:4,sub:"수학",t:"2안 대수 + 확률과 통계",per:"대수 12/16 ~ 1/9 · 확통 1/12 ~ 2/25",ft:"12월 35만 · 1월 30만 · 2월 30만원",info:"대수(지수·로그·삼각함수 리뷰) 임채호 원장 수 18~20시 · 토 16~18시 · 확통 김호인 선생님",grp:"h3",
+  opts:[{l:"확통 레벨1 · 화목 17~18:30 (마플교과서)",s:[["수",18,20],["토",16,18],["화목",17,18.5]]},{l:"확통 레벨2 · 화목 18:30~20시 (수학의 바이블)",s:[["수",18,20],["토",16,18],["화목",18.5,20]]}]},
+ {id:"h3c",m:[350000,350000,350000],g:4,sub:"수학",t:"3안 미적분2",who:"임채호 원장",per:"12/18(금) ~ 2/27(토)",s:[["금",20,22],["토",16,20]],ft:"월 350,000원",info:"금 20~22시 · 토 16~20시 · 기존 미적분1에 이어서 진행",grp:"h3"},
+ {id:"h3d",m:[87500,187500,300000],g:4,sub:"수학",t:"4안 확률과 통계",who:"김호인 선생님",per:"1/12(화) ~ 2/25(목)",ft:"12월 87,500원 + 1월 187,500원 + 2월 30만원",info:"12월 미적분1 3회 후 종강, 1월 확통부터 수강",grp:"h3",
+  opts:[{l:"레벨1 · 화목 17~18:30 (마플교과서)",s:[["화목",17,18.5]]},{l:"레벨2 · 화목 18:30~20시 (수학의 바이블)",s:[["화목",18.5,20]]}]}
+];
+const GRP={m3:"예비중3 두 특강은 같은 시간이라 하나만 고를 수 있어요.",h3:"예비고3은 1~4안 중 하나만 고를 수 있어요."};
+const $=id=>document.getElementById(id);
+const short=l=>(l.match(/^[^·(]+(\([^)]*\))?/)||[l])[0].trim();
+const esc=v=>String(v).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const won=n=>n.toLocaleString("ko-KR")+"원";
+let grade=null;const pick=new Map(); // id -> opt index (or -1 for none, null = not chosen yet)
+const slots=c=>c.opts?(pick.get(c.id)>=0?c.opts[pick.get(c.id)].s:[]):(c.s||[]);
+const MON=["12월","1월","2월"];
+const monOf=c=>c.opts&&pick.get(c.id)>=0&&"m" in c.opts[pick.get(c.id)]?c.opts[pick.get(c.id)].m:c.m;
+const feeOf=c=>{const m=monOf(c);return m?m.reduce((a,x)=>a+(x||0),0):null};
+const monTxt=m=>m?m.map((x,i)=>x?`${MON[i]} ${won(x)}`:"").filter(Boolean).join(" · "):"별도 안내";
+const clash=(a,b)=>slots(a).some(x=>slots(b).some(y=>[...x[0]].some(d=>y[0].includes(d))&&x[1]<y[2]&&y[1]<x[2]));
+function problems(){
+  const sel=C.filter(c=>pick.has(c.id)),out=[];
+  for(const c of sel){
+    if(c.opts&&!(pick.get(c.id)>=0))out.push(`${c.t}: 반(레벨)을 골라 주세요.`);
+    if(c.need&&!(pick.has(c.need.id)&&c.need.o.includes(pick.get(c.need.id))))out.push(`${c.t}: 윈터스쿨 레벨1·2반과 함께 신청해야 해요.`);
+  }
+  sel.forEach((a,i)=>sel.slice(i+1).forEach(b=>{if(clash(a,b))out.push(`${a.t} / ${b.t}: 시간이 겹쳐요.`)}));
+  return out;
+}
+$("grades").innerHTML=G.map((g,i)=>`<label class="pill"><input type="radio" name="grade" value="${i}" id="g${i}"><span>${g}</span></label>`).join("");
+function draw(){
+  if(grade===null){$("list").innerHTML=`<div class="empty">위에서 학년을 고르면 해당 학년 특강이 여기에 나옵니다.</div>`;}
+  else{
+    const rows=C.filter(c=>c.g===grade);
+    $("list").innerHTML=rows.map(c=>{
+      const on=pick.has(c.id);
+      const hit=on?C.filter(o=>o.id!==c.id&&pick.has(o.id)&&clash(o,c)):[];
+      const opt=c.opts&&on?`<div class="opts">${c.opts.map((o,i)=>`<label class="opt"><input type="radio" name="o-${c.id}" data-o="${c.id}" value="${i}" ${pick.get(c.id)===i?"checked":""}><span>${esc(o.l)}</span></label>`).join("")}</div>`:"";
+      return `<div class="course${on?" on":""}"><label class="ch"><input type="checkbox" data-id="${c.id}" ${on?"checked":""}>
+        <div><h3><span class="tag t-${c.sub==="수학"?"ma":c.sub==="과학"?"sc":"en"}">${c.sub}</span>${esc(c.t)}</h3>
+        <div class="meta">${esc(c.per)}${c.who?" · "+esc(c.who):""}</div>
+        <div class="meta">${esc(c.info)}</div></div>
+        <div class="price">${c.m?won(c.m.reduce((a,x)=>a+(x||0),0)):"별도 안내"}<span class="seat">총액</span></div></label>
+        <div class="mon">${c.m?c.m.map((x,i)=>x?`<span><small>${MON[i]}</small>${won(x)}</span>`:"").join(""):""}<em>${esc(c.ft)}${c.calc?" · 월별 금액은 회차 기준":""}</em></div>
+        ${opt}
+        ${hit.length?`<div class="warn">${hit.map(o=>esc(o.t)).join(", ")}: 시간이 겹쳐요</div>`:""}
+      </div>`}).join("")+(grade===1?`<p class="sample">${GRP.m3}</p>`:grade===4?`<p class="sample">${GRP.h3}</p>`:"");
+  }
+  const sel=C.filter(c=>pick.has(c.id));
+  $("who").textContent=grade===null?"학년을 먼저 골라 주세요.":`${G[grade]} · ${sel.length}개 선택`;
+  $("cart").innerHTML=sel.map(c=>{const f=feeOf(c),o=c.opts&&pick.get(c.id)>=0?short(c.opts[pick.get(c.id)].l):"";return `<li><span>${esc(c.t)}${o?" · "+esc(o):""}</span><b>${f===null?"별도":won(f)}</b></li>`}).join("");
+  $("sum").textContent=won(sel.reduce((a,c)=>a+(feeOf(c)||0),0));
+  $("months").innerHTML=MON.map((n,i)=>{const v=sel.reduce((a,c)=>a+((monOf(c)||[])[i]||0),0);return v?`<div><span>${n}</span><b>${won(v)}</b></div>`:""}).join("");
+  $("sumnote").textContent=(sel.some(c=>feeOf(c)===null)?"‘별도’ 항목은 합계에 들어가지 않았어요. ":"")+"교재비 별도. 수납 안내는 신청 확인 후 문자로 드립니다.";
+}
+$("grades").addEventListener("change",e=>{grade=+e.target.value;pick.clear();$("g-err").style.display="none";draw();});
+$("list").addEventListener("change",e=>{
+  const t=e.target;
+  if(t.dataset.id){const c=C.find(x=>x.id===t.dataset.id);
+    if(t.checked){if(c.grp)C.filter(x=>x.grp===c.grp).forEach(x=>pick.delete(x.id));pick.set(c.id,c.opts?(c.opts.length===1?0:-1):-1);}
+    else{pick.delete(c.id);}
+  } else if(t.dataset.o){pick.set(t.dataset.o,+t.value);}
+  $("c-err").style.display="none";draw();
+});
+const phone=el=>el.addEventListener("input",()=>{let v=el.value.replace(/\D/g,"").slice(0,11);el.value=v.length>7?`${v.slice(0,3)}-${v.slice(3,v.length-4)}-${v.slice(-4)}`:v.length>3?`${v.slice(0,3)}-${v.slice(3)}`:v;});
+phone($("sphone"));phone($("pphone"));
+// 신청 저장 주소: 구글 시트에 붙은 Apps Script 웹 앱(/exec). 한 번 배포하면 바뀌지 않습니다.
+const ENDPOINT="";
+const live=!!ENDPOINT&&location.hostname.endsWith("github.io");
+function showDone(rows,ok,msg){
+  $("d-title").textContent=ok?"신청이 접수되었어요":"접수하지 못했어요";
+  $("d-msg").textContent=msg;
+  $("recap").replaceChildren(...rows.map(([k,v])=>{const tr=document.createElement("tr");const a=document.createElement("td"),b=document.createElement("td");a.textContent=k;b.textContent=v;b.style.whiteSpace="pre-line";tr.append(a,b);return tr;}));
+  $("d-preview").textContent=live?"":"지금은 미리보기 화면이라 실제로 저장되지는 않습니다.";
+  $("done").showModal();
+}
+$("form").addEventListener("submit",e=>{
+  e.preventDefault();
+  const st=document.querySelector("input[name=status]:checked");
+  const checks=[["w-name",$("name").value.trim()],["w-school",$("school").value.trim()],["w-pphone",$("pphone").value.replace(/\D/g,"").length>=10],["w-status",st],["w-agree",$("agree").checked]];
+  let first=null;
+  for(const[w,ok]of checks){$(w).classList.toggle("bad",!ok);if(!ok&&!first)first=$(w);}
+  $("g-err").style.display=grade===null?"block":"none";if(grade===null&&!first)first=$("grades");
+  const pr=grade===null?[]:(pick.size?problems():["특강을 하나 이상 골라 주세요."]);
+  $("c-err").textContent=pr.join(" ");$("c-err").style.display=pr.length?"block":"none";if(pr.length&&!first)first=$("s-course");
+  if(first){first.scrollIntoView({behavior:"smooth",block:"center"});return;}
+  const sel=C.filter(c=>pick.has(c.id));
+  const courses=sel.map(c=>({title:c.t,opt:c.opts?c.opts[pick.get(c.id)].l:"",fee:feeOf(c),m:monOf(c)}));
+  const total=courses.reduce((a,c)=>a+(c.fee||0),0);
+  const data={name:$("name").value.trim(),school:$("school").value.trim(),grade:G[grade],sphone:$("sphone").value,pphone:$("pphone").value,status:st.value,memo:$("memo").value.trim(),courses,total};
+  const rows=[["학생",data.name],["학교·학년",`${data.school} · ${data.grade}`],["학부모",data.pphone],["재원 여부",data.status],["특강",courses.map(c=>c.title+(c.opt?` (${short(c.opt)})`:"")).join("\n")],...MON.map((n,i)=>[n,courses.reduce((a,c)=>a+((c.m||[])[i]||0),0)]).filter(r=>r[1]).map(r=>[r[0],won(r[1])]),["합계",won(total)+(courses.some(c=>c.fee===null)?" + 별도 안내":"")]];
+  if(!live){showDone(rows,true,"아래 내용으로 접수되었습니다. 확인 후 문자로 안내드릴게요.");return;}
+  const btn=$("go");btn.disabled=true;btn.textContent="접수 중…";
+  const fail=()=>{btn.disabled=false;btn.textContent="특강 신청하기";showDone([],false,"잠시 후 다시 시도해 주세요. 계속 안 되면 010-2191-9674로 연락 주세요.");};
+  fetch(ENDPOINT,{method:"POST",body:JSON.stringify(data)}).then(r=>r.json()).then(j=>{
+    if(!j||!j.ok)return fail();
+    btn.disabled=false;btn.textContent="특강 신청하기";showDone(rows,true,"아래 내용으로 접수되었습니다. 확인 후 문자로 안내드릴게요.");
+  }).catch(fail);
+});
+$("close").addEventListener("click",()=>$("done").close());
+["name","school","pphone"].forEach(id=>$(id).addEventListener("input",()=>$("w-"+id).classList.remove("bad")));
+$("agree").addEventListener("change",()=>$("w-agree").classList.remove("bad"));
+document.querySelectorAll("input[name=status]").forEach(r=>r.addEventListener("change",()=>$("w-status").classList.remove("bad")));
+draw();
 }
 </script>
 </body>
