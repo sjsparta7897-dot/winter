@@ -160,7 +160,7 @@ footer{border-top:1px solid var(--line);padding-block:24px;color:var(--mute);fon
   <section>
     <h2><span>2</span>학년 선택</h2>
     <p class="sub">2027년 3월 기준 새 학년으로 골라 주세요.</p>
-    <div class="gradeRow"><div class="pills" id="grades"></div><span class="divider" aria-hidden="true"></span><button type="button" class="pill room" id="room" aria-pressed="false"><span>독서실</span></button></div>
+    <div class="gradeRow"><div class="pills" id="grades"></div><span class="divider" aria-hidden="true"></span><button type="button" class="pill room" id="room" aria-pressed="false"><span>일우재</span></button></div>
     <div class="err" id="g-err" style="display:none">학년을 골라 주세요.</div>
   </section>
 
@@ -173,7 +173,7 @@ footer{border-top:1px solid var(--line);padding-block:24px;color:var(--mute);fon
 
   <section>
     <h2><span>4</span>남기실 말씀</h2>
-    <label for="memo" style="font-weight:500;color:var(--mute)">레벨 상담 희망, 형제 동시 수강, 독서실·도시락 문의 등</label>
+    <label for="memo" style="font-weight:500;color:var(--mute)">레벨 상담 희망, 형제 동시 수강, 일우재·도시락 문의 등</label>
     <textarea id="memo" maxlength="500"></textarea>
   </section>
 </div>
@@ -254,9 +254,9 @@ function problems(){
 $("grades").innerHTML=G.map((g,i)=>`<label class="pill"><input type="radio" name="grade" value="${i}" id="g${i}"><span>${g}</span></label>`).join("");
 function draw(){
   if(room){$("list").innerHTML=`<div class="course closed" aria-disabled="true"><div class="ch"><input type="checkbox" disabled tabindex="-1">
-        <div><h3><span class="tag t-en">독서실</span>독서실 이용<em>마감</em></h3>
+        <div><h3><span class="tag t-en">일우재</span>일우재 이용<em>마감</em></h3>
         <div class="meta">12/21(월) ~ 2/28(일) · 평일 9~22시 · 토 10~22시 · 일 자율</div>
-        <div class="meta">독서실 신청은 마감되었습니다. 문의 010-2191-9674</div></div>
+        <div class="meta">일우재 신청은 마감되었습니다. 문의 010-2191-9674</div></div>
         <div class="price">마감</div></div></div>`;}
   else if(grade===null){$("list").innerHTML=`<div class="empty">위에서 학년을 고르면 해당 학년 특강이 여기에 나옵니다.</div>`;}
   else{
@@ -276,7 +276,7 @@ function draw(){
       </div>`}).join("")+(grade===1?`<p class="sample">${GRP.m3}</p>`:grade===4?`<p class="sample">${GRP.h3}</p>`:"");
   }
   const sel=C.filter(c=>pick.has(c.id));
-  $("who").textContent=room?"독서실은 마감되었어요. 학년을 골라 주세요.":grade===null?"학년을 먼저 골라 주세요.":`${G[grade]} · ${sel.length}개 선택`;
+  $("who").textContent=room?"일우재은 마감되었어요. 학년을 골라 주세요.":grade===null?"학년을 먼저 골라 주세요.":`${G[grade]} · ${sel.length}개 선택`;
   $("cart").innerHTML=sel.map(c=>{const f=feeOf(c),o=c.opts&&pick.get(c.id)>=0?short(c.opts[pick.get(c.id)].l):"";return `<li><span>${esc(c.t)}${o?" · "+esc(o):""}</span><b>${f===null?"별도":won(f)}</b></li>`}).join("");
   $("sum").textContent=won(sel.reduce((a,c)=>a+(feeOf(c)||0),0));
   $("months").innerHTML=MON.map((n,i)=>{const v=sel.reduce((a,c)=>a+((monOf(c)||[])[i]||0),0);return v?`<div><span>${n}</span><b>${won(v)}</b></div>`:""}).join("");
