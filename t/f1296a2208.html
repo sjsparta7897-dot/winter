@@ -5,117 +5,99 @@
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
 <meta http-equiv="Pragma" content="no-cache">
 <meta http-equiv="Expires" content="0">
-<meta name="rev" content="1797516798">
+<meta name="rev" content="1797523183">
 <script>(function(){var m=document.querySelector('meta[name=rev]').content;fetch(location.pathname,{cache:'no-store'}).then(function(r){return r.ok?r.text():''}).then(function(t){var x=t.match(/<meta name="rev" content="([^"]+)"/);if(x&&x[1]!==m){document.open();document.write(t);document.close();}}).catch(function(){});})();</script>
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>최윤서 학생 겨울방학 시간표</title>
 <meta name="robots" content="noindex,nofollow">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <style>
-:root{color-scheme:light dark;
---bg:light-dark(#fff,#0e1b2a);--ink:light-dark(#182b40,#e6eef6);--deep:light-dark(#163456,#cfe0f2);--muted:light-dark(#54677c,#9db0c4);
---line:light-dark(#d5e1eb,#24384e);--wash:light-dark(#eef5fb,#152a40);--card:light-dark(#fff,#12233a);
---c-class:#163456;--c-special:#9a2a32;--c-other:#467b73;
---c-study:light-dark(#dbe8f5,#1f3e5f);--c-study-ink:light-dark(#145584,#cfe3f7);
---c-meal:light-dark(#eef1f4,#1b2b3d);--c-meal-ink:light-dark(#6a7b8d,#93a5b8);
---c-rest:light-dark(#f4f1ea,#2a2a24);--c-rest-ink:light-dark(#7a6d55,#c9bd9f);
---f:"Pretendard Variable",Pretendard,"Apple SD Gothic Neo","Malgun Gothic",sans-serif}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 var(--f);word-break:keep-all;overflow-x:clip;-webkit-text-size-adjust:100%}
-.top{background:linear-gradient(148deg,#164471,#10294a);color:#f1f6ff;padding:22px 18px 26px}
-.wrap{max-width:1240px;margin:0 auto}
-.brand{display:flex;justify-content:space-between;align-items:center;gap:12px;font-weight:800;font-size:15px;letter-spacing:-.03em;opacity:.92}
-.brand span{font-weight:600;font-size:13px;opacity:.8;white-space:nowrap}
-h1{margin:26px 0 6px;font-size:clamp(28px,6.4vw,46px);line-height:1.12;letter-spacing:-.045em;font-weight:900}
-.sub{margin:0;font-size:16px;color:#b2cdea;font-weight:600}
-.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:22px}
-.stats div{background:#ffffff14;border:1px solid #b2cdea40;border-radius:12px;padding:10px 10px}
-.stats b{display:block;white-space:nowrap;font-size:clamp(17px,4.8vw,24px);font-weight:850;letter-spacing:-.03em;line-height:1.2}
-.stats small{font-size:13px;color:#cddcec}
-main{padding:20px 16px 40px}
-.legend{display:flex;flex-wrap:wrap;gap:6px 14px;margin:0 0 14px;padding:0;list-style:none;font-size:14px;color:var(--muted)}
-.legend li{display:flex;align-items:center;gap:6px}
-.legend i{width:14px;height:14px;border-radius:4px;display:inline-block}
-.note{border-left:5px solid var(--c-special);background:var(--wash);padding:12px 16px;border-radius:0 10px 10px 0;margin:0 0 18px;font-size:15px}
-.note strong{color:var(--deep)}
-/* types */
-.t-class{background:var(--c-class);color:#fff}
-.t-special{background:var(--c-special);color:#fff}
-.t-other{background:var(--c-other);color:#fff}
-.t-study{background:var(--c-study);color:var(--c-study-ink)}
-.t-meal{background:var(--c-meal);color:var(--c-meal-ink)}
-.t-rest{background:var(--c-rest);color:var(--c-rest-ink)}
-:root:not([data-theme=light]) .t-class{background:light-dark(#163456,#2f5f93)}
-/* phone: day cards */
-.days{display:grid;gap:12px}
-.day{border:2px solid var(--line);border-radius:15px;background:var(--card);overflow:hidden}
-.day h2{margin:0;display:flex;align-items:baseline;gap:8px;padding:12px 16px;font-size:19px;color:var(--deep);letter-spacing:-.03em;border-bottom:1px solid var(--line)}
-.day h2 small{font-size:13px;color:var(--muted);font-weight:600}
-.day h2 em{margin-left:auto;font-style:normal;font-size:12px;font-weight:700;background:var(--c-special);color:#fff;border-radius:99px;padding:2px 9px}
-.day.today{border-color:var(--c-special)}
-.day ol{list-style:none;margin:0;padding:8px 10px 10px;display:grid;gap:6px}
-.day li{display:grid;grid-template-columns:96px 1fr auto;align-items:center;gap:10px;border-radius:10px;padding:9px 12px}
-.day li time{font-variant-numeric:tabular-nums;font-weight:700;font-size:14px;opacity:.9}
-.day li b{font-weight:750;font-size:16px}
-.day li span{font-size:12px;opacity:.85}
-.day .free{padding:6px 12px 14px;color:var(--muted);font-size:14px}
-/* wide: week grid */
+:root{--f:"Pretendard Variable",Pretendard,"Malgun Gothic","Apple SD Gothic Neo",sans-serif;--ink:#182b40;--deep:#163456;--muted:#54677c;--accent:#245781;--line:#d5e1eb;--wash:#e6eff8;--haemil:#467b73}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:var(--ink);font-family:var(--f);word-break:keep-all}
+.wrap{max-width:1240px;margin:0 auto;padding:0 18px}
+header{padding:28px 0 18px;display:flex;justify-content:space-between;align-items:flex-start;gap:16px}
+h1{margin:0;color:var(--deep);font-weight:900;font-size:clamp(30px,8vw,54px);line-height:1.12;letter-spacing:-.045em}
+.kicker{margin-top:10px;color:var(--accent);font-weight:760;font-size:clamp(14px,3.6vw,20px);letter-spacing:-.02em}
+.mark{width:clamp(44px,11vw,70px);height:auto;flex:none;margin-top:2px}
+.rule{height:2px;background:var(--ink);margin:4px 0 18px}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-bottom:22px}
+.stats div{border:2px solid var(--line);border-radius:12px;padding:10px 12px;background:#fff}
+.stats small{display:block;font-size:12.5px;font-weight:700;color:var(--muted);letter-spacing:-.02em}
+.stats b{display:block;margin-top:2px;font-size:clamp(19px,5vw,26px);font-weight:850;color:var(--deep);letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.stats div.s-study b{color:var(--accent)}.stats div.s-other b{color:#285a50}
+
+/* phone: day panels */
+.days{display:grid;gap:14px;padding-bottom:36px}
+.day{border:2px solid var(--line);border-radius:15px;overflow:hidden;background:#fff}
+.day h2{margin:0;padding:12px 18px;font-size:19px;font-weight:850;color:#fff;background:var(--deep);letter-spacing:-.02em;display:flex;align-items:center;gap:8px}
+.day.today h2{background:var(--accent)}
+.day h2 em{font-style:normal;font-size:12px;font-weight:750;background:#fff;color:var(--accent);border-radius:999px;padding:2px 9px}
+.day ol{list-style:none;margin:0;padding:4px 18px}
+.day li{display:grid;grid-template-columns:104px 1fr auto;align-items:center;gap:10px;padding:12px 0;border-bottom:1px solid var(--line)}
+.day li:last-child{border-bottom:0}
+.day time{font-size:14.5px;font-weight:700;color:var(--muted);font-variant-numeric:tabular-nums;letter-spacing:-.01em}
+.day li b{font-size:17px;font-weight:800;color:var(--ink);display:flex;align-items:center;gap:9px;letter-spacing:-.02em}
+.day li b::before{content:"";width:5px;height:20px;border-radius:3px;background:var(--c,#c9d6e2);flex:none}
+.day li span{font-size:13px;font-weight:700;color:var(--muted)}
+.day li.t-meal b,.day li.t-rest b{color:var(--muted);font-weight:650}
+.t-class{--c:#163456}.t-special{--c:#a42b32}.t-study{--c:#3d7fb5}.t-other{--c:#467b73}.t-meal{--c:#cfd8e1}.t-rest{--c:#e3d6c4}
 .grid{display:none}
+
+/* wide: weekly grid */
 @media (min-width:760px){
- .top{padding:26px 28px 30px}main{padding:22px 28px 44px}
- .head{display:grid;grid-template-columns:1fr auto;align-items:end;gap:24px}
- .stats{margin-top:0;grid-template-columns:repeat(3,minmax(110px,1fr))}
+ .wrap{padding:0 32px}
+ header{padding:44px 0 22px}
+ .stats{grid-template-columns:repeat(3,minmax(0,220px));gap:12px}
+ .stats div{padding:12px 16px}
  .days{display:none}
- .grid{display:grid;grid-template-columns:58px repeat(7,minmax(0,1fr));grid-template-rows:40px repeat(var(--n),minmax(44px,1fr));border:2px solid var(--line);border-radius:13px;overflow:hidden;background:var(--card);position:relative}
- .grid .dh{background:var(--deep);color:var(--bg);font-weight:750;font-size:15px;display:grid;place-items:center}
- :root:not([data-theme=light]) .grid .dh{background:light-dark(#163456,#1d3a5c);color:#fff}
- .grid .hr{font-size:13px;color:var(--muted);font-weight:650;padding:3px 8px 0 0;text-align:right;font-variant-numeric:tabular-nums;border-top:1px solid var(--line)}
+ .grid{display:grid;grid-template-columns:58px repeat(7,minmax(0,1fr));grid-template-rows:46px repeat(var(--n),minmax(44px,1fr));border:2px solid var(--line);border-radius:15px;overflow:hidden;margin-bottom:44px;background:#fff}
+ .grid .dh{background:var(--deep);color:#fff;font-weight:800;font-size:17px;display:flex;align-items:center;justify-content:center}
+ .grid .dh.today{background:var(--accent)}
+ .grid .corner{background:var(--deep)}
+ .grid .hr{font-size:13px;color:var(--muted);font-weight:700;padding:4px 9px 0 0;text-align:right;font-variant-numeric:tabular-nums;border-top:1px solid var(--line);background:#f6f9fc}
  .grid .cell{border-top:1px solid var(--line);border-left:1px solid var(--line)}
- .grid .dh.today{background:var(--c-special)}
- .ev{margin:3px;border-radius:8px;padding:6px 8px;display:flex;flex-direction:column;justify-content:center;text-align:center;line-height:1.25;z-index:1}
- .ev b{font-size:15px;font-weight:750;letter-spacing:-.02em}
- .ev time{font-size:12px;opacity:.85;font-variant-numeric:tabular-nums;margin-top:2px}
+ .ev{margin:3px;border-radius:8px;padding:6px 8px 6px 11px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;text-align:left;position:relative;overflow:hidden;z-index:1;background:#eef5fb;color:#104a77}
+ .ev::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--c)}
+ .ev b{font-size:15px;font-weight:800;line-height:1.2;letter-spacing:-.02em}
+ .ev time{font-size:12px;font-weight:650;opacity:.8;font-variant-numeric:tabular-nums;margin-top:3px}
+ .ev.t-class{background:var(--deep);color:#fff}.ev.t-class::before{background:#7fa6cc}
+ .ev.t-special{background:#a42b32;color:#fff}.ev.t-special::before{background:#eeb9bb}
+ .ev.t-other{background:#e9f3ef;color:#285a50}
+ .ev.t-meal{background:#f3f6f9;color:#6a7b8d}.ev.t-meal b{font-weight:650}
+ .ev.t-rest{background:#f7f2ea;color:#7a6a52}.ev.t-rest b{font-weight:650}
  .ev.short time{display:none}
 }
-@media (min-width:760px) and (max-height:500px){.grid{grid-template-rows:34px repeat(var(--n),minmax(34px,1fr))}.ev.short b{font-size:13px}}
-.foot{margin-top:18px;font-size:13px;color:var(--muted);display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px}
-/* print: landscape A4, one page */
-@page{size:A4 landscape;margin:9mm 10mm}
+/* print: landscape A4 one page */
+@page{size:A4 landscape;margin:8mm}
 @media print{
- :root{color-scheme:light}
  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
- body{background:#fff;color:#182b40;font-size:11pt}
- .top{padding:5mm 7mm;border-radius:3mm;background:linear-gradient(148deg,#164471,#10294a)!important}
- .head{display:grid;grid-template-columns:1fr auto;align-items:end;gap:8mm}
- h1{margin:0 0 2mm!important;font-size:22pt}.sub{font-size:10.5pt}.brand{font-size:10pt}
- .stats{margin:0;grid-template-columns:repeat(3,32mm);gap:2.5mm}.stats div{padding:2mm 3mm;border-radius:2mm}.stats b{font-size:14pt}.stats small{font-size:8pt}
- main{padding:3.5mm 0 0}
- .legend{font-size:8.5pt;margin-bottom:2mm}.note{font-size:9pt;padding:1.6mm 4mm;margin-bottom:2.5mm}
+ .wrap{max-width:none;padding:0}
+ header{padding:0 0 3mm}
+ h1{font-size:24pt}.kicker{font-size:10.5pt;margin-top:1.5mm}.mark{width:15mm}
+ .rule{margin:0 0 3mm;height:.5mm}
+ .stats{grid-template-columns:repeat(3,48mm);gap:3mm;margin-bottom:3mm}
+ .stats div{padding:1.5mm 3mm;border-width:.4mm;border-radius:2.5mm}.stats small{font-size:7.5pt}.stats b{font-size:12pt;margin-top:0}
  .days{display:none}
- .grid{display:grid;grid-template-columns:13mm repeat(7,minmax(0,1fr));grid-template-rows:7mm repeat(var(--n),9.3mm);border:.5mm solid #d5e1eb;border-radius:2.5mm;overflow:hidden;break-inside:avoid}
- .grid .dh{background:#163456!important;color:#fff!important;font-size:10pt;font-weight:750;display:grid;place-items:center}
- .grid .dh.today{background:#163456!important}
- .grid .hr{font-size:8pt;color:#54677c;text-align:right;padding:.6mm 2mm 0 0;border-top:.2mm solid #d5e1eb}
- .grid .cell{border-top:.2mm solid #d5e1eb;border-left:.2mm solid #d5e1eb}
- .ev{margin:.6mm;border-radius:1.6mm;padding:.5mm 1.5mm;display:flex;flex-direction:column;justify-content:center;text-align:center;line-height:1.2;z-index:1}
- .ev b{font-size:9.5pt}.ev time{font-size:7.5pt;opacity:.85}.ev.short time{display:none}
- .t-class{background:#163456!important;color:#fff!important}.t-study{background:#dbe8f5!important;color:#145584!important}
- .t-meal{background:#eef1f4!important;color:#6a7b8d!important}.t-rest{background:#f4f1ea!important;color:#7a6d55!important}
- .foot{margin-top:2mm;font-size:8pt}
+ .grid{display:grid;grid-template-columns:12mm repeat(7,minmax(0,1fr));grid-template-rows:7mm repeat(var(--n),11mm);border:.4mm solid var(--line);border-radius:3mm;overflow:hidden;margin:0}
+ .grid .dh{background:var(--deep)!important;color:#fff;font-weight:800;font-size:10pt;display:flex;align-items:center;justify-content:center}
+ .grid .corner{background:var(--deep)}
+ .grid .hr{font-size:7.5pt;color:var(--muted);font-weight:700;text-align:right;padding:.6mm 2mm 0 0;border-top:.2mm solid var(--line);background:#f6f9fc}
+ .grid .cell{border-top:.2mm solid var(--line);border-left:.2mm solid var(--line)}
+ .ev{margin:.6mm;border-radius:1.5mm;padding:.8mm 1.5mm .8mm 2.4mm;display:flex;flex-direction:column;justify-content:center;position:relative;overflow:hidden;background:#eef5fb;color:#104a77}
+ .ev::before{content:"";position:absolute;left:0;top:0;bottom:0;width:.9mm;background:var(--c)}
+ .ev b{font-size:9pt;font-weight:800;line-height:1.15}.ev time{font-size:7pt;opacity:.8;margin-top:.4mm}
+ .ev.t-class{background:var(--deep);color:#fff}.ev.t-class::before{background:#7fa6cc}
+ .ev.t-special{background:#a42b32;color:#fff}
+ .ev.t-other{background:#e9f3ef;color:#285a50}
+ .ev.t-meal{background:#f3f6f9;color:#6a7b8d}.ev.t-rest{background:#f7f2ea;color:#7a6a52}
+ .ev.short time{display:none}
+ .grid .dh.today{background:var(--deep)!important}
 }
 </style>
 </head>
 <body>
-<!--
-  ===== 새 학생 시간표 만들기 =====
-  아래 <script id="data"> 안의 내용만 바꾸면 됩니다.
-  - student: 학생 이름 / grade: 학년 / period: 기간 문구 / updated: 작성일
-  - notes: 안내 문구 (여러 줄 가능)
-  - week: 요일별 일정. [시작시, 끝시, "이름", "종류"]  (예: [20, 22, "스파르타 대수", "class"])
-  - 종류: class(스파르타 수업) · special(특강) · study(자기주도 학습) · other(다른 수업) · meal(식사) · rest(휴식)
-  - 요일에 "화"처럼 다른 요일 이름을 적으면 그 요일과 같은 일정으로 표시됩니다.
--->
 <script id="data" type="application/json">
 {
  "academy": "스파르타영어수학해밀학원",
@@ -367,22 +349,19 @@ main{padding:20px 16px 40px}
 }
 </script>
 
-<header class="top">
- <div class="wrap">
-  <h1 style="margin:0 0 14px">최윤서 학생 캠퍼스 고1</h1>
-  <div class="brand"><div id="academy">스파르타영어수학해밀학원</div></div>
-  <div class="head">
-   <div>
-   </div>
-   <div class="stats" id="stats"></div>
+<div class="wrap">
+ <header>
+  <div>
+   <h1>최윤서 학생 캠퍼스 고1</h1>
+   <div class="kicker" id="kicker"></div>
   </div>
- </div>
-</header>
-
-<main class="wrap">
+  <img class="mark" src="sparta.png" alt="스파르타">
+ </header>
+ <div class="rule"></div>
+ <div class="stats" id="stats"></div>
  <section class="days" id="days" aria-label="요일별 일정"></section>
  <section class="grid" id="grid" aria-label="주간 시간표"></section>
-</main>
+</div>
 
 <script>
 {
@@ -393,28 +372,20 @@ const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'
 const hh=h=>String(h).padStart(2,'0')+':00';
 const ev=d=>{let v=D.week[d]||[];if(typeof v==='string')v=D.week[v]||[];return v.map(([s,e,n,t])=>({s,e,n,t})).sort((a,b)=>a.s-b.s)};
 const today=DAYS[(new Date().getDay()+6)%7];
+document.getElementById('kicker').textContent=D.academy+' · 겨울방학 주간 시간표';
 
-document.title=D.student+' 학생 겨울방학 시간표';
-document.getElementById('academy').textContent=D.academy;
-
-// weekly totals
 const tot={};DAYS.forEach(d=>ev(d).forEach(x=>tot[x.t]=(tot[x.t]||0)+x.e-x.s));
-const stats=[['class','special'],['study'],['other']].map(ks=>[ks.map(k=>TYPES[k]).join('·'),ks.reduce((a,k)=>a+(tot[k]||0),0)]).filter(x=>x[1]>0);
-document.getElementById('stats').innerHTML=stats.map(([l,h])=>'<div><b>주 '+h+'시간</b><small>'+esc(l)+'</small></div>').join('');
+const stats=[[['class','special'],'class'],[['study'],'study'],[['other'],'other']].map(([ks,c])=>[ks.map(k=>TYPES[k]).join('·'),ks.reduce((a,k)=>a+(tot[k]||0),0),c]).filter(x=>x[1]>0);
+document.getElementById('stats').innerHTML=stats.map(([l,h,c])=>'<div class="s-'+c+'"><small>'+esc(l)+'</small><b>주 '+h+'시간</b></div>').join('');
 
-const used=Object.keys(TYPES).filter(k=>tot[k]);
-
-// phone cards
 document.getElementById('days').innerHTML=DAYS.map(d=>{
- const L=ev(d),main=L.filter(x=>x.t!=='meal');
- return '<article class="day'+(d===today?' today':'')+'"><h2>'+d+'요일'+(d===today?'<em>오늘</em>':'')+'</h2>'+
-  (main.length?'<ol>'+L.map(x=>'<li class="t-'+x.t+'"><time>'+hh(x.s)+' – '+hh(x.e)+'</time><b>'+esc(x.n)+'</b><span>'+(x.e-x.s)+'시간</span></li>').join('')+'</ol>'
-  :'<ol>'+L.map(x=>'<li class="t-'+x.t+'"><time>'+hh(x.s)+' – '+hh(x.e)+'</time><b>'+esc(x.n)+'</b><span></span></li>').join('')+'</ol><p class="free">정해진 수업 없이 자유롭게 보내는 날입니다.</p>')+
- '</article>'}).join('');
+ const L=ev(d);
+ return '<article class="day'+(d===today?' today':'')+'"><h2>'+d+'요일'+(d===today?'<em>오늘</em>':'')+'</h2><ol>'+
+  L.map(x=>'<li class="t-'+x.t+'"><time>'+hh(x.s)+' – '+hh(x.e)+'</time><b>'+esc(x.n)+'</b><span>'+(x.e-x.s)+'시간</span></li>').join('')+
+ '</ol></article>'}).join('');
 
-// week grid
 const g=document.getElementById('grid'),n=D.end-D.start;g.style.setProperty('--n',n);
-let h='<div></div>'+DAYS.map((d,i)=>'<div class="dh'+(d===today?' today':'')+'" style="grid-column:'+(i+2)+';grid-row:1">'+d+'</div>').join('');
+let h='<div class="corner" style="grid-column:1;grid-row:1"></div>'+DAYS.map((d,i)=>'<div class="dh'+(d===today?' today':'')+'" style="grid-column:'+(i+2)+';grid-row:1">'+d+'</div>').join('');
 for(let r=0;r<n;r++){h+='<div class="hr" style="grid-column:1;grid-row:'+(r+2)+'">'+(D.start+r)+'시</div>';for(let c=0;c<7;c++)h+='<div class="cell" style="grid-column:'+(c+2)+';grid-row:'+(r+2)+'"></div>'}
 DAYS.forEach((d,i)=>ev(d).forEach(x=>{h+='<div class="ev t-'+x.t+(x.e-x.s<2?' short':'')+'" style="grid-column:'+(i+2)+';grid-row:'+(x.s-D.start+2)+' / '+(x.e-D.start+2)+'"><b>'+esc(x.n)+'</b><time>'+hh(x.s)+'–'+hh(x.e)+'</time></div>'}));
 g.innerHTML=h;
