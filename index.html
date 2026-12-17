@@ -107,6 +107,15 @@ summary{cursor:pointer;font-weight:600}
 .go:hover{filter:brightness(1.07)}
 dialog{border:0;border-radius:18px;padding:28px;max-width:min(520px,92vw);background:var(--bg);color:var(--ink)}
 dialog::backdrop{background:#0008}
+.busy{position:fixed;inset:0;z-index:50;display:none;place-items:center;background:#0f152299}
+.busy.on{display:grid}
+.busy>div{background:var(--bg);color:var(--ink);border-radius:18px;padding:28px 32px;max-width:min(420px,88vw);text-align:center;box-shadow:0 20px 50px #0005}
+.busy b{display:block;font-size:22px;margin:12px 0 6px}
+.busy p{margin:0;color:var(--mute);font-size:15px}
+.spin{width:40px;height:40px;margin:0 auto;border:4px solid var(--line);border-top-color:var(--red);border-radius:50%;animation:sp 0.9s linear infinite}
+.okm{width:52px;height:52px;margin:0 auto;border-radius:50%;background:var(--red);display:grid;place-items:center}
+@keyframes sp{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){.spin{animation:none}}
 dialog h2{margin-bottom:10px}
 dialog table{width:100%;border-collapse:collapse;font-size:15px;margin:12px 0}
 dialog td{padding:6px 0;border-bottom:1px solid var(--line);vertical-align:top}
@@ -187,6 +196,7 @@ footer{border-top:1px solid var(--line);padding-block:24px;color:var(--mute);fon
 
 <footer class="band"><div class="in">스파르타영어수학해밀학원 · 신청 문의 010-2191-9674</div></footer>
 
+<div class="busy" id="busy" role="status" aria-live="polite"><div id="busyBox"></div></div>
 <dialog id="done">
   <h2 id="d-title">신청이 접수되었어요</h2>
   <p class="note" id="d-msg">아래 내용으로 접수되었습니다. 확인 후 문자로 안내드릴게요.</p>
@@ -225,7 +235,7 @@ const $=id=>document.getElementById(id);
 const short=l=>(l.match(/^[^·(]+(\([^)]*\))?/)||[l])[0].trim();
 const esc=v=>String(v).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const won=n=>n.toLocaleString("ko-KR")+"원";
-let grade=null,room=false;const pick=new Map(); // id -> opt index (or -1 for none, null = not chosen yet)
+let sending=false,grade=null,room=false;const pick=new Map(); // id -> opt index (or -1 for none, null = not chosen yet)
 const slots=c=>c.opts?(pick.get(c.id)>=0?c.opts[pick.get(c.id)].s:[]):(c.s||[]);
 const MON=["12월","1월","2월"];
 const monOf=c=>c.opts&&pick.get(c.id)>=0&&"m" in c.opts[pick.get(c.id)]?c.opts[pick.get(c.id)].m:c.m;
@@ -309,14 +319,28 @@ $("form").addEventListener("submit",e=>{
   const total=courses.reduce((a,c)=>a+(c.fee||0),0);
   const data={name:$("name").value.trim(),school:$("school").value.trim(),grade:G[grade],sphone:$("sphone").value,pphone:$("pphone").value,status:st.value,memo:$("memo").value.trim(),courses,total};
   const rows=[["학생",data.name],["학교·학년",`${data.school} · ${data.grade}`],["학부모",data.pphone],["재원 여부",data.status],["특강",courses.map(c=>c.title+(c.opt?` (${short(c.opt)})`:"")).join("\n")],...MON.map((n,i)=>[n,courses.reduce((a,c)=>a+((c.m||[])[i]||0),0)]).filter(r=>r[1]).map(r=>[r[0],won(r[1])]),["합계",won(total)+(courses.some(c=>c.fee===null)?" + 별도 안내":"")]];
-  if(!live){showDone(rows,true,"아래 내용으로 접수되었습니다. 확인 후 문자로 안내드릴게요.");return;}
+  if(sending)return;sending=true;
   const btn=$("go");btn.disabled=true;btn.textContent="접수 중…";
-  const fail=()=>{btn.disabled=false;btn.textContent="특강 신청하기";showDone([],false,"잠시 후 다시 시도해 주세요. 계속 안 되면 010-2191-9674로 연락 주세요.");};
-  fetch(ENDPOINT,{method:"POST",body:JSON.stringify(data)}).then(r=>r.json()).then(j=>{
-    if(!j||!j.ok)return fail();
-    btn.disabled=false;btn.textContent="특강 신청하기";showDone(rows,true,"아래 내용으로 접수되었습니다. 확인 후 문자로 안내드릴게요.");
-  }).catch(fail);
+  busy("wait");
+  const fail=()=>{sending=false;btn.disabled=false;btn.textContent="특강 신청하기";busy();showDone([],false,"잠시 후 다시 시도해 주세요. 계속 안 되면 010-2191-9674로 연락 주세요.");};
+  const ok=()=>{busy("ok");setTimeout(()=>{resetAll();busy();sending=false;btn.disabled=false;btn.textContent="특강 신청하기";},2800);};
+  if(!live){setTimeout(ok,600);return;}
+  fetch(ENDPOINT,{method:"POST",mode:"no-cors",body:JSON.stringify(data)}).then(ok).catch(fail);
 });
+function busy(s){
+  const b=$("busy"),box=$("busyBox");
+  if(!s){b.classList.remove("on");return;}
+  box.innerHTML=s==="wait"?'<div class="spin"></div><b>접수 중입니다</b><p>잠시만 기다려 주세요. 버튼을 다시 누르지 않으셔도 됩니다.</p>'
+    :'<div class="okm"><svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></div><b>접수되었습니다</b><p>확인 후 문자로 안내드릴게요.'+(live?'':'<br>(미리보기라 실제로 저장되지는 않습니다)')+'</p>';
+  b.classList.add("on");
+}
+function resetAll(){
+  $("form").reset();grade=null;room=false;pick.clear();
+  $("room").setAttribute("aria-pressed","false");
+  document.querySelectorAll(".bad").forEach(x=>x.classList.remove("bad"));
+  $("g-err").style.display="none";$("c-err").style.display="none";
+  draw();window.scrollTo({top:0});
+}
 $("close").addEventListener("click",()=>$("done").close());
 ["name","school","pphone"].forEach(id=>$(id).addEventListener("input",()=>$("w-"+id).classList.remove("bad")));
 $("agree").addEventListener("change",()=>$("w-agree").classList.remove("bad"));
