@@ -5,7 +5,7 @@
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
 <meta http-equiv="Pragma" content="no-cache">
 <meta http-equiv="Expires" content="0">
-<meta name="rev" content="1797598573">
+<meta name="rev" content="1797598588">
 <script>(function(){var m=document.querySelector('meta[name=rev]').content;fetch(location.pathname,{cache:'no-store'}).then(function(r){return r.ok?r.text():''}).then(function(t){var x=t.match(/<meta name="rev" content="([^"]+)"/);if(x&&x[1]!==m){document.open();document.write(t);document.close();}}).catch(function(){});})();</script>
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>최서정 학생 겨울방학 시간표</title>
@@ -52,7 +52,7 @@ h1{margin:0;color:var(--deep);font-weight:900;font-size:clamp(30px,8vw,54px);lin
  .stats{grid-template-columns:repeat(3,minmax(0,220px));gap:12px}
  .stats div{padding:12px 16px}
  .days{display:none}
- .grid{display:grid;grid-template-columns:58px repeat(7,minmax(0,1fr));grid-template-rows:46px repeat(var(--n),minmax(44px,1fr));border:2px solid var(--line);border-radius:15px;overflow:hidden;margin-bottom:44px;background:#fff}
+ .grid{display:grid;grid-template-columns:58px repeat(7,minmax(0,1fr));grid-template-rows:46px repeat(var(--n),minmax(22px,1fr));border:2px solid var(--line);border-radius:15px;overflow:hidden;margin-bottom:44px;background:#fff}
  .grid .dh{background:var(--deep);color:#fff;font-weight:800;font-size:17px;display:flex;align-items:center;justify-content:center}
  .grid .dh.today{background:var(--accent)}
  .grid .corner{background:var(--deep)}
@@ -80,7 +80,7 @@ h1{margin:0;color:var(--deep);font-weight:900;font-size:clamp(30px,8vw,54px);lin
  .stats{grid-template-columns:repeat(3,48mm);gap:3mm;margin-bottom:3mm}
  .stats div{padding:1.5mm 3mm;border-width:.4mm;border-radius:2.5mm}.stats small{font-size:7.5pt}.stats b{font-size:12pt;margin-top:0}
  .days{display:none}
- .grid{display:grid;grid-template-columns:12mm repeat(7,minmax(0,1fr));grid-template-rows:7mm repeat(var(--n),11mm);border:.4mm solid var(--line);border-radius:3mm;overflow:hidden;margin:0}
+ .grid{display:grid;grid-template-columns:12mm repeat(7,minmax(0,1fr));grid-template-rows:7mm repeat(var(--n),5.5mm);border:.4mm solid var(--line);border-radius:3mm;overflow:hidden;margin:0}
  .grid .dh{background:var(--deep)!important;color:#fff;font-weight:800;font-size:10pt;display:flex;align-items:center;justify-content:center}
  .grid .corner{background:var(--deep)}
  .grid .hr{font-size:7.5pt;color:var(--muted);font-weight:700;text-align:right;padding:.6mm 2mm 0 0;border-top:.2mm solid var(--line);background:#f6f9fc}
@@ -120,9 +120,15 @@ h1{margin:0;color:var(--deep);font-weight:900;font-size:clamp(30px,8vw,54px);lin
   "화": [
    [
     13,
-    14,
+    13.5,
     "점심",
     "meal"
+   ],
+   [
+    13.5,
+    15.5,
+    "확률과통계 수업",
+    "class"
    ]
   ],
   "수": [
@@ -136,9 +142,15 @@ h1{margin:0;color:var(--deep);font-weight:900;font-size:clamp(30px,8vw,54px);lin
   "목": [
    [
     13,
-    14,
+    13.5,
     "점심",
     "meal"
+   ],
+   [
+    13.5,
+    15.5,
+    "확률과통계 수업",
+    "class"
    ]
   ],
   "금": [
@@ -201,7 +213,7 @@ const D=JSON.parse(document.getElementById('data').textContent);
 const DAYS=['월','화','수','목','금','토','일'];
 const TYPES={class:'스파르타 수업',special:'특강',study:'자기주도 학습',other:'다른 수업',meal:'식사',rest:'휴식'};
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const hh=h=>String(h).padStart(2,'0')+':00';
+const hh=h=>String(Math.floor(h)).padStart(2,'0')+':'+(h%1?'30':'00');
 const ev=d=>{let v=D.week[d]||[];if(typeof v==='string')v=D.week[v]||[];return v.map(([s,e,n,t])=>({s,e,n,t})).sort((a,b)=>a.s-b.s)};
 const today=DAYS[(new Date().getDay()+6)%7];
 document.getElementById('kicker').textContent=D.academy+' · 겨울방학 주간 시간표';
@@ -216,10 +228,10 @@ document.getElementById('days').innerHTML=DAYS.map(d=>{
   L.map(x=>'<li class="t-'+x.t+'"><time>'+hh(x.s)+' – '+hh(x.e)+'</time><b>'+esc(x.n)+'</b><span>'+(x.e-x.s)+'시간</span></li>').join('')+
  '</ol></article>'}).join('');
 
-const g=document.getElementById('grid'),n=D.end-D.start;g.style.setProperty('--n',n);
+const g=document.getElementById('grid'),n=D.end-D.start;g.style.setProperty('--n',n*2);
 let h='<div class="corner" style="grid-column:1;grid-row:1"></div>'+DAYS.map((d,i)=>'<div class="dh'+(d===today?' today':'')+'" style="grid-column:'+(i+2)+';grid-row:1">'+d+'</div>').join('');
-for(let r=0;r<n;r++){h+='<div class="hr" style="grid-column:1;grid-row:'+(r+2)+'">'+(D.start+r)+'시</div>';for(let c=0;c<7;c++)h+='<div class="cell" style="grid-column:'+(c+2)+';grid-row:'+(r+2)+'"></div>'}
-DAYS.forEach((d,i)=>ev(d).forEach(x=>{h+='<div class="ev t-'+x.t+(x.e-x.s<2?' short':'')+'" style="grid-column:'+(i+2)+';grid-row:'+(x.s-D.start+2)+' / '+(x.e-D.start+2)+'"><b>'+esc(x.n)+'</b><time>'+hh(x.s)+'–'+hh(x.e)+'</time></div>'}));
+for(let r=0;r<n;r++){h+='<div class="hr" style="grid-column:1;grid-row:'+(2*r+2)+' / span 2">'+(D.start+r)+'시</div>';for(let c=0;c<7;c++)h+='<div class="cell" style="grid-column:'+(c+2)+';grid-row:'+(2*r+2)+' / span 2"></div>'}
+DAYS.forEach((d,i)=>ev(d).forEach(x=>{h+='<div class="ev t-'+x.t+(x.e-x.s<1.5?' short':'')+'" style="grid-column:'+(i+2)+';grid-row:'+(2*(x.s-D.start)+2)+' / '+(2*(x.e-D.start)+2)+'"><b>'+esc(x.n)+'</b><time>'+hh(x.s)+'–'+hh(x.e)+'</time></div>'}));
 g.innerHTML=h;
 }
 </script>
