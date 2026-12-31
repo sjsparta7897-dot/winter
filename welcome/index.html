@@ -78,9 +78,15 @@ button{border:0;background:none;color:#fff;font:700 17px "Noto Sans KR",sans-ser
 .cover svg{max-height:38vh}
 .cover .swipe{color:#1c3d9c;font-weight:700;font-size:19px;margin:0;position:sticky;bottom:0}
 .cover svg{flex:1 1 0;min-height:0;max-height:none}.cover .txt{padding-top:26px}
+.top{position:relative;overflow:hidden;height:108px;padding:0 22px 17px;align-items:flex-end;font-size:29px;line-height:1.3}
+.top::before{content:"";position:absolute;right:-34px;top:-30px;width:210px;height:246px;background:url(data:image/png;base64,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) 0 0/100% auto no-repeat;opacity:.17}
+.top span{position:relative}
+.part+.part{margin-top:34px;padding-top:30px;border-top:6px solid var(--s)}
+.pts>div:last-child,.prom li:last-child{border:0;margin:0;padding-bottom:0}
+section:not(.cover):not(.close){background:linear-gradient(#fff,#fff) 0 100%/100% 26px no-repeat local,linear-gradient(#0e274800,#0e274838) 0 100%/100% 16px no-repeat scroll,#fff}
 </style></head><body><div class="wrap">
 <main id="book" tabindex="0" aria-label="스파르타수학해밀학원 웰컴북">
-<section id="p1" class="cover"><div class="txt"><p class="wb">웰컴북 · Welcome book</p><h1>스파르타수학<br/>해밀학원</h1><p class="tag">아이의 가능성을 발견하고,<br/>최선의 결과까지 함께합니다.</p><div class="depts"><a href="#p6">초등부</a><a href="#p12">중등부</a><a href="#p17">고등부</a></div><p class="place">해밀 · 산울</p></div><svg aria-hidden="true" viewbox="0 0 520 440">
+<section id="p1" class="cover"><div class="txt"><p class="wb">웰컴북 · Welcome book</p><h1>스파르타수학<br/>해밀학원</h1><p class="tag">아이의 가능성을 발견하고,<br/>최선의 결과까지 함께합니다.</p><div class="depts"><a href="#p5">초등부</a><a href="#p6">중등부</a><a href="#p7">고등부</a></div><p class="place">해밀 · 산울</p></div><svg aria-hidden="true" viewbox="0 0 520 440">
 <defs>
 <lineargradient id="sky" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#2a52c0"></stop><stop offset="1" stop-color="#1c3d9c"></stop></lineargradient>
 </defs>
@@ -114,13 +120,14 @@ button{border:0;background:none;color:#fff;font:700 17px "Noto Sans KR",sans-ser
 <path d="M367 74 L418 88 L367 104Z" fill="#ff6b4a"></path>
 </g>
 </svg><p class="swipe">옆으로 밀어서 넘겨 보세요 <i aria-hidden="true">›</i></p></section>
-<section id="p2"><div class="top"><span>차례</span></div><div class="in"><p class="tip">누르면 그 장으로 이동합니다.</p><nav class="toc"><a href="#p3" class="t-welcome "><span>환영합니다</span><span class="pg">3쪽 ›</span></a><a href="#p4" class="t-direction "><span>지향하는 교육</span><span class="pg">4쪽 ›</span></a><a href="#p6" class="t-el el"><span>초등부</span><span class="pg">6쪽 ›</span></a><a href="#p12" class="t-mi mi"><span>중등부</span><span class="pg">12쪽 ›</span></a><a href="#p17" class="t-hi hi"><span>고등부</span><span class="pg">17쪽 ›</span></a><a href="#p23" class="t-attend "><span>출결·보강</span><span class="pg">23쪽 ›</span></a><a href="#p25" class="t-comm "><span>소통</span><span class="pg">25쪽 ›</span></a><a href="#p26" class="t-rules "><span>생활 규칙</span><span class="pg">26쪽 ›</span></a><a href="#p29" class="t-fee "><span>수강료·환불</span><span class="pg">29쪽 ›</span></a><a href="#p31" class="t-contact "><span>상담 문의</span><span class="pg">31쪽 ›</span></a></nav></div></section>
+<section id="p2"><div class="top"><span>차례</span></div><div class="in"><p class="tip">누르면 그 장으로 이동합니다.</p><nav class="toc"><a href="#p3" class="t-welcome "><span>환영합니다</span><span class="pg">3쪽 ›</span></a><a href="#p4" class="t-direction "><span>지향하는 교육</span><span class="pg">4쪽 ›</span></a><a href="#p5" class="t-el el"><span>초등부</span><span class="pg">5쪽 ›</span></a><a href="#p6" class="t-mi mi"><span>중등부</span><span class="pg">6쪽 ›</span></a><a href="#p7" class="t-hi hi"><span>고등부</span><span class="pg">7쪽 ›</span></a><a href="#p8" class="t-attend "><span>출결·보강</span><span class="pg">8쪽 ›</span></a><a href="#p9" class="t-comm "><span>소통</span><span class="pg">9쪽 ›</span></a><a href="#p10" class="t-rules "><span>생활 규칙</span><span class="pg">10쪽 ›</span></a><a href="#p11" class="t-fee "><span>수강료·환불</span><span class="pg">11쪽 ›</span></a><a href="#p12" class="t-contact "><span>상담 문의</span><span class="pg">12쪽 ›</span></a></nav></div></section>
 <section id="p3" class="welcome"><div class="top"><span>환영합니다</span></div><div class="in">
 <div class="lead"><h2>스파르타수학해밀학원에 오신 것을 환영합니다</h2><p>아이에게 맞는 배움, 끝까지 함께하는 지도</p></div><p class="quote">좋은 학원은 아이의 가능성을 발견하고, 그 아이에게 맞는 방법으로 최선의 결과를 이끌어내는 곳이라고 생각합니다.</p>
 <p>스파르타는 정확한 진단과 체계적인 수업, 촘촘한 관리로 학생의 성장을 돕습니다. 낯선 환경에 적응하는 첫날부터 자신의 목표를 향해 나아가는 순간까지 함께하겠습니다.</p>
 <p>이 웰컴북에는 학년별 수업 방식과 학원 생활에 필요한 안내를 담았습니다. 궁금한 점은 담당 선생님과 편하게 나누어 주세요.</p>
 </div></section>
-<section id="p4" class="direction"><div class="top"><span>지향하는 교육</span><span class="nth">1 / 2</span></div><div class="in">
+<section id="p4" class="direction"><div class="top"><span>지향하는 교육</span></div><div class="in">
+<div class="part">
 <div class="lead"><h2>이곳에서 시작해, 더 넓은 가능성으로</h2><p>해밀동과 산울동 학생들의 도전을 함께합니다</p></div><figure aria-hidden="true" class="art"><svg preserveaspectratio="xMidYMid slice" viewbox="0 0 1000 260">
 <defs><lineargradient id="g3" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#cfdcff"></stop><stop offset="1" stop-color="#eef3ff"></stop></lineargradient></defs>
 <rect fill="url(#g3)" height="260" width="1000"></rect>
@@ -136,9 +143,9 @@ button{border:0;background:none;color:#fff;font:700 17px "Noto Sans KR",sans-ser
 <p>학생이 사는 지역이 목표의 크기를 정하지는 않습니다. 자신의 실력을 정확히 알고, 필요한 공부를 꾸준히 이어가면 더 넓은 진학의 가능성을 열 수 있습니다.</p>
 <p>새롬동과 종촌동에서 학생들을 지도하며 쌓아온 경험과 입시 노하우를 해밀동에서도 이어가겠습니다.</p>
 </div>
-</div></section>
-<section id="p5" class="direction"><div class="top"><span>지향하는 교육</span><span class="nth">2 / 2</span></div><div class="in">
-<div>
+</div>
+<div class="part">
+<div class="lead"><h2>학습 방향과 지도를 연결합니다</h2></div><div>
 <p>스파르타는 학생에게 필요한 학습 방향을 찾고, 그 방향이 실제 성장으로 이어지도록 수업과 관리를 연결합니다.</p>
 <p>해밀동과 산울동의 학생들이 더 큰 목표에 도전하고 좋은 결과를 만들어갈 수 있도록, 수업과 지도에 책임을 다하겠습니다.</p>
 </div>
@@ -147,8 +154,10 @@ button{border:0;background:none;color:#fff;font:700 17px "Noto Sans KR",sans-ser
 <div style="--c:var(--mi)"><b>중등부</b><span>스스로 계획하고 복기하는 힘을 기릅니다.</span></div>
 <div style="--c:var(--hi)"><b>고등부</b><span>목표를 향한 몰입과 입시 전략으로 끝까지 함께합니다.</span></div>
 </div>
+</div>
 </div></section>
-<section id="p6" class="el"><div class="top"><span>초등부 등원과 수업</span><span class="nth">1 / 6</span></div><div class="in">
+<section id="p5" class="el"><div class="top"><span>초등부</span></div><div class="in">
+<div class="part">
 <div class="lead"><h2>수 감각부터 차근차근</h2><p>등원 일정 · 수업 방식 · 주간테스트 · 월반</p></div><div class="blk"><h3>등원과 수업</h3>
 
 <p>주 3회 등원합니다: 월⁠·⁠수⁠·⁠금 / 화⁠·⁠목⁠·⁠토 / 화⁠·⁠목⁠·⁠금.</p>
@@ -161,17 +170,14 @@ button{border:0;background:none;color:#fff;font:700 17px "Noto Sans KR",sans-ser
 <div class="facts"><div><b>3:40 – 5:10</b><span>수업</span></div><div><b>5:10 – 5:50</b><span>일일클리닉</span></div></div>
 <p>주 2회는 1시간 30분 수업(오후 3시 40분~5시 10분)과 40분 일일클리닉(오후 5시 10분~5시 50분)을 진행합니다. 수업 요일은 월⁠·⁠수 또는 화⁠·⁠목입니다. 나머지 주 1회는 금요일 또는 토요일에 주간테스트를 진행합니다.</p>
 </div>
-</div></section>
-<section id="p7" class="el"><div class="top"><span>초등부 반 편성</span><span class="nth">2 / 6</span></div><div class="in">
-<div class="blk"><h3>반 편성과 수업 방식</h3>
+</div>
+<div class="part">
+<div class="lead"><h2>한 반은 최대 6명입니다</h2></div><div class="blk"><h3>반 편성과 수업 방식</h3>
 
 <div class="facts"><div><b>최대 6명</b><span>한 반 정원</span></div><div><b>판서식</b><span>+ 개별 첨삭</span></div><div><b>주 3회</b><span>등원</span></div></div>
 <p>진도와 실력이 비슷한 학생들로 반을 편성하며, 한 반 정원은 최대 6명입니다.</p>
 <p>중⁠·⁠고등부와 같은 판서식 수업을 기본으로 하되, 개별 첨삭을 함께 진행합니다. 짧게 설명한 뒤 학생 혼자 오랫동안 문제를 풀게 하는 방식 대신, 풀이 과정과 이해도를 살피며 지도합니다.</p>
-</div>
-</div></section>
-<section id="p8" class="el"><div class="top"><span>초등부 테스트와 월반</span><span class="nth">3 / 6</span></div><div class="in">
-<div class="blk"><h3>주간테스트</h3>
+</div><div class="blk"><h3>주간테스트</h3>
 
 <p>월⁠·⁠수⁠·⁠금반과 화⁠·⁠목⁠·⁠금반은 금요일, 화⁠·⁠목⁠·⁠토반은 토요일 오전 10시에 진행합니다.</p>
 <p>금⁠·⁠토요일 간 일정 변경은 담당 선생님과 상의한 후 가능합니다.</p>
@@ -180,20 +186,21 @@ button{border:0;background:none;color:#fff;font:700 17px "Noto Sans KR",sans-ser
 <p>현재 반보다 실력이 월등해진 경우 수시로 월반할 수 있습니다.</p>
 <p>월반의 시기와 사유는 학부모님께 사전에 안내한 후 진행합니다.</p>
 </div>
-</div></section>
-<section id="p9" class="el"><div class="top"><span>초등부 수업 방법</span><span class="nth">4 / 6</span></div><div class="in">
+</div>
+<div class="part">
 <div class="lead"><h2>초등부 수업은 이렇게 진행합니다</h2><p>수학을 좋아하는 마음과 탄탄한 기본기를 함께 기릅니다</p></div><div class="pts"><div><h4>작은 약속부터 지킵니다</h4><p>등원 시간, 숙제, 바른 수업 자세를 중요하게 지도합니다. 작은 지각이나 일부 숙제 누락도 가볍게 넘기지 않으며, 약속을 지키는 습관을 기릅니다.</p></div>
-<div><h4>수 감각과 연산 능력을 먼저 다집니다</h4><p>초등 시기에는 숫자와 친해지고 수를 편하게 다루는 경험을 충분히 쌓습니다. 특별한 경우를 제외하면 사고력 수학과 심화과정을 진행하지 않으며, 수학에 흥미를 느낄 수 있도록 직관력과 연산 능력을 기릅니다.</p></div></div>
-</div></section>
-<section id="p10" class="el"><div class="top"><span>초등부 수업 방법</span><span class="nth">5 / 6</span></div><div class="in">
-<div class="pts"><div><h4>한 번 배울 때 충분히 익힙니다</h4><p>진도를 빠르게 마치는 데 그치지 않고, 배우는 과정에서 이해와 연습을 충분히 쌓습니다. 다음 단계로 넘어갈 수 있는 기본기를 갖추는 데 집중합니다.</p></div>
+<div><h4>수 감각과 연산 능력을 먼저 다집니다</h4><p>초등 시기에는 숫자와 친해지고 수를 편하게 다루는 경험을 충분히 쌓습니다. 특별한 경우를 제외하면 사고력 수학과 심화과정을 진행하지 않으며, 수학에 흥미를 느낄 수 있도록 직관력과 연산 능력을 기릅니다.</p></div>
+<div><h4>한 번 배울 때 충분히 익힙니다</h4><p>진도를 빠르게 마치는 데 그치지 않고, 배우는 과정에서 이해와 연습을 충분히 쌓습니다. 다음 단계로 넘어갈 수 있는 기본기를 갖추는 데 집중합니다.</p></div>
 <div><h4>문제 속에서 개념을 익힙니다</h4><p>개념 설명에만 머무르지 않고 다양한 문제를 풀며 그 의미와 쓰임을 되짚습니다. 수학을 여러 관점에서 바라보는 경험을 함께 쌓습니다.</p></div>
-<div><h4>준비된 시기에 중등 과정을 시작합니다</h4><p>무리한 선행은 학습의 흥미와 자신감을 떨어뜨릴 수 있습니다. 중등 과정의 시작 시점은 학생의 이해도와 학습 상태를 살피고, 담당 선생님과 충분히 상담하고 논의한 후 결정합니다.</p></div></div>
-</div></section>
-<section id="p11" class="el"><div class="top"><span>초등부 약속</span><span class="nth">6 / 6</span></div><div class="in">
+<div><h4>준비된 시기에 중등 과정을 시작합니다</h4><p>무리한 선행은 학습의 흥미와 자신감을 떨어뜨릴 수 있습니다. 중등 과정의 시작 시점은 학생의 이해도와 학습 상태를 살피고, 담당 선생님과 충분히 상담하고 논의한 후 결정합니다.</p></div>
+</div>
+</div>
+<div class="part">
 <div class="lead"><h2>초등부 — 수학을 좋아하고, 배울 준비를 갖추도록</h2><p>초·중등부 약속 · 수학을 오래 해낼 수 있는 힘을 남기겠습니다</p></div><ul class="d"><li>수학에 흥미를 느끼는 성공 경험을 쌓겠습니다.</li><li>수에 대한 직관과 연산 감각을 기르겠습니다.</li><li>시간⁠·⁠숙제⁠·⁠수업 자세의 작은 약속부터 익히겠습니다.</li><li>아이의 이해 속도에 맞춰, 무리한 선행을 조장하지 않겠습니다.</li><li>중학생이 되기 전 필요한 연산⁠·⁠개념⁠·⁠수업 태도를 준비하겠습니다.</li></ul>
+</div>
 </div></section>
-<section id="p12" class="mi"><div class="top"><span>중등부 등원과 수업</span><span class="nth">1 / 5</span></div><div class="in">
+<section id="p6" class="mi"><div class="top"><span>중등부</span></div><div class="in">
+<div class="part">
 <div class="lead"><h2>계획하고, 실행하고, 복기합니다</h2><p>등원 일정 · 수업 시간 · 반 편성 · 월반</p></div><div class="blk"><h3>등원과 수업</h3>
 
 <p>주 3회 등원하며, 월⁠·⁠수⁠·⁠금반 또는 화⁠·⁠목⁠·⁠토반으로 운영합니다. 초등부와 달리 별도의 주간테스트 없이 3회 모두 수업을 진행합니다.</p>
@@ -203,10 +210,7 @@ button{border:0;background:none;color:#fff;font:700 17px "Noto Sans KR",sans-ser
 <div><b>② 2시간 수업반</b>
 <ul class="d"><li>월⁠·⁠수 또는 화⁠·⁠목: 2시간 수업</li><li>금요일 또는 토요일: 1시간 30분 수업</li></ul></div>
 </div>
-</div>
-</div></section>
-<section id="p13" class="mi"><div class="top"><span>중등부 반 편성과 월반</span><span class="nth">2 / 5</span></div><div class="in">
-<div class="blk"><h3>반 편성과 수업 방식</h3>
+</div><div class="blk"><h3>반 편성과 수업 방식</h3>
 
 <div class="facts"><div><b>6~8명</b><span>한 반 인원</span></div><div><b>판서식</b><span>수업</span></div></div>
 <p>진도와 실력이 비슷한 학생들로 반을 편성하고 판서식 수업을 진행합니다. 한 반 인원은 6~8명입니다.</p>
@@ -215,29 +219,27 @@ button{border:0;background:none;color:#fff;font:700 17px "Noto Sans KR",sans-ser
 <p>현재 반보다 실력이 월등해진 경우 수시로 월반할 수 있습니다.</p>
 <p>학부모님께 월반의 시기와 사유를 사전에 안내하고, 논의한 후 진행합니다.</p>
 </div>
-</div></section>
-<section id="p14" class="mi"><div class="top"><span>중등부 수업 방법</span><span class="nth">3 / 5</span></div><div class="in">
+</div>
+<div class="part">
 <div class="lead"><h2>중등부 수업은 이렇게 진행합니다</h2><p>계획하고, 점검하고, 스스로 공부하는 힘을 기릅니다</p></div><div class="pts"><div><h4>시험 준비의 전 과정을 연습합니다</h4><p>시험 대비 계획을 세우고 실행하는 습관부터 기릅니다. 시험이 끝나면 점수와 함께 준비 과정을 돌아보며, 잘된 점과 개선할 점을 찾아 다음 계획에 반영합니다.</p></div>
-<div><h4>아이의 현재 상태에서 출발합니다</h4><p>선행의 범위나 교재의 반복 횟수에 모든 학생에게 맞는 정답은 없습니다. 학생마다 이해가 깊어지는 시기와 학습 속도가 다르므로, 현재의 이해도와 준비 상태를 먼저 진단합니다. 학부모님의 걱정을 함께 나누고, 아이에게 필요한 방향을 설명드리겠습니다.</p></div></div>
-</div></section>
-<section id="p15" class="mi"><div class="top"><span>중등부 수업 방법</span><span class="nth">4 / 5</span></div><div class="in">
-<div class="pts"><div><h4>오래 공부할 수 있는 힘을 기릅니다</h4><p>중등 시기에는 고등 학습을 버틸 수 있는 공부 습관과 학습 체력을 쌓아야 합니다. 만점만을 목표로 과도하게 소진하기보다, 꾸준히 계획을 실천하고 성취를 경험하도록 지도합니다.</p></div>
-<div><h4>진단을 바탕으로 방법을 조정합니다</h4><p>부족한 점을 나열하는 데 그치지 않고 학생에게 맞는 방법을 제시합니다. 계획이 잘 맞지 않으면 다른 방법을 찾고, 진행 상황을 학부모님과 지속적으로 공유합니다. 성장과 정체, 수정이 필요한 지점까지 솔직하게 나누며 더 나은 방향을 찾겠습니다.</p></div></div>
-</div></section>
-<section id="p16" class="mi"><div class="top"><span>중등부 약속</span><span class="nth">5 / 5</span></div><div class="in">
+<div><h4>아이의 현재 상태에서 출발합니다</h4><p>선행의 범위나 교재의 반복 횟수에 모든 학생에게 맞는 정답은 없습니다. 학생마다 이해가 깊어지는 시기와 학습 속도가 다르므로, 현재의 이해도와 준비 상태를 먼저 진단합니다. 학부모님의 걱정을 함께 나누고, 아이에게 필요한 방향을 설명드리겠습니다.</p></div>
+<div><h4>오래 공부할 수 있는 힘을 기릅니다</h4><p>중등 시기에는 고등 학습을 버틸 수 있는 공부 습관과 학습 체력을 쌓아야 합니다. 만점만을 목표로 과도하게 소진하기보다, 꾸준히 계획을 실천하고 성취를 경험하도록 지도합니다.</p></div>
+<div><h4>진단을 바탕으로 방법을 조정합니다</h4><p>부족한 점을 나열하는 데 그치지 않고 학생에게 맞는 방법을 제시합니다. 계획이 잘 맞지 않으면 다른 방법을 찾고, 진행 상황을 학부모님과 지속적으로 공유합니다. 성장과 정체, 수정이 필요한 지점까지 솔직하게 나누며 더 나은 방향을 찾겠습니다.</p></div>
+</div>
+</div>
+<div class="part">
 <div class="lead"><h2>중등부 — 스스로 공부하고, 다음 도전을 준비하도록</h2><p>초·중등부 약속 · 수학을 오래 해낼 수 있는 힘을 남기겠습니다</p></div><ul class="d"><li>학습 체력을 기르는 시기에 과도하게 소진시키지 않겠습니다.</li><li>시험 후에는 잘된 점과 개선할 점을 함께 복기하겠습니다.</li><li>자신의 꿈을 구체적으로 생각하고 공부의 이유를 찾도록 돕겠습니다.</li><li>이해도와 준비 상태를 살피며 선행의 시기를 결정하겠습니다.</li><li>계산의 정확도와 속도, 식을 다루는 감각을 꾸준히 기르겠습니다.</li><li>100점만을 바라보기보다 성장의 방향을 살피겠습니다.</li></ul>
+</div>
 </div></section>
-<section id="p17" class="hi"><div class="top"><span>고등부 등원과 수업</span><span class="nth">1 / 6</span></div><div class="in">
+<section id="p7" class="hi"><div class="top"><span>고등부</span></div><div class="in">
+<div class="part">
 <div class="lead"><h2>레벨별로, 목표까지</h2><p>등원 일정 · 레벨별 수업 · 클리닉 · 숙제 관리</p></div><div class="blk"><h3>등원과 수업</h3>
 
 <div class="facts"><div><b>주 3회</b><span>등원</span></div><div><b>2시간 × 2</b><span>판서식 수업</span></div><div><b>3~4시간</b><span>주 1회 클리닉</span></div></div>
 <p>주 3회 등원하며, 요일은 학년과 과목에 따라 다릅니다.</p>
 <p>주 2회는 회당 2시간의 판서식 수업, 주 1회는 3~4시간의 클리닉을 진행합니다.</p>
 <p>클리닉 시간에는 질문 횟수에 제한 없이 질문하고, 그 주에 생긴 부족한 부분을 해결합니다.</p>
-</div>
-</div></section>
-<section id="p18" class="hi"><div class="top"><span>고등부 레벨과 숙제</span><span class="nth">2 / 6</span></div><div class="in">
-<div class="blk"><h3>레벨별 반 구성</h3>
+</div><div class="blk"><h3>레벨별 반 구성</h3>
 
 <p>실력에 따라 레벨 1~4로 반을 나누어 수업합니다.</p>
 <div class="levels">
@@ -252,26 +254,26 @@ button{border:0;background:none;color:#fff;font:700 17px "Noto Sans KR",sans-ser
 <p>지정된 기한까지 단체 카카오톡방에 숙제 사진을 올리면 조교 선생님과 담당 선생님이 확인합니다.</p>
 <p><b>숙제를 이행하지 않으면 경고를 받거나 퇴원 조치될 수 있습니다.</b></p>
 </div>
-</div></section>
-<section id="p19" class="hi"><div class="top"><span>고등부 수업 방법</span><span class="nth">3 / 6</span></div><div class="in">
+</div>
+<div class="part">
 <div class="lead"><h2>고등부 수업은 이렇게 진행합니다</h2><p>목표를 세우고, 깊이 몰입하며, 끝까지 완주합니다</p></div><div class="pts"><div><h4>후회 없이 준비하는 경험을 만듭니다</h4><p>시험 대비 계획을 구체적으로 세우고, 정해진 기간 동안 자신의 열정과 힘을 충분히 쏟도록 지도합니다. 끝까지 몰입해 준비한 경험이 다음 도전의 자신감으로 이어지게 합니다.</p></div>
-<div><h4>진학의 시야를 넓힙니다</h4><p>가깝고 익숙하다는 이유만으로 목표를 미리 제한하지 않습니다. 서울을 포함한 더 넓은 지역의 대학과 배움의 기회를 살펴보고, 학생이 자신의 가능성에 맞는 목표를 세우도록 돕습니다.</p></div></div>
-</div></section>
-<section id="p20" class="hi"><div class="top"><span>고등부 수업 방법</span><span class="nth">4 / 6</span></div><div class="in">
-<div class="pts"><div><h4>수업과 입시 전략을 연결합니다</h4><p>학군지와 비교해 활용할 수 있는 강점을 찾고, 입시컨설팅을 통해 학교생활기록부 준비와 진로 방향을 함께 점검합니다. 내신부터 정시 준비까지 연결해 지도합니다.</p></div>
-<div><h4>고등학교 3년을 함께합니다</h4><p>고등부 선생님들은 학생의 시험 일정과 학습 흐름을 함께 살피며 지도합니다. 세종시에서 쌓아온 지도 경험을 바탕으로, 흔들리는 시기에도 계획을 조정하고 목표를 향해 다시 나아가도록 끝까지 돕겠습니다.</p></div></div>
-</div></section>
-<section id="p21" class="hi"><div class="top"><span>고등부 약속</span><span class="nth">5 / 6</span></div><div class="in">
+<div><h4>진학의 시야를 넓힙니다</h4><p>가깝고 익숙하다는 이유만으로 목표를 미리 제한하지 않습니다. 서울을 포함한 더 넓은 지역의 대학과 배움의 기회를 살펴보고, 학생이 자신의 가능성에 맞는 목표를 세우도록 돕습니다.</p></div>
+<div><h4>수업과 입시 전략을 연결합니다</h4><p>학군지와 비교해 활용할 수 있는 강점을 찾고, 입시컨설팅을 통해 학교생활기록부 준비와 진로 방향을 함께 점검합니다. 내신부터 정시 준비까지 연결해 지도합니다.</p></div>
+<div><h4>고등학교 3년을 함께합니다</h4><p>고등부 선생님들은 학생의 시험 일정과 학습 흐름을 함께 살피며 지도합니다. 세종시에서 쌓아온 지도 경험을 바탕으로, 흔들리는 시기에도 계획을 조정하고 목표를 향해 다시 나아가도록 끝까지 돕겠습니다.</p></div>
+</div>
+</div>
+<div class="part">
 <div class="lead"><h2>끝까지 해낸 경험이 다음 도전의 자신감이 되도록</h2><p>고등부 약속</p></div><ul class="prom"><li><b>후회 없이 준비한 경험을 남기겠습니다</b><span>한 번쯤은 자신의 힘을 충분히 쏟아 시험을 준비하고, 그 경험을 다음 목표의 디딤돌로 삼게 하겠습니다.</span></li>
 <li><b>몰입과 집중을 경험하게 하겠습니다</b><span>계획을 끝까지 실천하는 과정에서 몰입의 의미를 스스로 느끼도록 돕겠습니다.</span></li>
-<li><b>“나도 할 수 있다”는 자신감을 기르겠습니다</b><span>수학에서의 성취가 다른 과목과 새로운 도전으로 이어지도록 돕겠습니다.</span></li></ul>
-</div></section>
-<section id="p22" class="hi"><div class="top"><span>고등부 약속</span><span class="nth">6 / 6</span></div><div class="in">
-<ul class="prom"><li><b>더 넓은 가능성에 도전하게 하겠습니다</b><span>현재의 실력을 정확히 진단하고, 더 나은 진학의 기회를 향해 나아가도록 돕겠습니다.</span></li>
+<li><b>“나도 할 수 있다”는 자신감을 기르겠습니다</b><span>수학에서의 성취가 다른 과목과 새로운 도전으로 이어지도록 돕겠습니다.</span></li>
+<li><b>더 넓은 가능성에 도전하게 하겠습니다</b><span>현재의 실력을 정확히 진단하고, 더 나은 진학의 기회를 향해 나아가도록 돕겠습니다.</span></li>
 <li><b>3년 동안 곁을 지키겠습니다</b><span>흔들리는 순간마다 함께 계획을 세우고, 포기하지 않도록 힘이 되는 멘토가 되겠습니다.</span></li>
-<li><b>진로를 함께 고민하겠습니다</b><span>점수와 입시를 넘어 학생의 관심과 진로를 함께 살피고, 현실적인 선택을 준비하겠습니다.</span></li></ul>
+<li><b>진로를 함께 고민하겠습니다</b><span>점수와 입시를 넘어 학생의 관심과 진로를 함께 살피고, 현실적인 선택을 준비하겠습니다.</span></li>
+</ul>
+</div>
 </div></section>
-<section id="p23" class="attend"><div class="top"><span>출결과 연락</span><span class="nth">1 / 2</span></div><div class="in">
+<section id="p8" class="attend"><div class="top"><span>출결 · 보강</span></div><div class="in">
+<div class="part">
 <div class="lead"><h2>등원부터 결석, 보강까지</h2><p>특이사항은 미리 알려주세요.</p></div><div class="blk"><h3>등하원 출결</h3>
 
 
@@ -282,25 +284,24 @@ button{border:0;background:none;color:#fff;font:700 17px "Noto Sans KR",sans-ser
 <p>결석이나 지각이 예상되거나, 가족 행사 등으로 숙제를 마치지 못한 경우에는 카카오톡으로 먼저 알려주세요.</p>
 <p>등원 문자가 오지 않았다면 학생의 등원 여부를 확인해 주세요.</p>
 </div>
-</div></section>
-<section id="p24" class="attend"><div class="top"><span>결석과 보강</span><span class="nth">2 / 2</span></div><div class="in">
+</div>
+<div class="part">
 <div class="lead"><h2>결석과 보강 안내</h2><p>정해진 수업을 꾸준히 지키는 것이 학습의 기본입니다</p></div><div class="pts"><div><h4>보강 원칙</h4><p>개인 사정, 가족 외식, 여행, 친구와의 약속 등으로 인한 결석은 미리 알려주셔도 원칙적으로 보강 대상에 포함되지 않습니다. 질병이나 학교 행사 등 부득이한 결석은 담당 선생님과 상의해 주세요. 당일 결석을 통보한 경우에는 보강이 어렵습니다.</p></div>
 <div><h4>결석 후 학습</h4><p>부득이하게 결석한 경우, 빠진 수업의 보강 영상 자료를 보내드립니다. 학생은 다음 수업 전에 자료를 보고 내용을 충분히 익힌 후 수업에 참여합니다.</p></div>
 <div><h4>추가 보강</h4><p>학습 공백을 줄이기 위해 담당 선생님의 재량에 따라 보강 수업을 진행할 수 있습니다. 보강은 담당 선생님이 아닌 다른 선생님이 진행할 수도 있습니다.</p></div></div>
+</div>
 </div></section>
-<section id="p25" class="comm"><div class="top"><span>소통</span></div><div class="in">
+<section id="p9" class="comm"><div class="top"><span>소통</span></div><div class="in">
 <div class="lead"><h2>학부모님과 이렇게 소통합니다</h2><p>수업과 생활의 변화를 함께 확인합니다.</p></div><p>학부모님, 담당 선생님, 부서 팀장님, 원장이 함께하는 단체 카카오톡방을 운영합니다. 담당 선생님의 안내 내용은 팀장님과 원장도 함께 확인합니다.</p>
 <p>매일 수업 진행 사항을 카카오톡으로 안내합니다. 카카오톡 안내와 별도로 매월 1회 이상 정기 상담을 진행합니다.</p>
 <p>수업 중 발생한 특이사항은 신속하게 공유합니다. 학원의 특별한 소식이나 주요 공지는 카카오톡과 문자로 함께 안내합니다.</p><div class="blk"><h3>안내 예시</h3><dl class="ex"><dt>출결 상태</dt><dd>등원</dd><dt>학습 과정</dt><dd>중등수학 1-1</dd><dt>수업 진도</dt><dd>문자와 식 — 일차식의 연산</dd></dl></div>
 </div></section>
-<section id="p26" class="rules"><div class="top"><span>생활 규칙</span><span class="nth">1 / 3</span></div><div class="in">
-<div class="lead"><h2>함께 집중하고 배우기 위한 기준입니다</h2><p>학생들이 지켜야 할 약속과, 지켜지지 않을 때의 기준입니다.</p></div><p class="cap">학생들이 지켜야 할 약속</p><div class="blk"><h3>등원할 때</h3><ol class="rules"><li>등원과 하원 시 출결을 입력합니다.</li><li>수업 시작 전에 도착합니다.</li><li>휴대폰은 개인 사물함에 보관합니다.</li><li>냄새가 나는 음식이나 음료는 가져오지 않습니다.</li></ol></div>
-</div></section>
-<section id="p27" class="rules"><div class="top"><span>생활 규칙</span><span class="nth">2 / 3</span></div><div class="in">
-<div class="lead"><h2>학생들이 지켜야 할 약속</h2></div><div class="blk"><h3>강의실에서</h3><ol class="rules"><li>벽에 기대어 앉지 않습니다.</li><li>벽에 낙서하거나 시설을 훼손하지 않습니다.</li><li>바닥에 쓰레기를 버리지 않습니다.</li><li>지우개 가루는 한곳에 모아 정리합니다.</li><li>수업 중에는 옆 학생과 대화하지 않습니다.</li><li><span>모르는 문제는 학생끼리 주고받지 않고 선생님께 질문합니다.<small>집중된 수업 분위기를 유지하고, 일관된 방식으로 풀이를 배우기 위한 약속입니다.</small></span></li></ol></div>
-</div></section>
-<section id="p28" class="rules"><div class="top"><span>삼진아웃제와 재등록</span><span class="nth">3 / 3</span></div><div class="in">
-<div class="blk"><h3>삼진아웃제</h3>
+<section id="p10" class="rules"><div class="top"><span>생활 규칙</span></div><div class="in">
+<div class="part">
+<div class="lead"><h2>함께 집중하고 배우기 위한 기준입니다</h2><p>학생들이 지켜야 할 약속과, 지켜지지 않을 때의 기준입니다.</p></div><p class="cap">학생들이 지켜야 할 약속</p><div class="blk"><h3>등원할 때</h3><ol class="rules"><li>등원과 하원 시 출결을 입력합니다.</li><li>수업 시작 전에 도착합니다.</li><li>휴대폰은 개인 사물함에 보관합니다.</li><li>냄새가 나는 음식이나 음료는 가져오지 않습니다.</li></ol></div><div class="blk"><h3>강의실에서</h3><ol class="rules"><li>벽에 기대어 앉지 않습니다.</li><li>벽에 낙서하거나 시설을 훼손하지 않습니다.</li><li>바닥에 쓰레기를 버리지 않습니다.</li><li>지우개 가루는 한곳에 모아 정리합니다.</li><li>수업 중에는 옆 학생과 대화하지 않습니다.</li><li><span>모르는 문제는 학생끼리 주고받지 않고 선생님께 질문합니다.<small>집중된 수업 분위기를 유지하고, 일관된 방식으로 풀이를 배우기 위한 약속입니다.</small></span></li></ol></div>
+</div>
+<div class="part">
+<div class="lead"><h2>삼진아웃제와 재등록</h2></div><div class="blk"><h3>삼진아웃제</h3>
 
 <p>아래 사항이 3번 반복되면 학부모님께 사전에 공유한 후 다음 달 등록이 제한될 수 있습니다.</p>
 <ol class="rules strike">
@@ -313,8 +314,10 @@ button{border:0;background:none;color:#fff;font:700 17px "Noto Sans KR",sans-ser
 <p>퇴원 사유와 관계없이, 퇴원 후 6개월 이내에는 재등록할 수 없습니다. 같은 반 학생들이 안정적으로 공부할 수 있는 분위기를 유지하기 위한 기준입니다.</p>
 <p>퇴원 이력이 두 차례 있는 경우에는 재등록할 수 없습니다.</p>
 </div>
+</div>
 </div></section>
-<section id="p29" class="fee"><div class="top"><span>수강료와 결제</span><span class="nth">1 / 2</span></div><div class="in">
+<section id="p11" class="fee"><div class="top"><span>수강료 · 환불</span></div><div class="in">
+<div class="part">
 <div class="lead"><h2>수강료와 환불 기준</h2><p>수강료는 선불이며, 납부 기한은 매월 5일까지입니다.</p></div><div class="blk"><h3>수강료 산정과 납부</h3>
 
 
@@ -325,11 +328,12 @@ button{border:0;background:none;color:#fff;font:700 17px "Noto Sans KR",sans-ser
 
 <ul class="d"><li>비대면 결제: 안내받은 결제 링크로 결제합니다.</li><li>방문 결제: 학원에서 직접 결제합니다.</li><li>여민전도 비대면으로 결제할 수 있습니다.</li></ul>
 </div>
-</div></section>
-<section id="p30" class="fee"><div class="top"><span>수강료 반환</span><span class="nth">2 / 2</span></div><div class="in">
+</div>
+<div class="part">
 <div class="lead"><h2>수강료 반환 기준</h2></div><p>환불은 「학원의 설립⁠·⁠운영 및 과외교습에 관한 법률 시행령」 제18조(교습비등의 반환 기준)에 따라 지급합니다. 아래는 교습기간이 1개월 이내인 경우의 기준입니다.</p><table><tr><td>수업 시작 전</td><td><b>전액 환불 가능</b></td></tr><tr><td>총 교습시간의 1/3 경과 전</td><td><b>수강료의 2/3 환불 가능</b></td></tr><tr><td>총 교습시간의 1/2 경과 전</td><td><b>수강료의 1/2 환불 가능</b></td></tr><tr><td>총 교습시간의 1/2 경과 후</td><td><b>환불 불가</b></td></tr></table><p>등록 전에 반환 기준을 꼭 확인해 주세요.</p>
+</div>
 </div></section>
-<section id="p31" class="close"><div class="cin">
+<section id="p12" class="close"><div class="cin">
 <h2>아이의 시작부터,<br/>끝까지 함께하겠습니다</h2>
 <p>스파르타수학해밀학원을 믿고 함께해 주셔서 감사합니다.</p>
 <p>아이의 가능성을 발견하고, 필요한 순간마다 방향을 잡아주는 학원이 되겠습니다.</p>
