@@ -62,8 +62,7 @@ table{width:100%;border-collapse:collapse;border-top:2px solid var(--c);margin:6
 .close{background:#132c75;color:#fff;text-align:center;display:flex}.cin{margin:auto;padding:30px 24px}
 .close h2{font-size:29px;font-weight:800;margin-bottom:18px}.close p{color:#d5dffa}
 .contact{margin:26px 0;padding:22px 0;border-top:1px solid #7f97d8;border-bottom:1px solid #7f97d8}.contact h3{font-size:20px;margin-bottom:8px}
-.close .tel,.close .tel b{color:#fff;font-size:20px}#telNum{font-weight:700;user-select:all;white-space:nowrap}
-.call{height:auto;padding:11px 26px;background:#fff;color:#132c75}.copied{display:block;margin-top:8px}.sig{font-weight:800;font-size:20px}
+.dial{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0 10px;margin-top:12px;padding:14px 16px;background:#fff;color:#132c75;font-size:19px;font-weight:700;text-decoration:none;white-space:nowrap;-webkit-tap-highlight-color:transparent;touch-action:manipulation;transition:background-color .12s}.dial span{text-decoration:underline;text-underline-offset:4px}.dial:active{background:#ff6b4a;color:#fff}.sig{font-weight:800;font-size:20px}
 .bar{flex:none;height:58px;display:grid;grid-template-columns:repeat(4,1fr);align-items:center;background:#0c1838;color:#fff}
 button{border:0;background:none;color:#fff;font:700 17px "Noto Sans KR",sans-serif;cursor:pointer}.bar button{height:58px}button:disabled{opacity:.35}
 #n{text-align:center;font-variant-numeric:tabular-nums}
@@ -341,9 +340,8 @@ section:not(.cover):not(.close){background:linear-gradient(#fff,#fff) 0 100%/100
 <div class="contact">
 <h3>원장 상담</h3>
 <p>원장 상담을 원하시면 미리 연락 주세요. 편한 시간에 상담해 드립니다.</p>
-<p class="tel"><b>임채호 원장</b> · <span id="telNum">010-9479-6374</span></p>
-<button class="call" data-tel="010-9479-6374" id="copyTel" type="button">번호 복사</button><span class="copied" id="copyMsg" role="status"></span>
-<p class="tel" style="margin:18px 0 0"><b>학원 대표번호</b> · <span style="font-weight:700;user-select:all;white-space:nowrap">010-2191-9674</span></p>
+<a class="dial" href="tel:01094796374"><b>임채호 원장</b><span>010-9479-6374</span></a>
+<a class="dial" href="tel:01021919674"><b>학원 대표번호</b><span>010-2191-9674</span></a>
 </div>
 <div class="sig">스파르타수학해밀학원</div>
 </div></section>
@@ -360,6 +358,4 @@ document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#p"]');
 b.addEventListener('scroll',()=>show(cur()),{passive:true});
 let w=b.clientWidth;addEventListener('resize',()=>{if(b.clientWidth!==w){const i=shown;w=b.clientWidth;b.scrollTo({left:i*w})}});
 const h=location.hash.match(/^#p(\d+)$/);if(h)go(h[1]-1,true);show(h?h[1]-1:0);
-const cb=$('copyTel'),cm=$('copyMsg');
-cb.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(cb.dataset.tel);cm.textContent='번호를 복사했어요. 전화 앱에 붙여넣어 걸어주세요.'}catch(e){const r=document.createRange();r.selectNodeContents($('telNum'));const s=getSelection();s.removeAllRanges();s.addRange(r);cm.textContent='번호를 길게 눌러 복사해 주세요.'}});
 }</script></body></html>
