@@ -80,28 +80,40 @@ figure img{border-radius:0}
 .key+.card,.tt+.card,table+.card{border-top:0;padding-top:0}.tt+.card,table+.card{margin-top:24px}
 p+.tel{border-top:2px solid #0e2748}
 .open{border-radius:0;background:none;border:1px solid #fff}
+/* 낮은 제목 */
+.head,#s2 .head{height:auto;padding:13px 22px;display:flex;flex-direction:row-reverse;justify-content:space-between;align-items:center}
+.head::before{display:none}
+.no{position:static;font-size:24px;color:#ffb9b4}
+.head h1,#s2 .head h1{position:static;font-size:24px}
+.in,#s2 .in{padding-top:20px}
+.key{padding:0 0 15px;margin:0 0 20px;border-top:0}
+.cover{display:block;min-height:0;padding:0}
+.frame{display:grid;grid-template-columns:76px 1fr;column-gap:20px;align-items:center;justify-items:start;text-align:left;padding:20px 22px;border:0;outline:0}
+.cover img{width:76px;margin:0;grid-row:1/6}
+.cover h1{font-size:38px;line-height:1.2}.cover i{display:none}
+.cover .en{margin:0}.cover p,.cover .s{font-size:17px;line-height:1.5;margin:0}
+.cover p br{display:none}.cover .s br{display:block}
 </style></head><body><div class="wrap">
 <main>
 
 <section id="s1" class="cover"><div class="frame">
 <img src="img2.png" alt="스파르타 로고">
 <p class="en">2027 WINTER</p><h1>일우재</h1><i></i>
-<p>겨울방학 독서실<br>학부모 안내</p><p class="s">1월 4일(월) ~ 2월 28일(일)<br>스파르타영어수학해밀학원</p>
-<a class="open" href="#s2">안내 펼치기 ›</a></div></section>
+<p>겨울방학 독서실 학부모 안내</p><p class="s">1월 4일(월) ~ 2월 28일(일)<br>스파르타영어수학해밀학원</p></div></section>
 
-<section id="s2"><div class="head"><p class="en">GREETING</p><h1>인사말</h1></div><div class="in">
+<section id="s2"><div class="in">
 <p>학부모님, 안녕하십니까?<br>임채호 원장입니다.</p>
 <p>1월 4일 월요일부터 일우재를 시작합니다. 자녀와 함께 꼭 읽어 주시기 바랍니다.</p>
 <h2 id="toc">차례</h2><nav class="toc"><a href="#s3"><span class="num">1</span><span>학습 환경</span><span class="go" aria-hidden="true">›</span></a><a href="#s4"><span class="num">2</span><span>하루 일과</span><span class="go" aria-hidden="true">›</span></a><a href="#s5"><span class="num">3</span><span>학생 관리</span><span class="go" aria-hidden="true">›</span></a><a href="#s6"><span class="num">4</span><span>휴대폰과 태블릿</span><span class="go" aria-hidden="true">›</span></a><a href="#s7"><span class="num">5</span><span>점심 식사</span><span class="go" aria-hidden="true">›</span></a><a href="#s8"><span class="num">6</span><span>외출과 출결</span><span class="go" aria-hidden="true">›</span></a><a href="#s9"><span class="num">7</span><span>생활 규칙</span><span class="go" aria-hidden="true">›</span></a><a href="#s10"><span class="num">8</span><span>벌점과 퇴원</span><span class="go" aria-hidden="true">›</span></a><a href="#s11"><span class="num">9</span><span>점심 도시락</span><span class="go" aria-hidden="true">›</span></a><a href="#s12"><span class="num">10</span><span>연락처</span><span class="go" aria-hidden="true">›</span></a></nav></div></section>
 
-<section id="s3"><div class="head"><span class="no" aria-hidden="true">01</span><p class="en">ENVIRONMENT</p><h1>학습 환경</h1></div><div class="in">
+<section id="s3"><div class="head"><span class="no" aria-hidden="true">01</span><h1>학습 환경</h1></div><div class="in">
 <p>학생들이 하루 종일 쾌적하게 공부할 수 있도록, 공기부터 위생까지 최적의 환경을 갖추고자 했습니다.</p>
 <div class="card"><h3>전열교환기</h3>창문을 열지 않아도 환기가 되어, 추운 날에도 <b>맑은 공기</b>에서 공부합니다.</div>
 <div class="card"><h3>가습기</h3>건조한 겨울철에도 <b>알맞은 습도</b>를 유지합니다.</div>
 <div class="card"><h3>세스코</h3><b>세스코 방역 관리</b>로 위생까지 꼼꼼하게 살핍니다.</div>
 <div class="card"><h3>음료수와 간식</h3>긴 시간 공부하는 학생들을 위해 <b>음료수와 간식</b>을 준비해 두었습니다.</div></div></section>
 
-<section id="s4"><div class="head"><span class="no" aria-hidden="true">02</span><p class="en">TIME TABLE</p><h1>하루 일과</h1></div><div class="in">
+<section id="s4"><div class="head"><span class="no" aria-hidden="true">02</span><h1>하루 일과</h1></div><div class="in">
 <div class="key"><div class="big">55분 공부, 5분 휴식</div><p>오전 9시부터 오후 1시까지<br>휴대폰과 인강을 제한합니다.</p></div>
 <h2>평일 (월~금)</h2><ul class="tt">
 <li><span>09:00 – 09:55</span><span>1교시</span></li><li class="r"><span>09:55 – 10:00</span><span>휴식</span></li>
@@ -117,43 +129,43 @@ p+.tel{border-top:2px solid #0e2748}
 <h2>운영 기간</h2>
 <div class="card"><h3>1월 4일(월) ~ 2월 28일(일)</h3>토요일, 일요일과 <b>공휴일은 자율 이용</b>입니다.</div></div></section>
 
-<section id="s5"><div class="head"><span class="no" aria-hidden="true">03</span><p class="en">CARE</p><h1>학생 관리</h1></div><div class="in">
+<section id="s5"><div class="head"><span class="no" aria-hidden="true">03</span><h1>학생 관리</h1></div><div class="in">
 <div class="key"><div class="big">관리 직원이 항상<br>일우재에 있습니다.</div><p>월~금 오전 9시부터 오후 6시까지<br>하루 9시간 상주 (공휴일 제외)</p></div>
 <div class="card"><h3>오전 9시 ~ 오후 6시</h3><ul><li><b>관리 직원이 상시 근무</b>하며 학생들의 학습을 가까이에서 살핍니다.</li><li>학생들과 <b>같은 공간에 계속 머무르며</b> 관리합니다.</li><li>학생은 필요한 것이 있을 때 바로 직원에게 말할 수 있습니다.</li></ul></div>
 <div class="card"><h3>오후 6시 ~ 밤 10시</h3><b>선생님들이 번갈아 수시로 순시</b>하며, 늦은 시간까지 집중할 수 있도록 살핍니다.</div>
 </div></section>
 
-<section id="s6"><div class="head"><span class="no" aria-hidden="true">04</span><p class="en">PHONE & TABLET</p><h1>휴대폰과<br>태블릿</h1></div><div class="in">
+<section id="s6"><div class="head"><span class="no" aria-hidden="true">04</span><h1>휴대폰과 태블릿</h1></div><div class="in">
 <div class="key"><div class="big">점심시간에도 휴대폰을<br>돌려주지 않습니다.</div></div>
 <div class="card"><h3>휴대폰</h3><ul><li>등원하면 바로 <b>개인별 보관 케이스에 제출</b>합니다.</li><li>쉬는 시간에도 휴대폰을 가져갈 수 없습니다.</li><li><b>다른 학원에 갈 때와 집에 갈 때</b> 돌려주며, 다시 돌아오면 바로 제출합니다.</li><li>급한 연락은 학원이나 담당 선생님께 해 주세요.</li></ul></div>
 <div class="card"><h3>태블릿</h3><ul><li>미리 허가받은 학생만 학습용으로 사용할 수 있습니다.</li><li>오전에는 태블릿으로도 인강을 들을 수 없습니다.</li></ul></div>
 <h2>지키지 않으면</h2><table><tr><td>휴대폰 미제출</td><td>1회 벌점, <b>2회 즉시 퇴원</b></td></tr><tr><td>휴대폰을 몰래 가져가 사용</td><td><b>즉시 퇴원</b></td></tr><tr><td>태블릿으로 게임, 오락 영상</td><td><b>즉시 퇴원</b></td></tr></table></div></section>
 
-<section id="s7"><div class="head"><span class="no" aria-hidden="true">05</span><p class="en">LUNCH</p><h1>점심 식사</h1></div><div class="in">
+<section id="s7"><div class="head"><span class="no" aria-hidden="true">05</span><h1>점심 식사</h1></div><div class="in">
 <div class="key"><div class="big">점심을 사 먹을 때<br>휴대폰으로 계산할 수 없습니다.</div><p>실물 카드를 꼭 준비해 주세요.</p></div>
 <div class="card"><h3>밖에서 사 먹는 학생</h3><ul><li>휴대폰을 가지고 나갈 수 없어 <b>휴대폰 결제가 되지 않습니다.</b></li><li>결제할 수 있는 <b>실물 카드</b>를 미리 챙겨 주세요.</li><li>현금은 잃어버릴 수 있으니 주의해 주세요.</li></ul></div>
 <div class="card"><h3>도시락을 가져오는 학생</h3><ul><li>교실에서 식사합니다.</li><li>맛지음 도시락을 신청하시려면 <a href="#s11">9번 점심 도시락</a>을 봐 주세요.</li></ul></div>
 <div class="card"><h3>점심시간이 끝나기 전에 입실</h3>먼저 공부를 시작한 학생들을 위해 <b>정해진 시간보다 늦으면 바로 입실할 수 없습니다.</b> 오후 2시까지 들어오지 못한 학생은 <b>한 시간 뒤인 오후 3시에 입실</b>하며, <b>벌점이 부과됩니다.</b></div></div></section>
 
-<section id="s8"><div class="head"><span class="no" aria-hidden="true">06</span><p class="en">GOING OUT</p><h1>외출과 출결</h1></div><div class="in">
+<section id="s8"><div class="head"><span class="no" aria-hidden="true">06</span><h1>외출과 출결</h1></div><div class="in">
 <div class="key"><div class="big">학생의 말만으로는<br>외출할 수 없습니다.</div></div>
 <div class="card"><h3>매주 정해진 일정</h3><ul><li>다른 학원이나 과외는 <b>요일과 시간을 미리</b> 알려 주세요.</li><li>알려 주신 시간에는 따로 확인하지 않고 외출합니다.</li><li>일정이 바뀌면 학부모님께서 알려 주세요.</li></ul></div>
 <div class="card"><h3>그 밖의 외출, 조퇴, 결석</h3><ul><li><b>학부모님께서 직접</b> 미리 연락해 주셔야 합니다.</li><li>나갈 때와 돌아왔을 때 시각을 기록합니다.</li></ul></div>
 <h2>말없이 나가면</h2><div class="card">처음에는 벌점을 부과하고 학부모님께 즉시 알려 드리며, <b>2회째에는 즉시 퇴원</b>합니다.</div></div></section>
 
-<section id="s9"><div class="head"><span class="no" aria-hidden="true">07</span><p class="en">RULES</p><h1>생활 규칙</h1></div><div class="in">
+<section id="s9"><div class="head"><span class="no" aria-hidden="true">07</span><h1>생활 규칙</h1></div><div class="in">
 <div class="card"><h3>학습</h3><ul><li>그날의 학습 계획과 마친 내용을 확인합니다.</li><li>대화나 소음처럼 다른 학생의 공부를 방해하는 행동은 할 수 없습니다.</li></ul></div>
 <div class="card"><h3>자리</h3><ul><li>식사는 교실에서 하며, 일우재 자리에서는 음식을 먹을 수 없습니다.</li><li>자리를 비울 때는 정리합니다.</li></ul></div>
 <div class="card"><h3>교제와 흡연</h3><ul><li>이용 기간 중 교제와 흡연은 금지하며, 확인되면 <b>즉시 퇴원</b>합니다.</li></ul></div>
 </div></section>
 
-<section id="s10"><div class="head"><span class="no" aria-hidden="true">08</span><p class="en">PENALTY</p><h1>벌점과 퇴원</h1></div><div class="in">
+<section id="s10"><div class="head"><span class="no" aria-hidden="true">08</span><h1>벌점과 퇴원</h1></div><div class="in">
 <div class="key"><div class="big">벌점이 부과되면<br>학부모님께 즉시 알려 드립니다.</div></div>
 <div class="card"><h3>즉시 퇴원</h3><ul><li>태블릿을 게임, 오락 영상 등 <b>학습 외 용도로 사용</b></li><li>휴대폰을 <b>몰래 가져가 사용</b></li><li>휴대폰 미제출 <b>2회</b></li><li>연락 없이 외출 <b>2회</b></li><li><b>교제와 흡연</b></li></ul></div>
 <h2>벌점</h2><table class="w"><tr><td>오전 9시, 점심시간 뒤 늦은 입실</td><td><b>1점</b></td></tr><tr><td>그 밖의 이용 규칙 위반</td><td><b>1점</b></td></tr><tr><td>대화, 소음 등 다른 학생 방해</td><td><b>2점</b></td></tr><tr><td>휴대폰 미제출 1회</td><td><b>3점</b></td></tr><tr><td>연락 없이 외출 1회</td><td><b>5점</b></td></tr></table><h2>벌점이 쌓이면</h2><table><tr><td>5점</td><td><b>원장 면담, 학부모님 상담</b></td></tr><tr><td>10점</td><td><b>퇴원</b></td></tr></table><div style="height:16px"></div><div class="card"><h3>학부모님께 알림</h3>벌점은 쌓아 두었다가 알려 드리지 않습니다. 부과되는 <b>즉시 사유와 함께</b> 알려 드려, 가정에서도 함께 지도하실 수 있도록 하겠습니다.</div>
 </div></section>
 
-<section id="s11"><div class="head"><span class="no" aria-hidden="true">09</span><p class="en">LUNCH BOX</p><h1>점심 도시락</h1></div><div class="in">
+<section id="s11"><div class="head"><span class="no" aria-hidden="true">09</span><h1>점심 도시락</h1></div><div class="in">
 <figure><img src="lunch.jpg" alt="밥, 계란말이, 샐러드, 어묵볶음, 멸치볶음 등이 담긴 맛지음 도시락"><figcaption>사진은 도시락 구성 예시입니다.</figcaption></figure>
 <div class="card"><h3>맛지음 수제도시락</h3><ul><li>세종시 대평로에 있는 수제 도시락 업체입니다.</li><li>1식 <b>11,000원</b> (부가세 포함)</li><li><b>여분의 국과 반찬</b>도 제공됩니다.</li><li><a href="https://matjieum.com/">맛지음 홈페이지 보기</a></li></ul></div>
 <h2>신청 방법</h2><table><tr><td>신청</td><td>학원 대표번호로 <b>학생 이름과 신청 차수</b>를 문자로 보내 주세요.<br><a href="sms:01021919674">010-2191-9674로 문자 보내기</a></td></tr><tr><td>문자 예시</td><td>홍길동 도시락 1차 신청합니다. 현금영수증 010-0000-0000</td></tr><tr><td>마감</td><td><b>시작 이틀 전</b>까지</td></tr><tr><td>입금</td><td>신청 기간의 금액을 한 번에 입금해 주세요. 계좌는 <a href="https://matjieum.com/">맛지음 홈페이지</a> 맨 아래 <b>사업자 정보의 "입금 계좌"</b>에 있습니다.</td></tr><tr><td>현금영수증</td><td><b>맛지음에서 현금영수증을 발행</b>해 드립니다. 필요하시면 신청 문자에 <b>현금영수증 받을 휴대폰 번호</b>도 적어 주세요.</td></tr><tr><td>환불</td><td>신청한 뒤 <b>빠지는 날은 환불되지 않습니다.</b></td></tr></table>
@@ -161,7 +173,7 @@ p+.tel{border-top:2px solid #0e2748}
 <div class="card"><h3>1차 · 1월 4일(월) ~ 1월 15일(금)</h3><ul><li>10일분 <b>110,000원</b></li><li>신청 마감 <b>1월 2일(토)</b></li></ul></div><div class="card"><h3>2차 · 1월 18일(월) ~ 1월 29일(금)</h3><ul><li>10일분 <b>110,000원</b></li><li>신청 마감 <b>1월 16일(토)</b></li></ul></div><div class="card"><h3>3차 · 2월 1일(월) ~ 2월 16일(화)</h3><ul><li>10일분 <b>110,000원</b></li><li>신청 마감 <b>1월 30일(토)</b></li></ul></div><div class="card"><h3>4차 · 2월 17일(수) ~ 2월 26일(금)</h3><ul><li>8일분 <b>88,000원</b></li><li>신청 마감 <b>2월 15일(월)</b></li></ul></div><div class="card"><h3>식사 안내</h3><ul><li>주말과 설 연휴(2월 8일, 9일)는 도시락이 없습니다.</li><li>점심시간에 <b>교실에서</b> 먹습니다.</li></ul></div>
 <div class="card"><h3>도시락을 준비한 이유</h3>밖에서 사 먹으면 식비가 오히려 더 많이 드는 경우가 많았습니다. 학부모님의 부담을 덜고 학생들이 든든하게 먹을 수 있도록 준비했으며, 도시락으로 학원에 생기는 수익은 없습니다.</div></div></section>
 
-<section id="s12"><div class="head"><span class="no" aria-hidden="true">10</span><p class="en">CONTACT</p><h1>연락처</h1></div><div class="in">
+<section id="s12"><div class="head"><span class="no" aria-hidden="true">10</span><h1>연락처</h1></div><div class="in">
 <div class="key"><div class="big">급하신 용무가 있으시면<br>언제든 편하게 연락 주세요.</div><p>제 번호를 포함해 아래 어느 번호로<br>연락하셔도 괜찮습니다.</p></div>
 <p>번호를 누르면 바로 전화하실 수 있습니다.</p>
 <a class="tel" href="tel:01094796374"><b>임채호 원장</b><strong>010-9479-6374</strong></a>
