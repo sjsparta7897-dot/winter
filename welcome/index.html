@@ -18,12 +18,11 @@ body{background:#0c1838;color:var(--ink);font:17px/1.65 "Noto Sans KR",sans-seri
 #book::-webkit-scrollbar{display:none}
 section{flex:0 0 100%;height:100%;overflow-y:auto;overflow-x:hidden;scroll-snap-align:start;scroll-snap-stop:always;background:#fff}
 h1,h2,h3,h4{line-height:1.35;font-weight:700}
-.top{background:var(--c);color:#fff;padding:12px 22px 13px}
-.kick{display:flex;justify-content:space-between;font-weight:700;font-size:17px;margin-bottom:2px}
-.top h2{font-size:23px;font-weight:800;text-wrap:balance}
-.top p{margin-top:2px}
+.top{height:54px;background:var(--c);color:#fff;padding:0 22px;display:flex;justify-content:space-between;align-items:center;font-size:21px;font-weight:800;white-space:nowrap}
+.nth{font-size:17px;font-weight:700}
+.lead{margin-bottom:20px}.lead h2{font-size:23px;font-weight:800;color:var(--ink);text-wrap:balance;margin-bottom:8px}.lead p{margin:0}
 .in{padding:18px 22px 24px}
-p{color:var(--sub);margin:0 0 12px}.top p{color:#fff;margin-bottom:0}
+p{color:var(--sub);margin:0 0 12px}
 .in b,.in strong{color:var(--ink)}
 .quote{font-size:21px;font-weight:700;line-height:1.55;color:var(--ink);margin-bottom:20px;padding-bottom:20px;border-bottom:1px solid var(--line)}
 .cap{font-weight:700;font-size:20px;color:var(--ink);margin-bottom:14px}
@@ -69,6 +68,16 @@ table{width:100%;border-collapse:collapse;border-top:2px solid var(--c);margin:6
 button{border:0;background:none;color:#fff;font:700 17px "Noto Sans KR",sans-serif;cursor:pointer}.bar button{height:58px}button:disabled{opacity:.35}
 #n{text-align:center;font-variant-numeric:tabular-nums}
 :focus-visible{outline:3px solid #f0a48f;outline-offset:-3px}#book:focus-visible{outline:0}
+.tip{color:var(--ink,#1b2533);font-weight:700;margin-bottom:10px}
+.toc a,.depts a{-webkit-tap-highlight-color:transparent;touch-action:manipulation;transition:background-color .12s}
+.toc a:active,.toc a.hit{background:var(--c,#0e2748)!important;color:#fff!important;box-shadow:-8px 0 0 var(--c,#0e2748),8px 0 0 var(--c,#0e2748)}.toc a:active span,.toc a.hit span{color:#fff!important}
+.swipe{display:flex;justify-content:center;align-items:center;gap:10px;height:50px;flex:none;font-weight:700;font-size:19px;color:#1c3d9c;background:#fff}
+.swipe i{font-style:normal;font-size:26px;line-height:1}
+@media (prefers-reduced-motion:no-preference){.swipe i{animation:sw 1.2s ease-in-out infinite}@keyframes sw{50%{transform:translateX(8px)}}}
+.depts a:active,.depts a.hit{background:#fff;color:#1c3d9c}
+.cover svg{max-height:38vh}
+.cover .swipe{color:#1c3d9c;font-weight:700;font-size:19px;margin:0;position:sticky;bottom:0}
+.cover svg{flex:1 1 0;min-height:0;max-height:none}.cover .txt{padding-top:26px}
 </style></head><body><div class="wrap">
 <main id="book" tabindex="0" aria-label="스파르타수학해밀학원 웰컴북">
 <section id="p1" class="cover"><div class="txt"><p class="wb">웰컴북 · Welcome book</p><h1>스파르타수학<br/>해밀학원</h1><p class="tag">아이의 가능성을 발견하고,<br/>최선의 결과까지 함께합니다.</p><div class="depts"><a href="#p6">초등부</a><a href="#p12">중등부</a><a href="#p17">고등부</a></div><p class="place">해밀 · 산울</p></div><svg aria-hidden="true" viewbox="0 0 520 440">
@@ -104,15 +113,15 @@ button{border:0;background:none;color:#fff;font:700 17px "Noto Sans KR",sans-ser
 <line stroke="#ffffff" stroke-linecap="round" stroke-width="4" x1="365" x2="365" y1="150" y2="72"></line>
 <path d="M367 74 L418 88 L367 104Z" fill="#ff6b4a"></path>
 </g>
-</svg></section>
-<section id="p2"><div class="top"><div class="kick"><span>스파르타수학해밀학원 웰컴북</span></div><h2>차례</h2></div><div class="in"><nav class="toc"><a href="#p3" class="t-welcome "><span>환영합니다</span><span class="pg">3</span></a><a href="#p4" class="t-direction "><span>지향하는 교육</span><span class="pg">4</span></a><a href="#p6" class="t-el el"><span>초등부</span><span class="pg">6</span></a><a href="#p12" class="t-mi mi"><span>중등부</span><span class="pg">12</span></a><a href="#p17" class="t-hi hi"><span>고등부</span><span class="pg">17</span></a><a href="#p23" class="t-attend "><span>출결·보강</span><span class="pg">23</span></a><a href="#p25" class="t-comm "><span>소통</span><span class="pg">25</span></a><a href="#p26" class="t-rules "><span>생활 규칙</span><span class="pg">26</span></a><a href="#p29" class="t-fee "><span>수강료·환불</span><span class="pg">29</span></a><a href="#p31" class="t-contact "><span>상담 문의</span><span class="pg">31</span></a></nav></div></section>
-<section id="p3" class="welcome"><div class="top"><div class="kick"><span>환영합니다</span></div><h2>스파르타수학해밀학원에 오신 것을 환영합니다</h2><p>아이에게 맞는 배움, 끝까지 함께하는 지도</p></div><div class="in">
-<p class="quote">좋은 학원은 아이의 가능성을 발견하고, 그 아이에게 맞는 방법으로 최선의 결과를 이끌어내는 곳이라고 생각합니다.</p>
+</svg><p class="swipe">옆으로 밀어서 넘겨 보세요 <i aria-hidden="true">›</i></p></section>
+<section id="p2"><div class="top"><span>차례</span></div><div class="in"><p class="tip">누르면 그 장으로 이동합니다.</p><nav class="toc"><a href="#p3" class="t-welcome "><span>환영합니다</span><span class="pg">3쪽 ›</span></a><a href="#p4" class="t-direction "><span>지향하는 교육</span><span class="pg">4쪽 ›</span></a><a href="#p6" class="t-el el"><span>초등부</span><span class="pg">6쪽 ›</span></a><a href="#p12" class="t-mi mi"><span>중등부</span><span class="pg">12쪽 ›</span></a><a href="#p17" class="t-hi hi"><span>고등부</span><span class="pg">17쪽 ›</span></a><a href="#p23" class="t-attend "><span>출결·보강</span><span class="pg">23쪽 ›</span></a><a href="#p25" class="t-comm "><span>소통</span><span class="pg">25쪽 ›</span></a><a href="#p26" class="t-rules "><span>생활 규칙</span><span class="pg">26쪽 ›</span></a><a href="#p29" class="t-fee "><span>수강료·환불</span><span class="pg">29쪽 ›</span></a><a href="#p31" class="t-contact "><span>상담 문의</span><span class="pg">31쪽 ›</span></a></nav></div></section>
+<section id="p3" class="welcome"><div class="top"><span>환영합니다</span></div><div class="in">
+<div class="lead"><h2>스파르타수학해밀학원에 오신 것을 환영합니다</h2><p>아이에게 맞는 배움, 끝까지 함께하는 지도</p></div><p class="quote">좋은 학원은 아이의 가능성을 발견하고, 그 아이에게 맞는 방법으로 최선의 결과를 이끌어내는 곳이라고 생각합니다.</p>
 <p>스파르타는 정확한 진단과 체계적인 수업, 촘촘한 관리로 학생의 성장을 돕습니다. 낯선 환경에 적응하는 첫날부터 자신의 목표를 향해 나아가는 순간까지 함께하겠습니다.</p>
 <p>이 웰컴북에는 학년별 수업 방식과 학원 생활에 필요한 안내를 담았습니다. 궁금한 점은 담당 선생님과 편하게 나누어 주세요.</p>
 </div></section>
-<section id="p4" class="direction"><div class="top"><div class="kick"><span>지향하는 교육</span><span class="nth">1 / 2</span></div><h2>이곳에서 시작해, 더 넓은 가능성으로</h2><p>해밀동과 산울동 학생들의 도전을 함께합니다</p></div><div class="in">
-<figure aria-hidden="true" class="art"><svg preserveaspectratio="xMidYMid slice" viewbox="0 0 1000 260">
+<section id="p4" class="direction"><div class="top"><span>지향하는 교육</span><span class="nth">1 / 2</span></div><div class="in">
+<div class="lead"><h2>이곳에서 시작해, 더 넓은 가능성으로</h2><p>해밀동과 산울동 학생들의 도전을 함께합니다</p></div><figure aria-hidden="true" class="art"><svg preserveaspectratio="xMidYMid slice" viewbox="0 0 1000 260">
 <defs><lineargradient id="g3" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#cfdcff"></stop><stop offset="1" stop-color="#eef3ff"></stop></lineargradient></defs>
 <rect fill="url(#g3)" height="260" width="1000"></rect>
 <circle cx="820" cy="70" fill="#ffd36b" r="34"></circle><circle cx="820" cy="70" fill="#ffd36b" opacity=".25" r="52"></circle>
@@ -128,7 +137,7 @@ button{border:0;background:none;color:#fff;font:700 17px "Noto Sans KR",sans-ser
 <p>새롬동과 종촌동에서 학생들을 지도하며 쌓아온 경험과 입시 노하우를 해밀동에서도 이어가겠습니다.</p>
 </div>
 </div></section>
-<section id="p5" class="direction"><div class="top"><div class="kick"><span>지향하는 교육</span><span class="nth">2 / 2</span></div><h2>학습 방향과 지도를 연결합니다</h2></div><div class="in">
+<section id="p5" class="direction"><div class="top"><span>지향하는 교육</span><span class="nth">2 / 2</span></div><div class="in">
 <div>
 <p>스파르타는 학생에게 필요한 학습 방향을 찾고, 그 방향이 실제 성장으로 이어지도록 수업과 관리를 연결합니다.</p>
 <p>해밀동과 산울동의 학생들이 더 큰 목표에 도전하고 좋은 결과를 만들어갈 수 있도록, 수업과 지도에 책임을 다하겠습니다.</p>
@@ -139,8 +148,8 @@ button{border:0;background:none;color:#fff;font:700 17px "Noto Sans KR",sans-ser
 <div style="--c:var(--hi)"><b>고등부</b><span>목표를 향한 몰입과 입시 전략으로 끝까지 함께합니다.</span></div>
 </div>
 </div></section>
-<section id="p6" class="el"><div class="top"><div class="kick"><span>초등부</span><span class="nth">1 / 6</span></div><h2>수 감각부터 차근차근</h2><p>등원 일정 · 수업 방식 · 주간테스트 · 월반</p></div><div class="in">
-<div class="blk"><h3>등원과 수업</h3>
+<section id="p6" class="el"><div class="top"><span>초등부 등원과 수업</span><span class="nth">1 / 6</span></div><div class="in">
+<div class="lead"><h2>수 감각부터 차근차근</h2><p>등원 일정 · 수업 방식 · 주간테스트 · 월반</p></div><div class="blk"><h3>등원과 수업</h3>
 
 <p>주 3회 등원합니다: 월⁠·⁠수⁠·⁠금 / 화⁠·⁠목⁠·⁠토 / 화⁠·⁠목⁠·⁠금.</p>
 <div aria-label="초등부 요일 예시: 월수금반, 화목토반, 화목금반" class="week" role="img">
@@ -153,7 +162,7 @@ button{border:0;background:none;color:#fff;font:700 17px "Noto Sans KR",sans-ser
 <p>주 2회는 1시간 30분 수업(오후 3시 40분~5시 10분)과 40분 일일클리닉(오후 5시 10분~5시 50분)을 진행합니다. 수업 요일은 월⁠·⁠수 또는 화⁠·⁠목입니다. 나머지 주 1회는 금요일 또는 토요일에 주간테스트를 진행합니다.</p>
 </div>
 </div></section>
-<section id="p7" class="el"><div class="top"><div class="kick"><span>초등부</span><span class="nth">2 / 6</span></div><h2>한 반은 최대 6명입니다</h2></div><div class="in">
+<section id="p7" class="el"><div class="top"><span>초등부 반 편성</span><span class="nth">2 / 6</span></div><div class="in">
 <div class="blk"><h3>반 편성과 수업 방식</h3>
 
 <div class="facts"><div><b>최대 6명</b><span>한 반 정원</span></div><div><b>판서식</b><span>+ 개별 첨삭</span></div><div><b>주 3회</b><span>등원</span></div></div>
@@ -161,7 +170,7 @@ button{border:0;background:none;color:#fff;font:700 17px "Noto Sans KR",sans-ser
 <p>중⁠·⁠고등부와 같은 판서식 수업을 기본으로 하되, 개별 첨삭을 함께 진행합니다. 짧게 설명한 뒤 학생 혼자 오랫동안 문제를 풀게 하는 방식 대신, 풀이 과정과 이해도를 살피며 지도합니다.</p>
 </div>
 </div></section>
-<section id="p8" class="el"><div class="top"><div class="kick"><span>초등부</span><span class="nth">3 / 6</span></div><h2>주간테스트와 월반</h2></div><div class="in">
+<section id="p8" class="el"><div class="top"><span>초등부 테스트와 월반</span><span class="nth">3 / 6</span></div><div class="in">
 <div class="blk"><h3>주간테스트</h3>
 
 <p>월⁠·⁠수⁠·⁠금반과 화⁠·⁠목⁠·⁠금반은 금요일, 화⁠·⁠목⁠·⁠토반은 토요일 오전 10시에 진행합니다.</p>
@@ -172,20 +181,20 @@ button{border:0;background:none;color:#fff;font:700 17px "Noto Sans KR",sans-ser
 <p>월반의 시기와 사유는 학부모님께 사전에 안내한 후 진행합니다.</p>
 </div>
 </div></section>
-<section id="p9" class="el"><div class="top"><div class="kick"><span>초등부</span><span class="nth">4 / 6</span></div><h2>초등부 수업은 이렇게 진행합니다</h2><p>수학을 좋아하는 마음과 탄탄한 기본기를 함께 기릅니다</p></div><div class="in">
-<div class="pts"><div><h4>작은 약속부터 지킵니다</h4><p>등원 시간, 숙제, 바른 수업 자세를 중요하게 지도합니다. 작은 지각이나 일부 숙제 누락도 가볍게 넘기지 않으며, 약속을 지키는 습관을 기릅니다.</p></div>
+<section id="p9" class="el"><div class="top"><span>초등부 수업 방법</span><span class="nth">4 / 6</span></div><div class="in">
+<div class="lead"><h2>초등부 수업은 이렇게 진행합니다</h2><p>수학을 좋아하는 마음과 탄탄한 기본기를 함께 기릅니다</p></div><div class="pts"><div><h4>작은 약속부터 지킵니다</h4><p>등원 시간, 숙제, 바른 수업 자세를 중요하게 지도합니다. 작은 지각이나 일부 숙제 누락도 가볍게 넘기지 않으며, 약속을 지키는 습관을 기릅니다.</p></div>
 <div><h4>수 감각과 연산 능력을 먼저 다집니다</h4><p>초등 시기에는 숫자와 친해지고 수를 편하게 다루는 경험을 충분히 쌓습니다. 특별한 경우를 제외하면 사고력 수학과 심화과정을 진행하지 않으며, 수학에 흥미를 느낄 수 있도록 직관력과 연산 능력을 기릅니다.</p></div></div>
 </div></section>
-<section id="p10" class="el"><div class="top"><div class="kick"><span>초등부</span><span class="nth">5 / 6</span></div><h2>초등부 수업은 이렇게 진행합니다</h2></div><div class="in">
+<section id="p10" class="el"><div class="top"><span>초등부 수업 방법</span><span class="nth">5 / 6</span></div><div class="in">
 <div class="pts"><div><h4>한 번 배울 때 충분히 익힙니다</h4><p>진도를 빠르게 마치는 데 그치지 않고, 배우는 과정에서 이해와 연습을 충분히 쌓습니다. 다음 단계로 넘어갈 수 있는 기본기를 갖추는 데 집중합니다.</p></div>
 <div><h4>문제 속에서 개념을 익힙니다</h4><p>개념 설명에만 머무르지 않고 다양한 문제를 풀며 그 의미와 쓰임을 되짚습니다. 수학을 여러 관점에서 바라보는 경험을 함께 쌓습니다.</p></div>
 <div><h4>준비된 시기에 중등 과정을 시작합니다</h4><p>무리한 선행은 학습의 흥미와 자신감을 떨어뜨릴 수 있습니다. 중등 과정의 시작 시점은 학생의 이해도와 학습 상태를 살피고, 담당 선생님과 충분히 상담하고 논의한 후 결정합니다.</p></div></div>
 </div></section>
-<section id="p11" class="el"><div class="top"><div class="kick"><span>초등부</span><span class="nth">6 / 6</span></div><h2>초등부 — 수학을 좋아하고, 배울 준비를 갖추도록</h2><p>초·중등부 약속 · 수학을 오래 해낼 수 있는 힘을 남기겠습니다</p></div><div class="in">
-<ul class="d"><li>수학에 흥미를 느끼는 성공 경험을 쌓겠습니다.</li><li>수에 대한 직관과 연산 감각을 기르겠습니다.</li><li>시간⁠·⁠숙제⁠·⁠수업 자세의 작은 약속부터 익히겠습니다.</li><li>아이의 이해 속도에 맞춰, 무리한 선행을 조장하지 않겠습니다.</li><li>중학생이 되기 전 필요한 연산⁠·⁠개념⁠·⁠수업 태도를 준비하겠습니다.</li></ul>
+<section id="p11" class="el"><div class="top"><span>초등부 약속</span><span class="nth">6 / 6</span></div><div class="in">
+<div class="lead"><h2>초등부 — 수학을 좋아하고, 배울 준비를 갖추도록</h2><p>초·중등부 약속 · 수학을 오래 해낼 수 있는 힘을 남기겠습니다</p></div><ul class="d"><li>수학에 흥미를 느끼는 성공 경험을 쌓겠습니다.</li><li>수에 대한 직관과 연산 감각을 기르겠습니다.</li><li>시간⁠·⁠숙제⁠·⁠수업 자세의 작은 약속부터 익히겠습니다.</li><li>아이의 이해 속도에 맞춰, 무리한 선행을 조장하지 않겠습니다.</li><li>중학생이 되기 전 필요한 연산⁠·⁠개념⁠·⁠수업 태도를 준비하겠습니다.</li></ul>
 </div></section>
-<section id="p12" class="mi"><div class="top"><div class="kick"><span>중등부</span><span class="nth">1 / 5</span></div><h2>계획하고, 실행하고, 복기합니다</h2><p>등원 일정 · 수업 시간 · 반 편성 · 월반</p></div><div class="in">
-<div class="blk"><h3>등원과 수업</h3>
+<section id="p12" class="mi"><div class="top"><span>중등부 등원과 수업</span><span class="nth">1 / 5</span></div><div class="in">
+<div class="lead"><h2>계획하고, 실행하고, 복기합니다</h2><p>등원 일정 · 수업 시간 · 반 편성 · 월반</p></div><div class="blk"><h3>등원과 수업</h3>
 
 <p>주 3회 등원하며, 월⁠·⁠수⁠·⁠금반 또는 화⁠·⁠목⁠·⁠토반으로 운영합니다. 초등부와 달리 별도의 주간테스트 없이 3회 모두 수업을 진행합니다.</p>
 <div class="cls">
@@ -196,7 +205,7 @@ button{border:0;background:none;color:#fff;font:700 17px "Noto Sans KR",sans-ser
 </div>
 </div>
 </div></section>
-<section id="p13" class="mi"><div class="top"><div class="kick"><span>중등부</span><span class="nth">2 / 5</span></div><h2>반 편성과 월반</h2></div><div class="in">
+<section id="p13" class="mi"><div class="top"><span>중등부 반 편성과 월반</span><span class="nth">2 / 5</span></div><div class="in">
 <div class="blk"><h3>반 편성과 수업 방식</h3>
 
 <div class="facts"><div><b>6~8명</b><span>한 반 인원</span></div><div><b>판서식</b><span>수업</span></div></div>
@@ -207,19 +216,19 @@ button{border:0;background:none;color:#fff;font:700 17px "Noto Sans KR",sans-ser
 <p>학부모님께 월반의 시기와 사유를 사전에 안내하고, 논의한 후 진행합니다.</p>
 </div>
 </div></section>
-<section id="p14" class="mi"><div class="top"><div class="kick"><span>중등부</span><span class="nth">3 / 5</span></div><h2>중등부 수업은 이렇게 진행합니다</h2><p>계획하고, 점검하고, 스스로 공부하는 힘을 기릅니다</p></div><div class="in">
-<div class="pts"><div><h4>시험 준비의 전 과정을 연습합니다</h4><p>시험 대비 계획을 세우고 실행하는 습관부터 기릅니다. 시험이 끝나면 점수와 함께 준비 과정을 돌아보며, 잘된 점과 개선할 점을 찾아 다음 계획에 반영합니다.</p></div>
+<section id="p14" class="mi"><div class="top"><span>중등부 수업 방법</span><span class="nth">3 / 5</span></div><div class="in">
+<div class="lead"><h2>중등부 수업은 이렇게 진행합니다</h2><p>계획하고, 점검하고, 스스로 공부하는 힘을 기릅니다</p></div><div class="pts"><div><h4>시험 준비의 전 과정을 연습합니다</h4><p>시험 대비 계획을 세우고 실행하는 습관부터 기릅니다. 시험이 끝나면 점수와 함께 준비 과정을 돌아보며, 잘된 점과 개선할 점을 찾아 다음 계획에 반영합니다.</p></div>
 <div><h4>아이의 현재 상태에서 출발합니다</h4><p>선행의 범위나 교재의 반복 횟수에 모든 학생에게 맞는 정답은 없습니다. 학생마다 이해가 깊어지는 시기와 학습 속도가 다르므로, 현재의 이해도와 준비 상태를 먼저 진단합니다. 학부모님의 걱정을 함께 나누고, 아이에게 필요한 방향을 설명드리겠습니다.</p></div></div>
 </div></section>
-<section id="p15" class="mi"><div class="top"><div class="kick"><span>중등부</span><span class="nth">4 / 5</span></div><h2>중등부 수업은 이렇게 진행합니다</h2></div><div class="in">
+<section id="p15" class="mi"><div class="top"><span>중등부 수업 방법</span><span class="nth">4 / 5</span></div><div class="in">
 <div class="pts"><div><h4>오래 공부할 수 있는 힘을 기릅니다</h4><p>중등 시기에는 고등 학습을 버틸 수 있는 공부 습관과 학습 체력을 쌓아야 합니다. 만점만을 목표로 과도하게 소진하기보다, 꾸준히 계획을 실천하고 성취를 경험하도록 지도합니다.</p></div>
 <div><h4>진단을 바탕으로 방법을 조정합니다</h4><p>부족한 점을 나열하는 데 그치지 않고 학생에게 맞는 방법을 제시합니다. 계획이 잘 맞지 않으면 다른 방법을 찾고, 진행 상황을 학부모님과 지속적으로 공유합니다. 성장과 정체, 수정이 필요한 지점까지 솔직하게 나누며 더 나은 방향을 찾겠습니다.</p></div></div>
 </div></section>
-<section id="p16" class="mi"><div class="top"><div class="kick"><span>중등부</span><span class="nth">5 / 5</span></div><h2>중등부 — 스스로 공부하고, 다음 도전을 준비하도록</h2><p>초·중등부 약속 · 수학을 오래 해낼 수 있는 힘을 남기겠습니다</p></div><div class="in">
-<ul class="d"><li>학습 체력을 기르는 시기에 과도하게 소진시키지 않겠습니다.</li><li>시험 후에는 잘된 점과 개선할 점을 함께 복기하겠습니다.</li><li>자신의 꿈을 구체적으로 생각하고 공부의 이유를 찾도록 돕겠습니다.</li><li>이해도와 준비 상태를 살피며 선행의 시기를 결정하겠습니다.</li><li>계산의 정확도와 속도, 식을 다루는 감각을 꾸준히 기르겠습니다.</li><li>100점만을 바라보기보다 성장의 방향을 살피겠습니다.</li></ul>
+<section id="p16" class="mi"><div class="top"><span>중등부 약속</span><span class="nth">5 / 5</span></div><div class="in">
+<div class="lead"><h2>중등부 — 스스로 공부하고, 다음 도전을 준비하도록</h2><p>초·중등부 약속 · 수학을 오래 해낼 수 있는 힘을 남기겠습니다</p></div><ul class="d"><li>학습 체력을 기르는 시기에 과도하게 소진시키지 않겠습니다.</li><li>시험 후에는 잘된 점과 개선할 점을 함께 복기하겠습니다.</li><li>자신의 꿈을 구체적으로 생각하고 공부의 이유를 찾도록 돕겠습니다.</li><li>이해도와 준비 상태를 살피며 선행의 시기를 결정하겠습니다.</li><li>계산의 정확도와 속도, 식을 다루는 감각을 꾸준히 기르겠습니다.</li><li>100점만을 바라보기보다 성장의 방향을 살피겠습니다.</li></ul>
 </div></section>
-<section id="p17" class="hi"><div class="top"><div class="kick"><span>고등부</span><span class="nth">1 / 6</span></div><h2>레벨별로, 목표까지</h2><p>등원 일정 · 레벨별 수업 · 클리닉 · 숙제 관리</p></div><div class="in">
-<div class="blk"><h3>등원과 수업</h3>
+<section id="p17" class="hi"><div class="top"><span>고등부 등원과 수업</span><span class="nth">1 / 6</span></div><div class="in">
+<div class="lead"><h2>레벨별로, 목표까지</h2><p>등원 일정 · 레벨별 수업 · 클리닉 · 숙제 관리</p></div><div class="blk"><h3>등원과 수업</h3>
 
 <div class="facts"><div><b>주 3회</b><span>등원</span></div><div><b>2시간 × 2</b><span>판서식 수업</span></div><div><b>3~4시간</b><span>주 1회 클리닉</span></div></div>
 <p>주 3회 등원하며, 요일은 학년과 과목에 따라 다릅니다.</p>
@@ -227,7 +236,7 @@ button{border:0;background:none;color:#fff;font:700 17px "Noto Sans KR",sans-ser
 <p>클리닉 시간에는 질문 횟수에 제한 없이 질문하고, 그 주에 생긴 부족한 부분을 해결합니다.</p>
 </div>
 </div></section>
-<section id="p18" class="hi"><div class="top"><div class="kick"><span>고등부</span><span class="nth">2 / 6</span></div><h2>레벨과 숙제</h2></div><div class="in">
+<section id="p18" class="hi"><div class="top"><span>고등부 레벨과 숙제</span><span class="nth">2 / 6</span></div><div class="in">
 <div class="blk"><h3>레벨별 반 구성</h3>
 
 <p>실력에 따라 레벨 1~4로 반을 나누어 수업합니다.</p>
@@ -244,26 +253,26 @@ button{border:0;background:none;color:#fff;font:700 17px "Noto Sans KR",sans-ser
 <p><b>숙제를 이행하지 않으면 경고를 받거나 퇴원 조치될 수 있습니다.</b></p>
 </div>
 </div></section>
-<section id="p19" class="hi"><div class="top"><div class="kick"><span>고등부</span><span class="nth">3 / 6</span></div><h2>고등부 수업은 이렇게 진행합니다</h2><p>목표를 세우고, 깊이 몰입하며, 끝까지 완주합니다</p></div><div class="in">
-<div class="pts"><div><h4>후회 없이 준비하는 경험을 만듭니다</h4><p>시험 대비 계획을 구체적으로 세우고, 정해진 기간 동안 자신의 열정과 힘을 충분히 쏟도록 지도합니다. 끝까지 몰입해 준비한 경험이 다음 도전의 자신감으로 이어지게 합니다.</p></div>
+<section id="p19" class="hi"><div class="top"><span>고등부 수업 방법</span><span class="nth">3 / 6</span></div><div class="in">
+<div class="lead"><h2>고등부 수업은 이렇게 진행합니다</h2><p>목표를 세우고, 깊이 몰입하며, 끝까지 완주합니다</p></div><div class="pts"><div><h4>후회 없이 준비하는 경험을 만듭니다</h4><p>시험 대비 계획을 구체적으로 세우고, 정해진 기간 동안 자신의 열정과 힘을 충분히 쏟도록 지도합니다. 끝까지 몰입해 준비한 경험이 다음 도전의 자신감으로 이어지게 합니다.</p></div>
 <div><h4>진학의 시야를 넓힙니다</h4><p>가깝고 익숙하다는 이유만으로 목표를 미리 제한하지 않습니다. 서울을 포함한 더 넓은 지역의 대학과 배움의 기회를 살펴보고, 학생이 자신의 가능성에 맞는 목표를 세우도록 돕습니다.</p></div></div>
 </div></section>
-<section id="p20" class="hi"><div class="top"><div class="kick"><span>고등부</span><span class="nth">4 / 6</span></div><h2>고등부 수업은 이렇게 진행합니다</h2></div><div class="in">
+<section id="p20" class="hi"><div class="top"><span>고등부 수업 방법</span><span class="nth">4 / 6</span></div><div class="in">
 <div class="pts"><div><h4>수업과 입시 전략을 연결합니다</h4><p>학군지와 비교해 활용할 수 있는 강점을 찾고, 입시컨설팅을 통해 학교생활기록부 준비와 진로 방향을 함께 점검합니다. 내신부터 정시 준비까지 연결해 지도합니다.</p></div>
 <div><h4>고등학교 3년을 함께합니다</h4><p>고등부 선생님들은 학생의 시험 일정과 학습 흐름을 함께 살피며 지도합니다. 세종시에서 쌓아온 지도 경험을 바탕으로, 흔들리는 시기에도 계획을 조정하고 목표를 향해 다시 나아가도록 끝까지 돕겠습니다.</p></div></div>
 </div></section>
-<section id="p21" class="hi"><div class="top"><div class="kick"><span>고등부</span><span class="nth">5 / 6</span></div><h2>끝까지 해낸 경험이 다음 도전의 자신감이 되도록</h2><p>고등부 약속</p></div><div class="in">
-<ul class="prom"><li><b>후회 없이 준비한 경험을 남기겠습니다</b><span>한 번쯤은 자신의 힘을 충분히 쏟아 시험을 준비하고, 그 경험을 다음 목표의 디딤돌로 삼게 하겠습니다.</span></li>
+<section id="p21" class="hi"><div class="top"><span>고등부 약속</span><span class="nth">5 / 6</span></div><div class="in">
+<div class="lead"><h2>끝까지 해낸 경험이 다음 도전의 자신감이 되도록</h2><p>고등부 약속</p></div><ul class="prom"><li><b>후회 없이 준비한 경험을 남기겠습니다</b><span>한 번쯤은 자신의 힘을 충분히 쏟아 시험을 준비하고, 그 경험을 다음 목표의 디딤돌로 삼게 하겠습니다.</span></li>
 <li><b>몰입과 집중을 경험하게 하겠습니다</b><span>계획을 끝까지 실천하는 과정에서 몰입의 의미를 스스로 느끼도록 돕겠습니다.</span></li>
 <li><b>“나도 할 수 있다”는 자신감을 기르겠습니다</b><span>수학에서의 성취가 다른 과목과 새로운 도전으로 이어지도록 돕겠습니다.</span></li></ul>
 </div></section>
-<section id="p22" class="hi"><div class="top"><div class="kick"><span>고등부</span><span class="nth">6 / 6</span></div><h2>끝까지 해낸 경험이 다음 도전의 자신감이 되도록</h2></div><div class="in">
+<section id="p22" class="hi"><div class="top"><span>고등부 약속</span><span class="nth">6 / 6</span></div><div class="in">
 <ul class="prom"><li><b>더 넓은 가능성에 도전하게 하겠습니다</b><span>현재의 실력을 정확히 진단하고, 더 나은 진학의 기회를 향해 나아가도록 돕겠습니다.</span></li>
 <li><b>3년 동안 곁을 지키겠습니다</b><span>흔들리는 순간마다 함께 계획을 세우고, 포기하지 않도록 힘이 되는 멘토가 되겠습니다.</span></li>
 <li><b>진로를 함께 고민하겠습니다</b><span>점수와 입시를 넘어 학생의 관심과 진로를 함께 살피고, 현실적인 선택을 준비하겠습니다.</span></li></ul>
 </div></section>
-<section id="p23" class="attend"><div class="top"><div class="kick"><span>출결 · 결석 · 보강</span><span class="nth">1 / 2</span></div><h2>등원부터 결석, 보강까지</h2><p>특이사항은 미리 알려주세요.</p></div><div class="in">
-<div class="blk"><h3>등하원 출결</h3>
+<section id="p23" class="attend"><div class="top"><span>출결과 연락</span><span class="nth">1 / 2</span></div><div class="in">
+<div class="lead"><h2>등원부터 결석, 보강까지</h2><p>특이사항은 미리 알려주세요.</p></div><div class="blk"><h3>등하원 출결</h3>
 
 
 <p>학원 문 앞의 태블릿에 학생별 고유번호 4자리를 입력합니다. 등원과 하원 시 각각 입력하면 학부모님께서 지정한 번호로 문자가 전송됩니다.</p>
@@ -274,23 +283,23 @@ button{border:0;background:none;color:#fff;font:700 17px "Noto Sans KR",sans-ser
 <p>등원 문자가 오지 않았다면 학생의 등원 여부를 확인해 주세요.</p>
 </div>
 </div></section>
-<section id="p24" class="attend"><div class="top"><div class="kick"><span>출결 · 결석 · 보강</span><span class="nth">2 / 2</span></div><h2>결석과 보강 안내</h2><p>정해진 수업을 꾸준히 지키는 것이 학습의 기본입니다</p></div><div class="in">
-<div class="pts"><div><h4>보강 원칙</h4><p>개인 사정, 가족 외식, 여행, 친구와의 약속 등으로 인한 결석은 미리 알려주셔도 원칙적으로 보강 대상에 포함되지 않습니다. 질병이나 학교 행사 등 부득이한 결석은 담당 선생님과 상의해 주세요. 당일 결석을 통보한 경우에는 보강이 어렵습니다.</p></div>
+<section id="p24" class="attend"><div class="top"><span>결석과 보강</span><span class="nth">2 / 2</span></div><div class="in">
+<div class="lead"><h2>결석과 보강 안내</h2><p>정해진 수업을 꾸준히 지키는 것이 학습의 기본입니다</p></div><div class="pts"><div><h4>보강 원칙</h4><p>개인 사정, 가족 외식, 여행, 친구와의 약속 등으로 인한 결석은 미리 알려주셔도 원칙적으로 보강 대상에 포함되지 않습니다. 질병이나 학교 행사 등 부득이한 결석은 담당 선생님과 상의해 주세요. 당일 결석을 통보한 경우에는 보강이 어렵습니다.</p></div>
 <div><h4>결석 후 학습</h4><p>부득이하게 결석한 경우, 빠진 수업의 보강 영상 자료를 보내드립니다. 학생은 다음 수업 전에 자료를 보고 내용을 충분히 익힌 후 수업에 참여합니다.</p></div>
 <div><h4>추가 보강</h4><p>학습 공백을 줄이기 위해 담당 선생님의 재량에 따라 보강 수업을 진행할 수 있습니다. 보강은 담당 선생님이 아닌 다른 선생님이 진행할 수도 있습니다.</p></div></div>
 </div></section>
-<section id="p25" class="comm"><div class="top"><div class="kick"><span>소통</span></div><h2>학부모님과 이렇게 소통합니다</h2><p>수업과 생활의 변화를 함께 확인합니다.</p></div><div class="in">
-<p>학부모님, 담당 선생님, 부서 팀장님, 원장이 함께하는 단체 카카오톡방을 운영합니다. 담당 선생님의 안내 내용은 팀장님과 원장도 함께 확인합니다.</p>
+<section id="p25" class="comm"><div class="top"><span>소통</span></div><div class="in">
+<div class="lead"><h2>학부모님과 이렇게 소통합니다</h2><p>수업과 생활의 변화를 함께 확인합니다.</p></div><p>학부모님, 담당 선생님, 부서 팀장님, 원장이 함께하는 단체 카카오톡방을 운영합니다. 담당 선생님의 안내 내용은 팀장님과 원장도 함께 확인합니다.</p>
 <p>매일 수업 진행 사항을 카카오톡으로 안내합니다. 카카오톡 안내와 별도로 매월 1회 이상 정기 상담을 진행합니다.</p>
 <p>수업 중 발생한 특이사항은 신속하게 공유합니다. 학원의 특별한 소식이나 주요 공지는 카카오톡과 문자로 함께 안내합니다.</p><div class="blk"><h3>안내 예시</h3><dl class="ex"><dt>출결 상태</dt><dd>등원</dd><dt>학습 과정</dt><dd>중등수학 1-1</dd><dt>수업 진도</dt><dd>문자와 식 — 일차식의 연산</dd></dl></div>
 </div></section>
-<section id="p26" class="rules"><div class="top"><div class="kick"><span>생활 규칙</span><span class="nth">1 / 3</span></div><h2>함께 집중하고 배우기 위한 기준입니다</h2><p>학생들이 지켜야 할 약속과, 지켜지지 않을 때의 기준입니다.</p></div><div class="in">
-<p class="cap">학생들이 지켜야 할 약속</p><div class="blk"><h3>등원할 때</h3><ol class="rules"><li>등원과 하원 시 출결을 입력합니다.</li><li>수업 시작 전에 도착합니다.</li><li>휴대폰은 개인 사물함에 보관합니다.</li><li>냄새가 나는 음식이나 음료는 가져오지 않습니다.</li></ol></div>
+<section id="p26" class="rules"><div class="top"><span>생활 규칙</span><span class="nth">1 / 3</span></div><div class="in">
+<div class="lead"><h2>함께 집중하고 배우기 위한 기준입니다</h2><p>학생들이 지켜야 할 약속과, 지켜지지 않을 때의 기준입니다.</p></div><p class="cap">학생들이 지켜야 할 약속</p><div class="blk"><h3>등원할 때</h3><ol class="rules"><li>등원과 하원 시 출결을 입력합니다.</li><li>수업 시작 전에 도착합니다.</li><li>휴대폰은 개인 사물함에 보관합니다.</li><li>냄새가 나는 음식이나 음료는 가져오지 않습니다.</li></ol></div>
 </div></section>
-<section id="p27" class="rules"><div class="top"><div class="kick"><span>생활 규칙</span><span class="nth">2 / 3</span></div><h2>학생들이 지켜야 할 약속</h2></div><div class="in">
-<div class="blk"><h3>강의실에서</h3><ol class="rules"><li>벽에 기대어 앉지 않습니다.</li><li>벽에 낙서하거나 시설을 훼손하지 않습니다.</li><li>바닥에 쓰레기를 버리지 않습니다.</li><li>지우개 가루는 한곳에 모아 정리합니다.</li><li>수업 중에는 옆 학생과 대화하지 않습니다.</li><li><span>모르는 문제는 학생끼리 주고받지 않고 선생님께 질문합니다.<small>집중된 수업 분위기를 유지하고, 일관된 방식으로 풀이를 배우기 위한 약속입니다.</small></span></li></ol></div>
+<section id="p27" class="rules"><div class="top"><span>생활 규칙</span><span class="nth">2 / 3</span></div><div class="in">
+<div class="lead"><h2>학생들이 지켜야 할 약속</h2></div><div class="blk"><h3>강의실에서</h3><ol class="rules"><li>벽에 기대어 앉지 않습니다.</li><li>벽에 낙서하거나 시설을 훼손하지 않습니다.</li><li>바닥에 쓰레기를 버리지 않습니다.</li><li>지우개 가루는 한곳에 모아 정리합니다.</li><li>수업 중에는 옆 학생과 대화하지 않습니다.</li><li><span>모르는 문제는 학생끼리 주고받지 않고 선생님께 질문합니다.<small>집중된 수업 분위기를 유지하고, 일관된 방식으로 풀이를 배우기 위한 약속입니다.</small></span></li></ol></div>
 </div></section>
-<section id="p28" class="rules"><div class="top"><div class="kick"><span>생활 규칙</span><span class="nth">3 / 3</span></div><h2>삼진아웃제와 재등록</h2></div><div class="in">
+<section id="p28" class="rules"><div class="top"><span>삼진아웃제와 재등록</span><span class="nth">3 / 3</span></div><div class="in">
 <div class="blk"><h3>삼진아웃제</h3>
 
 <p>아래 사항이 3번 반복되면 학부모님께 사전에 공유한 후 다음 달 등록이 제한될 수 있습니다.</p>
@@ -305,8 +314,8 @@ button{border:0;background:none;color:#fff;font:700 17px "Noto Sans KR",sans-ser
 <p>퇴원 이력이 두 차례 있는 경우에는 재등록할 수 없습니다.</p>
 </div>
 </div></section>
-<section id="p29" class="fee"><div class="top"><div class="kick"><span>수강료 · 결제 · 환불</span><span class="nth">1 / 2</span></div><h2>수강료와 환불 기준</h2><p>수강료는 선불이며, 납부 기한은 매월 5일까지입니다.</p></div><div class="in">
-<div class="blk"><h3>수강료 산정과 납부</h3>
+<section id="p29" class="fee"><div class="top"><span>수강료와 결제</span><span class="nth">1 / 2</span></div><div class="in">
+<div class="lead"><h2>수강료와 환불 기준</h2><p>수강료는 선불이며, 납부 기한은 매월 5일까지입니다.</p></div><div class="blk"><h3>수강료 산정과 납부</h3>
 
 
 <p>수강료는 교육청에 신고된 금액을 기준으로 산정합니다. 초⁠·⁠중⁠·⁠고등부 모두 수업 월 12회를 1개월로 산정합니다.</p>
@@ -317,8 +326,8 @@ button{border:0;background:none;color:#fff;font:700 17px "Noto Sans KR",sans-ser
 <ul class="d"><li>비대면 결제: 안내받은 결제 링크로 결제합니다.</li><li>방문 결제: 학원에서 직접 결제합니다.</li><li>여민전도 비대면으로 결제할 수 있습니다.</li></ul>
 </div>
 </div></section>
-<section id="p30" class="fee"><div class="top"><div class="kick"><span>수강료 · 결제 · 환불</span><span class="nth">2 / 2</span></div><h2>수강료 반환 기준</h2></div><div class="in">
-<p>환불은 「학원의 설립⁠·⁠운영 및 과외교습에 관한 법률 시행령」 제18조(교습비등의 반환 기준)에 따라 지급합니다. 아래는 교습기간이 1개월 이내인 경우의 기준입니다.</p><table><tr><td>수업 시작 전</td><td><b>전액 환불 가능</b></td></tr><tr><td>총 교습시간의 1/3 경과 전</td><td><b>수강료의 2/3 환불 가능</b></td></tr><tr><td>총 교습시간의 1/2 경과 전</td><td><b>수강료의 1/2 환불 가능</b></td></tr><tr><td>총 교습시간의 1/2 경과 후</td><td><b>환불 불가</b></td></tr></table><p>등록 전에 반환 기준을 꼭 확인해 주세요.</p>
+<section id="p30" class="fee"><div class="top"><span>수강료 반환</span><span class="nth">2 / 2</span></div><div class="in">
+<div class="lead"><h2>수강료 반환 기준</h2></div><p>환불은 「학원의 설립⁠·⁠운영 및 과외교습에 관한 법률 시행령」 제18조(교습비등의 반환 기준)에 따라 지급합니다. 아래는 교습기간이 1개월 이내인 경우의 기준입니다.</p><table><tr><td>수업 시작 전</td><td><b>전액 환불 가능</b></td></tr><tr><td>총 교습시간의 1/3 경과 전</td><td><b>수강료의 2/3 환불 가능</b></td></tr><tr><td>총 교습시간의 1/2 경과 전</td><td><b>수강료의 1/2 환불 가능</b></td></tr><tr><td>총 교습시간의 1/2 경과 후</td><td><b>환불 불가</b></td></tr></table><p>등록 전에 반환 기준을 꼭 확인해 주세요.</p>
 </div></section>
 <section id="p31" class="close"><div class="cin">
 <h2>아이의 시작부터,<br/>끝까지 함께하겠습니다</h2>
@@ -342,7 +351,7 @@ const show=i=>{shown=i;$('n').textContent=`${i+1} / ${p.length}`;P.disabled=!i;X
 const go=(i,jump)=>{i=Math.max(0,Math.min(p.length-1,i));p[i].scrollTop=0;b.scrollTo({left:i*b.clientWidth,behavior:jump||calm?'auto':'smooth'})};
 P.onclick=()=>go(cur()-1);X.onclick=()=>go(cur()+1);$('home').onclick=()=>go(1,true);
 document.addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();go(cur()+(e.key==='ArrowRight'?1:-1))}});
-document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#p"]');if(a){e.preventDefault();go(+a.hash.slice(2)-1,true)}});
+document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#p"]');if(a){e.preventDefault();a.classList.add('hit');setTimeout(()=>{go(+a.hash.slice(2)-1,true);a.classList.remove('hit')},260)}});document.addEventListener('touchstart',()=>{},{passive:true});
 b.addEventListener('scroll',()=>show(cur()),{passive:true});
 let w=b.clientWidth;addEventListener('resize',()=>{if(b.clientWidth!==w){const i=shown;w=b.clientWidth;b.scrollTo({left:i*w})}});
 const h=location.hash.match(/^#p(\d+)$/);if(h)go(h[1]-1,true);show(h?h[1]-1:0);
