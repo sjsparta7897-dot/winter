@@ -62,7 +62,7 @@ table{width:100%;border-collapse:collapse;border-top:2px solid var(--c);margin:6
 .close{background:#132c75;color:#fff;text-align:center;display:flex}.cin{margin:auto;padding:30px 24px}
 .close h2{font-size:29px;font-weight:800;margin-bottom:18px}.close p{color:#d5dffa}
 .contact{margin:26px 0;padding:22px 0;border-top:1px solid #7f97d8;border-bottom:1px solid #7f97d8}.contact h3{font-size:20px;margin-bottom:8px}
-.dial{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0 10px;margin-top:12px;padding:14px 16px;background:#fff;color:#132c75;font-size:19px;font-weight:700;text-decoration:none;white-space:nowrap;-webkit-tap-highlight-color:transparent;touch-action:manipulation;transition:background-color .12s}.dial span{text-decoration:underline;text-underline-offset:4px}.dial:active{background:#ff6b4a;color:#fff}.sig{font-weight:800;font-size:20px}
+.dial{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0 10px;margin-top:12px;padding:14px 16px;background:#fff;color:#132c75;font-size:19px;font-weight:700;text-decoration:none;white-space:nowrap;-webkit-tap-highlight-color:transparent;touch-action:manipulation;transition:background-color .12s}.dial span{text-decoration:underline;text-underline-offset:4px}.dial *{pointer-events:none}.dial:active,.dial.hit{background:#ff6b4a;color:#fff}.sig{font-weight:800;font-size:20px}
 .bar{flex:none;height:58px;display:grid;grid-template-columns:repeat(4,1fr);align-items:center;background:#0c1838;color:#fff}
 button{border:0;background:none;color:#fff;font:700 17px "Noto Sans KR",sans-serif;cursor:pointer}.bar button{height:58px}button:disabled{opacity:.35}
 #n{text-align:center;font-variant-numeric:tabular-nums}
@@ -83,6 +83,7 @@ button{border:0;background:none;color:#fff;font:700 17px "Noto Sans KR",sans-ser
 .part+.part{margin-top:34px;padding-top:30px;border-top:6px solid var(--s)}
 .pts>div:last-child,.prom li:last-child{border:0;margin:0;padding-bottom:0}
 section:not(.cover):not(.close){background:linear-gradient(#fff,#fff) 0 100%/100% 26px no-repeat local,linear-gradient(#0e274800,#0e274838) 0 100%/100% 16px no-repeat scroll,#fff}
+.close .cin{padding:10px 24px}.close h2{margin-bottom:10px;font-size:27px}.close p{margin-bottom:8px}.close .contact{margin:12px 0 10px;padding:14px 0}.contact h3{margin-bottom:4px}.dial{min-height:58px;margin-top:10px}
 </style></head><body><div class="wrap">
 <main id="book" tabindex="0" aria-label="스파르타수학해밀학원 웰컴북">
 <section id="p1" class="cover"><div class="txt"><p class="wb">웰컴북 · Welcome book</p><h1>스파르타수학<br/>해밀학원</h1><p class="tag">아이의 가능성을 발견하고,<br/>최선의 결과까지 함께합니다.</p><div class="depts"><a href="#p5">초등부</a><a href="#p6">중등부</a><a href="#p7">고등부</a></div><p class="place">해밀 · 산울</p></div><svg aria-hidden="true" viewbox="0 0 520 440">
@@ -358,4 +359,9 @@ document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#p"]');
 b.addEventListener('scroll',()=>show(cur()),{passive:true});
 let w=b.clientWidth;addEventListener('resize',()=>{if(b.clientWidth!==w){const i=shown;w=b.clientWidth;b.scrollTo({left:i*w})}});
 const h=location.hash.match(/^#p(\d+)$/);if(h)go(h[1]-1,true);show(h?h[1]-1:0);
+document.querySelectorAll('.dial').forEach(a=>{let x,y,t,k=0,w;const at=e=>e.changedTouches[0];
+a.addEventListener('click',()=>{k=Date.now();clearTimeout(w);a.classList.add('hit');setTimeout(()=>a.classList.remove('hit'),500)});
+a.addEventListener('touchstart',e=>{x=at(e).clientX;y=at(e).clientY;t=Date.now();clearTimeout(w)},{passive:true});
+a.addEventListener('touchcancel',()=>{t=0},{passive:true});
+a.addEventListener('touchend',e=>{const s=t;if(!s||Date.now()-s>700||Math.hypot(at(e).clientX-x,at(e).clientY-y)>18)return;w=setTimeout(()=>{if(k<s)a.click()},350)},{passive:true})});
 }</script></body></html>
