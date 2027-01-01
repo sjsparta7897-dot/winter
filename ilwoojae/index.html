@@ -147,6 +147,12 @@ section:not(.first){background:linear-gradient(#fff,#fff) 0 100%/100% 26px no-re
 .first h1{color:#ffd84d;-webkit-text-stroke:2px #ffd84d}.first .en{color:#ff9a86}.first p,.first .s,.first .swipe{color:#fff}
 body{letter-spacing:0}#p6 td:first-child{width:34%}.tt li{grid-template-columns:138px 1fr}
 .key{letter-spacing:-.025em!important}
+/* 넘김 표시: 2~11쪽 맨 아래에 늘 보임 */
+section:not(.first){display:flex;flex-direction:column}.top,.more{flex:none}.in{flex:1 0 auto}
+.more{position:sticky;bottom:0;width:100%;height:44px;background:#e2e9f3;color:#0e2748;font-size:17px;letter-spacing:0}
+.more b{display:inline-block;margin-left:6px;color:#b51f24;font-size:22px;line-height:1}
+section:has(.more){background-position:0 calc(100% - 44px),0 calc(100% - 44px),0 0}
+@media (prefers-reduced-motion:no-preference){.more b{animation:sw 1.2s ease-in-out infinite}}
 </style></head><body><div class="wrap">
 <main id="book" tabindex="0" aria-label="일우재 이용 안내 책자">
 <section id="p1" class="first"><div class="frame">
@@ -157,13 +163,13 @@ body{letter-spacing:0}#p6 td:first-child{width:34%}.tt li{grid-template-columns:
 <section id="p2"><div class="top"><span>인사말</span></div><div class="in"><div class="key">1월 4일 월요일부터<br/>일우재를 시작합니다.</div>
 <p>학부모님, 안녕하십니까?<br/>임채호 원장입니다.</p>
 <p>자녀와 함께 꼭 읽어 주시기 바랍니다.</p>
-<h2 id="toc">차례</h2><p class="tip">누르면 그 장으로 이동합니다.</p><nav class="toc"><a href="#p3"><span class="num">1</span><span>학습 환경</span><span aria-hidden="true" class="go">›</span></a><a href="#p4"><span class="num">2</span><span>하루 일과</span><span aria-hidden="true" class="go">›</span></a><a href="#p5"><span class="num">3</span><span>학생 관리</span><span aria-hidden="true" class="go">›</span></a><a href="#p6"><span class="num">4</span><span>휴대폰과 태블릿</span><span aria-hidden="true" class="go">›</span></a><a href="#p7"><span class="num">5</span><span>점심 식사</span><span aria-hidden="true" class="go">›</span></a><a href="#p8"><span class="num">6</span><span>외출과 출결</span><span aria-hidden="true" class="go">›</span></a><a href="#p9"><span class="num">7</span><span>생활 규칙</span><span aria-hidden="true" class="go">›</span></a><a href="#p10"><span class="num">8</span><span>벌점과 퇴원</span><span aria-hidden="true" class="go">›</span></a><a href="#p11"><span class="num">9</span><span>점심 도시락</span><span aria-hidden="true" class="go">›</span></a><a href="#p12"><span class="num">10</span><span>연락처</span><span aria-hidden="true" class="go">›</span></a></nav></div></section>
+<h2 id="toc">차례</h2><p class="tip">누르면 그 장으로 이동합니다.</p><nav class="toc"><a href="#p3"><span class="num">1</span><span>학습 환경</span><span aria-hidden="true" class="go">›</span></a><a href="#p4"><span class="num">2</span><span>하루 일과</span><span aria-hidden="true" class="go">›</span></a><a href="#p5"><span class="num">3</span><span>학생 관리</span><span aria-hidden="true" class="go">›</span></a><a href="#p6"><span class="num">4</span><span>휴대폰과 태블릿</span><span aria-hidden="true" class="go">›</span></a><a href="#p7"><span class="num">5</span><span>점심 식사</span><span aria-hidden="true" class="go">›</span></a><a href="#p8"><span class="num">6</span><span>외출과 출결</span><span aria-hidden="true" class="go">›</span></a><a href="#p9"><span class="num">7</span><span>생활 규칙</span><span aria-hidden="true" class="go">›</span></a><a href="#p10"><span class="num">8</span><span>벌점과 퇴원</span><span aria-hidden="true" class="go">›</span></a><a href="#p11"><span class="num">9</span><span>점심 도시락</span><span aria-hidden="true" class="go">›</span></a><a href="#p12"><span class="num">10</span><span>연락처</span><span aria-hidden="true" class="go">›</span></a></nav></div><button class="more" type="button">옆으로 밀어서 넘겨 보세요 <b aria-hidden="true">›</b></button></section>
 <section id="p3"><div class="top"><span>1. 학습 환경</span></div><div class="in"><div class="key">하루 종일 쾌적하게<br/>공부할 수 있는 환경입니다.</div>
 <p>학생들이 하루 종일 쾌적하게 공부할 수 있도록, 공기부터 위생까지 최적의 환경을 갖추고자 했습니다.</p>
 <div class="card"><h3>전열교환기</h3>창문을 열지 않아도 환기가 되어, 추운 날에도 <b>맑은 공기</b>에서 공부합니다.</div>
 <div class="card"><h3>가습기</h3>건조한 겨울철에도 <b>알맞은 습도</b>를 유지합니다.</div>
 <div class="card"><h3>세스코</h3><b>세스코 방역 관리</b>로 위생까지 꼼꼼하게 살핍니다.</div>
-<div class="card"><h3>음료수와 간식</h3>긴 시간 공부하는 학생들을 위해 <b>음료수와 간식</b>을 준비해 두었습니다.</div></div></section>
+<div class="card"><h3>음료수와 간식</h3>긴 시간 공부하는 학생들을 위해 <b>음료수와 간식</b>을 준비해 두었습니다.</div></div><button class="more" type="button">옆으로 밀어서 넘겨 보세요 <b aria-hidden="true">›</b></button></section>
 <section id="p4"><div class="top"><span>2. 하루 일과</span></div><div class="in"><div class="key">55분 공부, 5분 휴식</div>
 <p>휴대폰은 하루 종일,<br/>인강은 오후 2시까지 제한합니다.</p>
 <h2>평일 (월~금)</h2>
@@ -182,33 +188,33 @@ body{letter-spacing:0}#p6 td:first-child{width:34%}.tt li{grid-template-columns:
 <h2>운영 기간</h2>
 <div class="card"><h3>1월 4일(월) ~ 2월 28일(일)</h3><ul><li>토요일, 일요일과 <b>공휴일은 자율 이용</b>입니다.</li><li>주말과 공휴일에도 <b>일우재 안에서는 휴대폰을 사용할 수 없습니다.</b></li></ul></div>
 <h2>준비물</h2>
-<div class="card"><ul><li>교재와 필기구</li><li>개인 스케줄표</li><li>식사할 때 쓸 <b>실물 카드</b></li><li>개인 물통</li></ul></div></div></section>
+<div class="card"><ul><li>교재와 필기구</li><li>개인 스케줄표</li><li>식사할 때 쓸 <b>실물 카드</b></li><li>개인 물통</li></ul></div></div><button class="more" type="button">옆으로 밀어서 넘겨 보세요 <b aria-hidden="true">›</b></button></section>
 <section id="p5"><div class="top"><span>3. 학생 관리</span></div><div class="in"><div class="key">평일 낮에는 관리 직원이<br/>항상 함께합니다.</div>
 <p>월~금 오전 9시부터 오후 6시까지<br/>하루 9시간 상주 (공휴일 제외)</p>
 <div class="card"><h3>오전 9시 ~ 오후 6시</h3><ul><li><b>관리 직원이 상시 근무</b>하며 학생들의 학습을 가까이에서 살핍니다.</li><li>학생들과 <b>같은 공간에 계속 머무르며</b> 관리합니다.</li><li>학생은 필요한 것이 있을 때 바로 직원에게 말할 수 있습니다.</li></ul></div>
-<div class="card"><h3>오후 6시 ~ 밤 10시</h3><b>선생님들이 번갈아 수시로 순시</b>하며, 늦은 시간까지 집중할 수 있도록 살핍니다.</div></div></section>
+<div class="card"><h3>오후 6시 ~ 밤 10시</h3><b>선생님들이 번갈아 수시로 순시</b>하며, 늦은 시간까지 집중할 수 있도록 살핍니다.</div></div><button class="more" type="button">옆으로 밀어서 넘겨 보세요 <b aria-hidden="true">›</b></button></section>
 <section id="p6"><div class="top"><span>4. 휴대폰과 태블릿</span></div><div class="in"><div class="key">점심시간에도 휴대폰을<br/>돌려주지 않습니다.</div>
 <div class="card"><h3>휴대폰</h3><ul><li>등원하면 바로 <b>개인별 보관 케이스에 제출</b>합니다.</li><li>쉬는 시간에도 휴대폰을 가져갈 수 없습니다.</li><li><b>다른 학원에 갈 때와 집에 갈 때</b> 돌려주며, 다시 돌아오면 바로 제출합니다.</li><li><b>주말과 공휴일에도 일우재 안에서는 사용 금지</b>입니다.</li><li>급한 연락은 학원이나 담당 선생님께 해 주세요.</li></ul></div>
 <div class="card"><h3>태블릿</h3><ul><li>미리 허가받은 학생만 학습용으로 사용할 수 있습니다.</li><li>필요한 학생은 <b>학부모님께서 원장에게 미리 연락</b>해 주세요.</li><li>오후 2시 전에는 태블릿으로도 인강을 들을 수 없습니다.</li></ul></div>
 <h2>지키지 않으면</h2>
-<table><tr><td>휴대폰 미제출</td><td>1회 벌점, <b>2회 즉시 퇴원</b></td></tr><tr><td>휴대폰을 몰래 가져가 사용</td><td><b>즉시 퇴원</b></td></tr><tr><td>태블릿으로 게임, 오락 영상</td><td><b>즉시 퇴원</b></td></tr></table></div></section>
+<table><tr><td>휴대폰 미제출</td><td>1회 벌점, <b>2회 즉시 퇴원</b></td></tr><tr><td>휴대폰을 몰래 가져가 사용</td><td><b>즉시 퇴원</b></td></tr><tr><td>태블릿으로 게임, 오락 영상</td><td><b>즉시 퇴원</b></td></tr></table></div><button class="more" type="button">옆으로 밀어서 넘겨 보세요 <b aria-hidden="true">›</b></button></section>
 <section id="p7"><div class="top"><span>5. 점심 식사</span></div><div class="in"><div class="key">점심을 사 먹을 때<br/>휴대폰으로 계산할 수 없습니다.</div>
 <p>저녁을 사 먹을 때도 똑같습니다.<br/>실물 카드를 꼭 준비해 주세요.</p>
 <div class="card"><h3>밖에서 사 먹는 학생</h3><ul><li>휴대폰을 가지고 나갈 수 없어 <b>휴대폰 결제가 되지 않습니다.</b></li><li>결제할 수 있는 <b>실물 카드</b>를 미리 챙겨 주세요.</li><li>현금은 잃어버릴 수 있으니 주의해 주세요.</li></ul></div>
 <div class="card"><h3>도시락을 가져오는 학생</h3><ul><li>교실에서 식사합니다.</li><li>맛지음 도시락을 신청하시려면 <a href="#p11">9번 점심 도시락</a>을 봐 주세요.</li></ul></div>
 <div class="card"><h3>점심시간이 끝나기 전에 입실</h3>먼저 공부를 시작한 학생들을 위해 <b>정해진 시간보다 늦으면 바로 입실할 수 없습니다.</b> 오후 2시까지 들어오지 못한 학생은 <b>한 시간 뒤인 오후 3시에 입실</b>하며, <b>벌점이 부과됩니다.</b></div>
-<div class="card"><h3>점심시간이 다른 학생</h3>특강 등으로 점심시간이 다른 날은 <b>개인 스케줄에 적힌 시간</b>에 식사합니다.</div></div></section>
+<div class="card"><h3>점심시간이 다른 학생</h3>특강 등으로 점심시간이 다른 날은 <b>개인 스케줄에 적힌 시간</b>에 식사합니다.</div></div><button class="more" type="button">옆으로 밀어서 넘겨 보세요 <b aria-hidden="true">›</b></button></section>
 <section id="p8"><div class="top"><span>6. 외출과 출결</span></div><div class="in"><div class="key">학생의 말만으로는<br/>외출할 수 없습니다.</div>
 <div class="card"><h3>매주 정해진 일정</h3><ul><li>다른 학원이나 과외는 <b>요일과 시간을 미리</b> 알려 주세요.</li><li>알려 주신 시간에는 따로 확인하지 않고 외출합니다.</li><li>일정이 바뀌면 학부모님께서 알려 주세요.</li></ul></div>
 <div class="card"><h3>그 밖의 외출, 조퇴, 결석</h3><ul><li><b>학부모님께서 직접</b> 미리 연락해 주셔야 합니다.</li><li>나갈 때와 돌아왔을 때 시각을 기록합니다.</li></ul></div>
 <h2>말없이 나가면</h2>
 <div class="card">처음에는 벌점을 부과하고 학부모님께 즉시 알려 드리며, <b>2회째에는 즉시 퇴원</b>합니다.</div>
 <h2>연락 없이 결석하면</h2>
-<div class="card"><b>벌점 5점</b>을 부과하고 학부모님께 즉시 알려 드립니다.</div></div></section>
+<div class="card"><b>벌점 5점</b>을 부과하고 학부모님께 즉시 알려 드립니다.</div></div><button class="more" type="button">옆으로 밀어서 넘겨 보세요 <b aria-hidden="true">›</b></button></section>
 <section id="p9"><div class="top"><span>7. 생활 규칙</span></div><div class="in"><div class="key">다른 학생의 공부를 방해하는<br/>행동은 할 수 없습니다.</div>
 <div class="card"><h3>학습</h3><ul><li>그날의 학습 계획과 마친 내용을 확인합니다.</li><li>대화나 소음처럼 다른 학생의 공부를 방해하는 행동은 할 수 없습니다.</li></ul></div>
 <div class="card"><h3>자리</h3><ul><li>식사는 교실에서 하며, 일우재 자리에서는 음식을 먹을 수 없습니다.</li><li>자리를 비울 때는 정리합니다.</li></ul></div>
-<div class="card"><h3>교제와 흡연</h3><ul><li>이용 기간 중 교제와 흡연은 금지하며, 확인되면 <b>즉시 퇴원</b>합니다.</li></ul></div></div></section>
+<div class="card"><h3>교제와 흡연</h3><ul><li>이용 기간 중 교제와 흡연은 금지하며, 확인되면 <b>즉시 퇴원</b>합니다.</li></ul></div></div><button class="more" type="button">옆으로 밀어서 넘겨 보세요 <b aria-hidden="true">›</b></button></section>
 <section id="p10"><div class="top"><span>8. 벌점과 퇴원</span></div><div class="in"><div class="key">벌점이 부과되면<br/>학부모님께 즉시 알려 드립니다.</div>
 <div class="card"><h3>즉시 퇴원</h3><ul><li>태블릿을 게임, 오락 영상 등 <b>학습 외 용도로 사용</b></li><li>휴대폰을 <b>몰래 가져가 사용</b></li><li>휴대폰 미제출 <b>2회</b></li><li>연락 없이 외출 <b>2회</b></li><li><b>교제와 흡연</b></li></ul></div>
 <h2>벌점</h2>
@@ -216,7 +222,7 @@ body{letter-spacing:0}#p6 td:first-child{width:34%}.tt li{grid-template-columns:
 <h2>벌점이 쌓이면</h2>
 <table><tr><td>5점</td><td><b>원장 면담, 학부모님 상담</b></td></tr><tr><td>10점</td><td><b>퇴원</b></td></tr></table>
 <div class="card"><h3>이용료 환불</h3>퇴원할 때 이용료 환불은 학원으로 문의해 주세요.</div>
-<div class="card"><h3>학부모님께 알림</h3>벌점은 쌓아 두었다가 알려 드리지 않습니다. 부과되는 <b>즉시 사유와 함께</b> 알려 드려, 가정에서도 함께 지도하실 수 있도록 하겠습니다.</div></div></section>
+<div class="card"><h3>학부모님께 알림</h3>벌점은 쌓아 두었다가 알려 드리지 않습니다. 부과되는 <b>즉시 사유와 함께</b> 알려 드려, 가정에서도 함께 지도하실 수 있도록 하겠습니다.</div></div><button class="more" type="button">옆으로 밀어서 넘겨 보세요 <b aria-hidden="true">›</b></button></section>
 <section id="p11"><div class="top"><span>9. 점심 도시락</span></div><div class="in"><div class="key">신청은 시작 이틀 전까지<br/>문자로 해 주세요.</div>
 <figure><img alt="밥, 계란말이, 샐러드, 어묵볶음, 멸치볶음 등이 담긴 맛지음 도시락" src="lunch.jpg"/><figcaption>사진은 도시락 구성 예시입니다.</figcaption></figure>
 <div class="card"><h3>맛지음 수제도시락</h3><ul><li>세종시 대평로에 있는 수제 도시락 업체입니다.</li><li>1식 <b>11,000원</b> (부가세 포함)</li><li><b>여분의 국과 반찬</b>도 제공됩니다.</li><li><a href="https://matjieum.com/">맛지음 홈페이지 보기</a></li></ul></div>
@@ -229,7 +235,7 @@ body{letter-spacing:0}#p6 td:first-child{width:34%}.tt li{grid-template-columns:
 <div class="card"><h3>3차 · 2월 1일(월) ~ 2월 16일(화)</h3><ul><li>10일분 <b>110,000원</b></li><li>신청 마감 <b>1월 30일(토)</b></li></ul></div>
 <div class="card"><h3>4차 · 2월 17일(수) ~ 2월 26일(금)</h3><ul><li>8일분 <b>88,000원</b></li><li>신청 마감 <b>2월 15일(월)</b></li></ul></div>
 <div class="card"><h3>식사 안내</h3><ul><li>주말과 설 연휴(2월 8일, 9일)는 도시락이 없습니다.</li><li>점심시간에 <b>교실에서</b> 먹습니다.</li></ul></div>
-<div class="card"><h3>도시락을 준비한 이유</h3>밖에서 사 먹으면 식비가 오히려 더 많이 드는 경우가 많았습니다. 학부모님의 부담을 덜고 학생들이 든든하게 먹을 수 있도록 준비했으며, 도시락으로 학원에 생기는 수익은 없습니다.</div></div></section>
+<div class="card"><h3>도시락을 준비한 이유</h3>밖에서 사 먹으면 식비가 오히려 더 많이 드는 경우가 많았습니다. 학부모님의 부담을 덜고 학생들이 든든하게 먹을 수 있도록 준비했으며, 도시락으로 학원에 생기는 수익은 없습니다.</div></div><button class="more" type="button">옆으로 밀어서 넘겨 보세요 <b aria-hidden="true">›</b></button></section>
 <section id="p12"><div class="top"><span>10. 연락처</span></div><div class="in"><div class="key">급하신 용무가 있으시면<br/>언제든 편하게 연락 주세요.</div>
 <p>제 번호를 포함해 아래 어느 번호로<br/>연락하셔도 괜찮습니다.</p>
 <p>번호를 누르면 바로 전화하실 수 있습니다.</p>
@@ -245,7 +251,7 @@ const $=i=>document.getElementById(i),b=$('book'),p=[...b.children],P=$('prev'),
 const cur=()=>Math.round(b.scrollLeft/b.clientWidth);let shown=0;
 const show=i=>{shown=i;$('n').textContent=`${i+1} / ${p.length}`;P.disabled=!i;X.disabled=i===p.length-1};
 const go=(i,jump)=>{i=Math.max(0,Math.min(p.length-1,i));p[i].scrollTop=0;b.scrollTo({left:i*b.clientWidth,behavior:jump||calm?'auto':'smooth'})};
-P.onclick=()=>go(cur()-1);X.onclick=()=>go(cur()+1);$('home').onclick=()=>go(1,true);
+P.onclick=()=>go(cur()-1);X.onclick=()=>go(cur()+1);$('home').onclick=()=>go(1,true);document.querySelectorAll('.more').forEach(e=>e.onclick=()=>go(cur()+1));
 document.addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();go(cur()+(e.key==='ArrowRight'?1:-1))}});
 document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#p"]');if(a){e.preventDefault();a.classList.add('hit');setTimeout(()=>{go(+a.hash.slice(2)-1,true);a.classList.remove('hit')},260)}});document.addEventListener('touchstart',()=>{},{passive:true});
 b.addEventListener('scroll',()=>show(cur()),{passive:true});
