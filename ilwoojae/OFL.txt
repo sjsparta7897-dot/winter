@@ -1,5 +1,8 @@
-일우재 책자 글꼴(IlwoojaeNarrow*.woff2)은 Gmarket의 "Gmarket Sans Medium"을 가로 92%로 좁혀 만든 수정본입니다.
-IlwoojaeNarrow is a modified version of Gmarket Sans Medium by Gmarket (https://corp.gmarket.com/fonts/), horizontally scaled to 92%.
+﻿스파르타 산스(Sparta Sans)는 지마켓 산스의 가로 폭을 92%로 좁히고 기호 몇 개를 더한 수정본입니다.
+Sparta Sans is a modified version of Gmarket Sans (https://corp.gmarket.com/fonts/), horizontally scaled to 92%.
+
+Copyright (c) 2019, eBay Korea Co., Ltd. (https://corp.gmarket.com/fonts/),
+with Reserved Font Name "Gmarket Sans Font".
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
 This license is copied below, and is also available with a FAQ at:
